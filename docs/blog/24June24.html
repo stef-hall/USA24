@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../styles.css">
+    <script src="../script.js"></script>
+    <link rel="icon" href="../icon.png" type="image/icon type">
+    <script src="https://code.jquery.com/jquery-3.5.1.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400..900&display=swap" rel="stylesheet">
+    <title>Blog - 24th June '24</title>
+</head>
+<body id="body">
+    <iframe name="votar" id="votar" style="display:none;"></iframe>
+    <div class="nav">
+        <a id="home-button" href="../index.html"><img src="../home.png"/><p>Home</p></a>
+        <a id="blog-button" class="active-nav" href="../blog/17September24.html"><img src="../blog.png"/><p>Blog</p></a>
+        <a id="tracker-button" href="../tracker.html"><img src="../map.png"/><p>Tracker</p></a>
+        <a id="photos-button" href="../gallery.html"><img src="../gallery.png"/><p>Gallery</p></a>
+    </div>
+
+    <div class="banner">
+        <a class="arrow left" href="23June24.html">&lt;</a>
+        <p id="thtitle">24th June '24</p>
+        <a class="arrow right" href="25June24.html">&gt;</a>
+    </div>
+
+    
+    <div class="image-container">
+        <picture><source media="(min-width:700px)" srcset="../travelling_1.webp"><img src="../travelling_2.webp" onload="this.style.opacity=1"></picture><div class="overlay-text">Type of Day: <div class="bold-overlay">Travelling</div></div>
+    </div>
+
+    
+    
+    
+
+    <div class="googlemaps" id="googlemaps">
+        <div id="map"></div>
+        <div id="capture"></div>
+        <script>
+          var r = 6244;
+          var src = new URL("../days/24June24/KML/ut4.kml?dummy=" + r, window.location.href).href;
+          function initMap() {
+            map = new google.maps.Map(document.getElementById("map"), {center: new google.maps.LatLng(0, 0), zoom: 1.2, mapTypeId: "satellite", gestureHandling: "greedy"});
+            var kmlLayer = new google.maps.KmlLayer(src, {preserveViewport: false, map: map});
+            kmlLayer.addListener("click", function(event) {
+              document.getElementById("capture").innerHTML = event.featureData.infoWindowHtml;
+            });
+          }
+        </script>
+        <script async src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDhUSS2wtUxN2lk8LuIAjSFVY9LRkQxGP8&callback=initMap"></script>
+    </div>
+    <div class="" style="display:flex;flex-direction:column;">
+      <div class="dropdown" id="dropdown">
+        <button class="dropbtn">Stats...</button>
+        <div class="dropdown-content">
+          <em>Distance Covered:</em>
+          <h1 id="distance">N/A</h1>
+          <script>GetDisNow(`<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+
+	<name>Untitled</name>
+	<gx:CascadingStyle kml:id="__managed_style_28C496A5E130FEADB848">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/rpc/cc/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>6</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_1CE200268630FEADB848">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/rpc/cc/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_012AE4302530FEADB848">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_1CE200268630FEADB848</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_28C496A5E130FEADB848</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Placemark id="0D39F2426430FEADB848">
+		<name>My Travels</name>
+		<LookAt>
+			<longitude>-115.301349747487</longitude>
+			<latitude>35.89454985298291</latitude>
+			<altitude>1206.445023566399</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>256237.9390188307</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_012AE4302530FEADB848</styleUrl>
+		<LineString>
+			<coordinates>-122.6932374123279,45.52773889460272,0 -122.7312499070405,45.50900751987778,0 -122.7830131188866,45.50835564182708,0 -122.783111412011,45.50784676779017,0 -122.7831941817491,45.50834131098663,0 -122.7832133265969,45.50795596739466,0 -122.7825713809113,45.50787365704834,0 -122.7831807522721,45.50837580137124,0 -122.7831664649289,45.50837823242185,0 -122.7939582159915,45.51385426546243,0 -122.8529948499989,45.5350130521505,0 -122.8527449652186,45.53527393342714,0 -122.8406085002597,45.51644101608549,0 -122.8399902805829,45.51657187632913,0 -122.8400061002616,45.51655059892738,0 -122.839966781093,45.51654872092079,0 -122.8402304174071,45.51662268505194,0 -122.8404334335701,45.51646514454012,0 -122.840188448214,45.51927458128949,0 -122.8063111082484,45.50151908188709,0 -122.7835545024241,45.44825187287395,0 -122.7494821425228,45.40408170598589,0 -122.7566764107561,45.38339473838268,0 -122.7544925276093,45.38447636082794,0 -122.7569653479468,45.38333643101679,0 -122.7568801651902,45.3827715613537,0 -122.7706383894408,45.37188225220694,0 -122.7695452828231,45.33199194704136,0 -122.8084764384792,45.23309440397055,0 -122.8978697734158,45.11909311683547,0 -122.9359551391762,45.11556008638036,0 -122.9345677089682,45.11426032130622,0 -122.9351722822957,45.11480183558448,0 -122.9352364235359,45.11488165633197,0 -122.9353805375489,45.11456419068095,0 -122.9359869688918,45.11561014569023,0 -122.8980194960686,45.10856986772858,0 -122.8980567275496,45.10872481206523,0 -122.9481415759887,45.0545649717038,0 -122.9903596370652,44.97120098228436,0 -123.0111604420162,44.83052887656381,0 -123.0500767589264,44.73902143419161,0 -123.0500141830966,44.73899139017021,0 -123.0513947869443,44.7391231238634,0 </coordinates>
+		</LineString>
+	</Placemark>
+
+    <name>Untitled</name><Style id="icon-1899-0288D1-normal"><IconStyle><color>ffd18802</color><scale>1</scale><Icon><href>https://cdn-icons-png.freepik.com/512/3687/3687416.png</href> </Icon><hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/></IconStyle><LabelStyle><scale>0</scale></LabelStyle></Style>
+<StyleMap id="icon-1899-0288D1"><Pair><key>normal</key><styleUrl>#icon-1899-0288D1-normal</styleUrl> </Pair><Pair><key>highlight</key><styleUrl>#icon-1899-0288D1-highlight</styleUrl></Pair></StyleMap><Placemark>
+	  <name></name>
+	  <description ><![CDATA[<img name="zoomspective_x1"  style="border-radius:8px;background-color:black;margin:0px;" src="https://stefusa24.replit.app/days/24June24/Pics/IMG_1166.jpeg" height="200" width="auto" /><br><br>]]></description>
+	  <styleUrl>#icon-1899-0288D1</styleUrl>
+	  <ExtendedData>
+		<Data name="gx_media_links">
+		  <value><![CDATA[https://stefusa24.replit.app/days/24June24/Pics/IMG_1166.jpeg]]></value>
+		</Data>
+	  </ExtendedData>
+	  <Point><coordinates>
+		  -122.78349928277756,45.5085545543015,0
+		</coordinates></Point></Placemark><Placemark>
+	  <name></name>
+	  <description ><![CDATA[<img name="zoomspective_x1"  style="border-radius:8px;background-color:black;margin:0px;" src="https://stefusa24.replit.app/days/24June24/Pics/9CE093DA-A264-40BC-87CB-1B8B72942300.jpeg" height="200" width="auto" /><br><br>]]></description>
+	  <styleUrl>#icon-1899-0288D1</styleUrl>
+	  <ExtendedData>
+		<Data name="gx_media_links">
+		  <value><![CDATA[https://stefusa24.replit.app/days/24June24/Pics/9CE093DA-A264-40BC-87CB-1B8B72942300.jpeg]]></value>
+		</Data>
+	  </ExtendedData>
+	  <Point><coordinates>
+		  -122.84005936454973,45.516562552324075,0
+		</coordinates></Point></Placemark><Placemark>
+	  <name></name>
+	  <description ><![CDATA[<img name="zoomspective_x1"  style="border-radius:8px;background-color:black;margin:0px;" src="https://stefusa24.replit.app/days/24June24/Pics/IMG_1180.jpeg" height="200" width="auto" /><br><br>]]></description>
+	  <styleUrl>#icon-1899-0288D1</styleUrl>
+	  <ExtendedData>
+		<Data name="gx_media_links">
+		  <value><![CDATA[https://stefusa24.replit.app/days/24June24/Pics/IMG_1180.jpeg]]></value>
+		</Data>
+	  </ExtendedData>
+	  <Point><coordinates>
+		  -122.77076900779869,45.369886344701406,0
+		</coordinates></Point></Placemark>
+</Document>
+</kml>
+`)</script>
+        </div>
+      </div>
+    </div>
+
+    <div class="desc-box" id="desc-box"><div class="description" id="youseeabadmutha"><p>Started off the day, by driving to a Portland DMV (there version of a VTNZ) to register and what they call re title the car - total hassle and pain in the ass. However, the caddilac is officially, totally, mine. And nothing shall come between us<br><br>Well i titled the car, then in honour of it being mine decided to officially start the road trip. My first part today I prove from Beaverton through to roughly a place called Salem.<br><br>I stopped on the way to pick up some fishing gear! And visted just not even in the same league biggest outdoors store I&#039;ve ever seen as you can see below. Inside there was a collection of wooly mammoth bones they found while excavating the place. And an entire in piece cave bear skeleton !! Just where the foundation HAX to go wow! Oh and a whole aquarium but anyway.<br><br>Started my drive down to a tiny tiny place called Gervais because they had a fishing spot.didnt catch anything obviously because... idk fish hate me or something. My current stats are 3 fishing rods bought. And zero fish caught. Anyway after that i had the most incredibile pleasant drive down to Salem which was actually so wonderful. The sun was setting to my right, Mt Hood a spectacular mountain was on my left, nothing but corn fields and wheat fields in between the mountains, me, and the sun. I put on some good tunes and i followed this massive campervan must of been for 40 minutes haha just to save gas . Any who, it was so pleasant and pretty and ie never had music hit harder in my entire life than in that one drive. An hour drive felt like 10 minutes. Oh and i had the cruise control on!! Man i love this Caddilac</p></div></div>
+
+    <div class="spotify-song" id="spotify-song">
+        <div class="sony-monkey"><img data-src="../monkey_bg.webp" class="lazy"></div>
+        <h1 id="SOTD">Song Of The Day</h1>
+        <iframe id="THESONG" style="border-radius:12px" src="https://open.spotify.com/embed/track/1zqkvmFUwuofnLSPV3f3Ab?utm_source=generator" width="100%" height="100%" frameborder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    </div>
+    <div class="gallery" id="gallery">
+          <a><i id="slideRight" class="fa fa-chevron-right"></i></a>
+          <div class="main-photo" id="main-photoid">
+                <img id="slidePic1" class="carowheel" src="../days/24June24/Pics/9CE093DA-A264-40BC-87CB-1B8B72942300.jpeg">
+                <img id="slidePic2" class="carowheel" src="../days/24June24/Pics/IMG_1166.jpeg">
+                <img id="slidePic3" class="carowheel" src="../days/24June24/Pics/IMG_1180.jpeg">
+                <img id="slidePic4" class="carowheel" src="../days/24June24/Pics/IMG_1181.jpeg">
+                <em id="the-main-caption"></em>
+                <script>photo_up(`../days/24June24/Pics/9CE093DA-A264-40BC-87CB-1B8B72942300.jpeg`, `Celebratory Popeyes chicken sandwich (my favourite fast food so far)`, `1`, `4`)</script>
+          </div>
+          <a><i id="slideLeft" class="fa fa-chevron-left"></i></a>
+          <div class="slideNumberDots">
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/24June24/Pics/9CE093DA-A264-40BC-87CB-1B8B72942300.jpeg`, `Celebratory Popeyes chicken sandwich (my favourite fast food so far)`, `1`, `4`)" id="slideDot1" data-slide="1" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/24June24/Pics/IMG_1166.jpeg`, `The caddy is OFFICALY mine!`, `2`, `4`)" id="slideDot2" data-slide="2" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/24June24/Pics/IMG_1180.jpeg`, `Why does a store need this haha`, `3`, `4`)" id="slideDot3" data-slide="3" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/24June24/Pics/IMG_1181.jpeg`, `Awesome hick sign i found fishing saying you can&#039;t shoot a gun lol`, `4`, `4`)" id="slideDot4" data-slide="4" class="slideDot"></a></div>
+          </div>
+        </div>
+    <div class="comments">
+            <div class="comment-box" autocomplete="off">
+              <form id="theForm" name="theForm" onsubmit="return false;">
+                <div class="top-submits">
+                  <input class="username" autocomplete="off" placeholder="Username *Optional*" type="text" id="uname" name="uname" disabled><br>
+                  <input class="submit-button" type="submit" value="Static Demo" disabled><div class="loading-div" id="loading-comment"></div>
+                </div>
+                <input class="comment-text" autocomplete="off" placeholder="Comments are read-only on the static GitHub Pages demo" type="text" id="comment" name="comment" disabled>
+              </form>
+            </div>
+            <div id="horizontal-bar"></div>
+            <div class="text-comments" id="comments-id">
+                <div class="the-comments"><em class="username-text">Mumma</em><p class="comment-text">Yeh, Yeh!!! Nice set of wheels. Kiwis can fly xxx</p></div>
+                <div class="the-comments"><em class="username-text">Gran</em><p class="comment-text">I wonder where you are now that the love of your life is totally, completely yours.Getting more and more info from your maps and tracker. you are very clever. Take care today</p></div>
+                <div class="the-comments"><em class="username-text">Gran</em><p class="comment-text">Wonderful blog tonight. Not surprised you were terrified when you started driving.Just take it carefully.Sleep well xxx</p></div>
+                <div class="the-comments"><em class="username-text">Anonymous</em><p class="comment-text">Good blog, G, &amp;amp; good drivin&amp;#039; song. Hope you have a good sleep &amp;amp; then hit the road again tomorrow :)</p></div>
+            </div>
+        </div>
+</body>
+</html>

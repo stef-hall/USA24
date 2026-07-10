@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../styles.css">
+    <script src="../script.js"></script>
+    <link rel="icon" href="../icon.png" type="image/icon type">
+    <script src="https://code.jquery.com/jquery-3.5.1.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400..900&display=swap" rel="stylesheet">
+    <title>Blog - 4th August '24</title>
+</head>
+<body id="body">
+    <iframe name="votar" id="votar" style="display:none;"></iframe>
+    <div class="nav">
+        <a id="home-button" href="../index.html"><img src="../home.png"/><p>Home</p></a>
+        <a id="blog-button" class="active-nav" href="../blog/17September24.html"><img src="../blog.png"/><p>Blog</p></a>
+        <a id="tracker-button" href="../tracker.html"><img src="../map.png"/><p>Tracker</p></a>
+        <a id="photos-button" href="../gallery.html"><img src="../gallery.png"/><p>Gallery</p></a>
+    </div>
+
+    <div class="banner">
+        <a class="arrow left" href="03August24.html">&lt;</a>
+        <p id="thtitle">4th August '24</p>
+        <a class="arrow right" href="05August24.html">&gt;</a>
+    </div>
+
+    
+    <div class="image-container">
+        <picture><source media="(min-width:700px)" srcset="../exploring_3.webp"><img src="../exploring_2.webp" onload="this.style.opacity=1"></picture><div class="overlay-text">Type of Day: <div class="bold-overlay">Exploring</div></div>
+    </div>
+
+    
+    
+    
+
+    <div class="googlemaps" id="googlemaps">
+        <div id="map"></div>
+        <div id="capture"></div>
+        <script>
+          var r = 6408;
+          var src = new URL("../days/04August24/KML/ut4.kml?dummy=" + r, window.location.href).href;
+          function initMap() {
+            map = new google.maps.Map(document.getElementById("map"), {center: new google.maps.LatLng(0, 0), zoom: 1.2, mapTypeId: "satellite", gestureHandling: "greedy"});
+            var kmlLayer = new google.maps.KmlLayer(src, {preserveViewport: false, map: map});
+            kmlLayer.addListener("click", function(event) {
+              document.getElementById("capture").innerHTML = event.featureData.infoWindowHtml;
+            });
+          }
+        </script>
+        <script async src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDhUSS2wtUxN2lk8LuIAjSFVY9LRkQxGP8&callback=initMap"></script>
+    </div>
+    <div class="" style="display:flex;flex-direction:column;">
+      <div class="dropdown" id="dropdown">
+        <button class="dropbtn">Stats...</button>
+        <div class="dropdown-content">
+          <em>Distance Covered:</em>
+          <h1 id="distance">N/A</h1>
+          <script>GetDisNow(`<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+
+	<name>Untitled</name>
+	<gx:CascadingStyle kml:id="__managed_style_28C496A5E130FEADB848">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/rpc/cc/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>6</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_1CE200268630FEADB848">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/rpc/cc/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_012AE4302530FEADB848">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_1CE200268630FEADB848</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_28C496A5E130FEADB848</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Placemark id="0D39F2426430FEADB848">
+		<name>My Travels</name>
+		<LookAt>
+			<longitude>-115.301349747487</longitude>
+			<latitude>35.89454985298291</latitude>
+			<altitude>1206.445023566399</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>256237.9390188307</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_012AE4302530FEADB848</styleUrl>
+		<LineString>
+			<coordinates>-105.2559223306414,40.02232826318594,0 -105.2559903078761,40.02245809886607,0 -105.2560090833393,40.02240575388076,0 -105.2559463028845,40.02250830646607,0 -105.2559157089379,40.02240160483869,0 -105.2557415491838,40.0189519118478,0 -105.2559933253613,40.02242696009579,0 -105.2559617255863,40.02246166117492,0 -105.2563168030481,40.02129192419259,0 -105.2560588718441,40.02245097424837,0 -105.2559770644691,40.02244741193952,0 -105.2559670900044,40.02248617824169,0 -105.2559884638574,40.02249992456289,0 -105.2560119331863,40.02250063702466,0 -105.2568367612637,40.02255493461034,0 -105.2352804588866,40.00307330653654,0 -105.1837432916568,39.96472936458364,0 -105.1728312507615,39.95703622535332,0 -105.1741782787965,39.95669888258346,0 -105.1741157622702,39.95598521124789,0 -105.1741716745652,39.95605959896135,0 -105.1737087842212,39.95672090909557,0 -105.1729450096424,39.95570554401721,0 -105.1687844026441,39.95522310587369,0 -105.1137411398462,39.92645267595473,0 -105.0777476905904,39.88716796393663,0 -105.0777150225873,39.88718398850401,0 -105.0785486891976,39.88641136541642,0 -105.0789760385552,39.88698229851446,0 -105.0789347312645,39.88699999853065,0 -105.0785680093477,39.88668979971621,0 -105.0791328383413,39.88675459727344,0 -105.0784531329806,39.88758422438045,0 -105.0777403359349,39.88713952250768,0 -105.0727866906206,39.88650427083788,0 -105.053343796772,39.86812825839152,0 -105.0554765761877,39.86805011522012,0 -105.0557197351987,39.8681824654712,0 -105.0564344375019,39.86743424827871,0 -105.0549769309396,39.86805778466152,0 -105.0560270303152,39.86663409285364,0 -105.0543606095994,39.86655180811869,0 -105.0544445124502,39.86647767018514,0 -105.0544944685931,39.86651279035943,0 -105.0544091408188,39.86660054888564,0 -105.0544274133677,39.86654346812504,0 -105.0575090096741,39.86361959098263,0 -105.076282905752,39.85801191424083,0 -105.0826003691306,39.85452826123285,0 -105.0819026468254,39.84714070041676,0 -105.0821383300148,39.81630320990278,0 -105.0821383300148,39.81630320990278,0 -105.0821154379333,39.81638154949976,0 -105.0822162722285,39.8164218245445,0 -105.0783805571687,39.80204354359012,0 -105.1031444595243,39.80160576295089,0 -105.1014939789708,39.80162357449513,0 -105.1018683985855,39.80179531969112,0 -105.1019118168439,39.80176866523922,0 -105.1018282492693,39.80170844126474,0 -105.1018792112405,39.80168912097793,0 -105.101893544295,39.80169804770481,0 -105.1012457069988,39.80186203964036,0 -105.1011130879192,39.80193416976497,0 -105.1011571880314,39.80196184780015,0 -105.1017963980372,39.80175198525172,0 -105.1018843242015,39.80178400412183,0 -105.10181953209,39.80178584814053,0 -105.1018303447451,39.80172256477159,0 -105.1017764491077,39.80171661362034,0 -105.1019857452299,39.80178894944471,0 -105.1019059495117,39.80167130943369,0 -105.1018335298683,39.80177897497993,0 -105.1018212922896,39.8017617082594,0 -105.1019330230589,39.80171321894955,0 -105.101904105493,39.80187901299428,0 -105.1018502098556,39.80175215288978,0 -105.1018978190656,39.80179293084871,0 -105.1018576697494,39.80177780151349,0 -105.100797703756,39.8019849634297,0 -105.0815067792241,39.79059378884312,0 -105.0549637421645,39.78266207717203,0 -105.0015787268617,39.76468234417514,0 -104.9998738228613,39.71171480863853,0 -104.978406116864,39.7110498073174,0 -104.9733927660668,39.71019524153295,0 -104.9733718951279,39.71074781849953,0 -104.9730979745323,39.71098054204109,0 -104.9759273697668,39.71787557940904,0 -104.9778896571183,39.71639386847588,0 -104.9756645132834,39.71582394096973,0 -104.976009680056,39.7165997699273,0 -104.9747526460373,39.71631788652363,0 -104.9759247323289,39.71609494151734,0 -104.9760487397248,39.71614899117473,0 -104.9760909911142,39.71614369650904,0 -104.9759566319327,39.71610316129672,0 -104.9759648295013,39.71613908271628,0 -104.9760288194876,39.71608272256804,0 -104.9758953129957,39.71609643919135,0 -104.9759532499014,39.71611795160052,0 -104.9759769820788,39.71613117287544,0 -104.976019133368,39.71612073142214,0 -104.9759912185521,39.71611305978885,0 -104.9760939287102,39.71612710074204,0 -104.976095316444,39.7161395559046,0 -104.9760122226787,39.71613157290621,0 -104.9759688689046,39.71614137577609,0 </coordinates>
+		</LineString>
+	</Placemark>
+
+    
+</Document>
+</kml>
+`)</script>
+        </div>
+      </div>
+    </div>
+
+    <div class="desc-box" id="desc-box"><div class="description" id="youseeabadmutha"><p>Today guys. Is half way through my trip… wow.<br><br>I am spending today going to Denver and over the next probably today and tomorrow, going to be getting the caddy in perfect tip top shape for all the driving I’ll be doing.<br><br>Things I’m looking for are:<br>-spare tire<br>-fixing the speakers<br>-checking the brakes<br>-getting old phone storage looked at<br>-sorting out thermos cooling <br><br><br>Wellll fixing the big sub woofer speaker got very much checked off today which is awesome. Headed to an AutoZone and littersly just kinda eyeballed the installation once I had what I knew I needed lol. But I’m good at that kinda stuff so I knew I’d be all good. And it turned out great it sounds awesome it was definitely the highlight of a pretty lack luster day. Tomorrow I abide in the great city of Denver. I’ll try sort out my other stuff, oh and I fixed my thermos cooking stuff I bought some super heavy duty awesome ziploc bags that don’t just leak when the ice melts a little bit. I’m experimenting with this thermos thing but I’ll make it work eventually.<br><br>Asides from that drove to Denver from Boulder… that was it actually really boring day.<br><br><br>Oh and today is officially. The dead middle of the trip. Which actually is kind of sad… but. Oh well :/<br><br><br>Love you guys tomorrow I think I’ll have a good write up cause I’ll do some cooler stuff and see the rest of the Harrises so yea :)</p></div></div>
+
+    <div class="spotify-song" id="spotify-song">
+        <div class="sony-monkey"><img data-src="../monkey_bg.webp" class="lazy"></div>
+        <h1 id="SOTD">Song Of The Day</h1>
+        <iframe id="THESONG" style="border-radius:12px" src="https://open.spotify.com/embed/track/0D0jKTdHc5eXtBZb7nEI45?utm_source=generator" width="100%" height="100%" frameborder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    </div>
+    <div class="gallery" id="gallery">
+          <a><i id="slideRight" class="fa fa-chevron-right"></i></a>
+          <div class="main-photo" id="main-photoid">
+                <img id="slidePic1" class="carowheel" src="../days/04August24/Pics/IMG_0737.jpeg">
+                <img id="slidePic2" class="carowheel" src="../days/04August24/Pics/IMG_0744.jpeg">
+                <img id="slidePic3" class="carowheel" src="../days/04August24/Pics/IMG_0745.jpeg">
+                <img id="slidePic4" class="carowheel" src="../days/04August24/Pics/IMG_0749.jpeg">
+                <em id="the-main-caption"></em>
+                <script>photo_up(`../days/04August24/Pics/IMG_0737.jpeg`, `Lame old speaker boooo`, `1`, `4`)</script>
+          </div>
+          <a><i id="slideLeft" class="fa fa-chevron-left"></i></a>
+          <div class="slideNumberDots">
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/04August24/Pics/IMG_0737.jpeg`, `Lame old speaker boooo`, `1`, `4`)" id="slideDot1" data-slide="1" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/04August24/Pics/IMG_0744.jpeg`, `Army of geese outside an autozone`, `2`, `4`)" id="slideDot2" data-slide="2" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/04August24/Pics/IMG_0745.jpeg`, `Army of geese protecting my girl`, `3`, `4`)" id="slideDot3" data-slide="3" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/04August24/Pics/IMG_0749.jpeg`, `Cool new speaker hell yea`, `4`, `4`)" id="slideDot4" data-slide="4" class="slideDot"></a></div>
+          </div>
+        </div>
+    <div class="comments">
+            <div class="comment-box" autocomplete="off">
+              <form id="theForm" name="theForm" onsubmit="return false;">
+                <div class="top-submits">
+                  <input class="username" autocomplete="off" placeholder="Username *Optional*" type="text" id="uname" name="uname" disabled><br>
+                  <input class="submit-button" type="submit" value="Static Demo" disabled><div class="loading-div" id="loading-comment"></div>
+                </div>
+                <input class="comment-text" autocomplete="off" placeholder="Comments are read-only on the static GitHub Pages demo" type="text" id="comment" name="comment" disabled>
+              </form>
+            </div>
+            <div id="horizontal-bar"></div>
+            <div class="text-comments" id="comments-id">
+                <div class="the-comments"><em class="username-text">Mum</em><p class="comment-text">Sounds like a very good checklist to get done in a big centre like Denver.  Catching up with Sydney for a couple of nights will be fun too.</p></div>
+                <div class="the-comments"><em class="username-text">Gran</em><p class="comment-text">You are very good Stef getting all those checkups on caddy. Hope you&amp;#039;ve had a good drive to Denver. Have a good time with your friend. Love you very much. Take care of yourself xxx</p></div>
+                <div class="the-comments"><em class="username-text">Dad</em><p class="comment-text">Good to see the blog, G - hope you have a productive day in </p></div>
+                <div class="the-comments"><em class="username-text">Dad</em><p class="comment-text">... Denver. Luv ya xx</p></div>
+            </div>
+        </div>
+</body>
+</html>

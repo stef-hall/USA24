@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../styles.css">
+    <script src="../script.js"></script>
+    <link rel="icon" href="../icon.png" type="image/icon type">
+    <script src="https://code.jquery.com/jquery-3.5.1.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400..900&display=swap" rel="stylesheet">
+    <title>Blog - 6th July '24</title>
+</head>
+<body id="body">
+    <iframe name="votar" id="votar" style="display:none;"></iframe>
+    <div class="nav">
+        <a id="home-button" href="../index.html"><img src="../home.png"/><p>Home</p></a>
+        <a id="blog-button" class="active-nav" href="../blog/17September24.html"><img src="../blog.png"/><p>Blog</p></a>
+        <a id="tracker-button" href="../tracker.html"><img src="../map.png"/><p>Tracker</p></a>
+        <a id="photos-button" href="../gallery.html"><img src="../gallery.png"/><p>Gallery</p></a>
+    </div>
+
+    <div class="banner">
+        <a class="arrow left" href="05July24.html">&lt;</a>
+        <p id="thtitle">6th July '24</p>
+        <a class="arrow right" href="07July24.html">&gt;</a>
+    </div>
+
+    
+    <div class="image-container">
+        <picture><source media="(min-width:700px)" srcset="../exploring_3.webp"><img src="../exploring_2.webp" onload="this.style.opacity=1"></picture><div class="overlay-text">Type of Day: <div class="bold-overlay">Exploring</div></div>
+    </div>
+
+    
+    
+    
+
+    <div class="googlemaps" id="googlemaps">
+        <div id="map"></div>
+        <div id="capture"></div>
+        <script>
+          var r = 8330;
+          var src = new URL("../days/06July24/KML/ut4.kml?dummy=" + r, window.location.href).href;
+          function initMap() {
+            map = new google.maps.Map(document.getElementById("map"), {center: new google.maps.LatLng(0, 0), zoom: 1.2, mapTypeId: "satellite", gestureHandling: "greedy"});
+            var kmlLayer = new google.maps.KmlLayer(src, {preserveViewport: false, map: map});
+            kmlLayer.addListener("click", function(event) {
+              document.getElementById("capture").innerHTML = event.featureData.infoWindowHtml;
+            });
+          }
+        </script>
+        <script async src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDhUSS2wtUxN2lk8LuIAjSFVY9LRkQxGP8&callback=initMap"></script>
+    </div>
+    <div class="" style="display:flex;flex-direction:column;">
+      <div class="dropdown" id="dropdown">
+        <button class="dropbtn">Stats...</button>
+        <div class="dropdown-content">
+          <em>Distance Covered:</em>
+          <h1 id="distance">N/A</h1>
+          <script>GetDisNow(`<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+
+	<name>Untitled</name>
+	<gx:CascadingStyle kml:id="__managed_style_28C496A5E130FEADB848">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/rpc/cc/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>6</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_1CE200268630FEADB848">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/rpc/cc/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_012AE4302530FEADB848">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_1CE200268630FEADB848</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_28C496A5E130FEADB848</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Placemark id="0D39F2426430FEADB848">
+		<name>My Travels</name>
+		<LookAt>
+			<longitude>-115.301349747487</longitude>
+			<latitude>35.89454985298291</latitude>
+			<altitude>1206.445023566399</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>256237.9390188307</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_012AE4302530FEADB848</styleUrl>
+		<LineString>
+			<coordinates>-122.4158774332579,37.77904093369148,0 -122.4154081425195,37.77885533648929,0 -122.4167619832742,37.77940269889108,0 -122.4244482470663,37.77949911507043,0 -122.4265531441089,37.77927634028199,0 -122.4265542960818,37.77927126751574,0 -122.4208803332541,37.77998747502441,0 -122.4214356556313,37.78629047229899,0 -122.4191141808019,37.79137313659786,0 -122.4120083708885,37.80898849661872,0 -122.4119461188852,37.80890029099933,0 -122.4119538640966,37.80889449699693,0 -122.4119828706427,37.80893271903256,0 -122.4119730181121,37.80887693886319,0 -122.4115391741821,37.80870531678532,0 -122.411279657649,37.80872027278533,0 -122.411268244484,37.8087294249675,0 -122.4113123038263,37.8087234784561,0 -122.4113370716447,37.80867981056672,0 -122.411278721749,37.80872676103155,0 -122.4113153852699,37.80871473279263,0 -122.4112629883736,37.80874200454247,0 -122.4113073851313,37.80875317684563,0 -122.4113292884999,37.80874717481907,0 -122.4112514283261,37.80866980159033,0 -122.411315684938,37.80872433626374,0 -122.411340171195,37.80872886169435,0 -122.4113279191233,37.80874565602046,0 -122.4112187536108,37.80873808181871,0 -122.4112125748837,37.80867791560696,0 -122.4112660559425,37.80870083867166,0 -122.4113117277811,37.80873664781133,0 -122.4113484305546,37.80871784640146,0 -122.4104881498048,37.80867034796315,0 -122.4100469999081,37.8089431087542,0 -122.4103462056011,37.80850337141743,0 -122.4088662832693,37.80741182308914,0 -122.4093732520758,37.80578227192639,0 -122.4083076146081,37.80534900972329,0 -122.4101770027017,37.80319978035821,0 -122.4128145113505,37.80291732727915,0 -122.4161801639987,37.80201807548376,0 -122.4132340603539,37.80263880265483,0 -122.4131871925076,37.80260667895756,0 -122.4132230570412,37.80260833022142,0 -122.4153568338288,37.8025565275453,0 -122.4154217024698,37.80261277092057,0 -122.4155056769636,37.8025400024244,0 -122.4154792708877,37.80252478359199,0 -122.415469909386,37.80255379663149,0 -122.4154387754119,37.80255570070134,0 -122.4155341210053,37.80258364517235,0 -122.415419498831,37.80258181795905,0 -122.4178047826614,37.80136297787689,0 -122.4145906052912,37.80070732906733,0 -122.4221670939959,37.79882169133534,0 -122.4247386216883,37.80266013933328,0 -122.4205433322124,37.80467926529168,0 -122.4187445685621,37.80517041961473,0 -122.4183532877437,37.80787569183238,0 -122.4173934657763,37.80794176443283,0 -122.4209930142605,37.80761689259536,0 -122.4159309892862,37.8080057056287,0 -122.4140835317567,37.80795860524683,0 -122.413985105884,37.80764389882415,0 -122.417034484751,37.80622387992441,0 -122.4176600839751,37.80426610167176,0 -122.4182428044632,37.8037410345993,0 -122.4182345131188,37.80374024703253,0 -122.418234967808,37.80372957486058,0 -122.4182716555274,37.80374948008286,0 -122.4179993746016,37.80208014892386,0 -122.4169013373457,37.80234318872568,0 -122.4168519674911,37.80331781045968,0 -122.4185195509161,37.80592521469281,0 -122.4222059710543,37.80457153646628,0 -122.4317752435751,37.80388372886146,0 -122.4415483642203,37.80594926177366,0 -122.4537856964649,37.8042815308317,0 -122.4679038149439,37.80420675125107,0 -122.470666122878,37.80768576228233,0 -122.4713636744985,37.80853954660243,0 -122.4705957669613,37.80769297086579,0 -122.4705866007616,37.80772585569535,0 -122.4705854748311,37.807691916009,0 -122.4705859226587,37.80771817167,0 -122.4706688781871,37.80767282512486,0 -122.4705948992455,37.80775100214279,0 -122.4706182251149,37.80769497017398,0 -122.4705719239245,37.80768449104594,0 -122.470635673239,37.80765780641299,0 -122.4706507209178,37.80765544415797,0 -122.470622501908,37.80768354180707,0 -122.4706104862973,37.8076945413518,0 -122.4705788256163,37.80773280238319,0 -122.4705723557015,37.80773578232662,0 -122.4705986702158,37.80768925644821,0 -122.4706402150067,37.80768106841661,0 -122.4687778715989,37.80599678630678,0 -122.4553782221575,37.80403974795884,0 -122.4524166701485,37.803655520369,0 -122.4696651644649,37.79501414025341,0 -122.4723739813556,37.78049921352431,0 -122.4764500611946,37.77248674456863,0 -122.4781809594433,37.76757953573879,0 -122.4775897481319,37.76174226959404,0 -122.4770126864948,37.75981636879232,0 -122.4767227456588,37.76142676069912,0 -122.4768808732597,37.76142122524551,0 -122.4767256406721,37.7617078142355,0 -122.4763567393984,37.75235983998458,0 -122.4756067154899,37.74116572670638,0 -122.4749919549092,37.72797670573297,0 -122.4737281411791,37.71815265348349,0 -122.4710649991664,37.68882613645012,0 -122.4708645213631,37.68588947320583,0 -122.4644698093224,37.67774329933091,0 -122.4643095182629,37.67781510243571,0 -122.4644573311906,37.67779809958779,0 -122.4643899240134,37.6778090547767,0 -122.4643522819793,37.67778775498489,0 -122.4643566865379,37.67781268113336,0 -122.4642989427814,37.67783249697212,0 -122.4643383737141,37.67776787637679,0 -122.464302988789,37.67777380312366,0 -122.4642834198604,37.67777377057725,0 -122.4643351247446,37.67782140675583,0 </coordinates>
+		</LineString>
+	</Placemark>
+
+    <name>Untitled</name><Style id="icon-1899-0288D1-normal"><IconStyle><color>ffd18802</color><scale>1</scale><Icon><href>https://cdn-icons-png.freepik.com/512/3687/3687416.png</href> </Icon><hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/></IconStyle><LabelStyle><scale>0</scale></LabelStyle></Style>
+<StyleMap id="icon-1899-0288D1"><Pair><key>normal</key><styleUrl>#icon-1899-0288D1-normal</styleUrl> </Pair><Pair><key>highlight</key><styleUrl>#icon-1899-0288D1-highlight</styleUrl></Pair></StyleMap><Placemark>
+	  <name></name>
+	  <description ><![CDATA[<img name="zoomspective_x1"  style="border-radius:8px;background-color:black;margin:0px;" src="https://498b5f2a-df67-4b2f-9c31-7a9c03e36211-00-1c0g8uyb5hhnh.kirk.replit.dev/days/06July24/Pics/IMG_1623.jpeg" height="200" width="auto" /><br><br>]]></description>
+	  <styleUrl>#icon-1899-0288D1</styleUrl>
+	  <ExtendedData>
+		<Data name="gx_media_links">
+		  <value><![CDATA[https://498b5f2a-df67-4b2f-9c31-7a9c03e36211-00-1c0g8uyb5hhnh.kirk.replit.dev/days/06July24/Pics/IMG_1623.jpeg]]></value>
+		</Data>
+	  </ExtendedData>
+	  <Point><coordinates>
+		  -122.41058490674925,37.808668549431374,0
+		</coordinates></Point></Placemark>
+</Document>
+</kml>
+`)</script>
+        </div>
+      </div>
+    </div>
+
+    <div class="desc-box" id="desc-box"><div class="description" id="youseeabadmutha"><p>Well today I started out by waking up covered in fog and not being able to see the bridge like I thought haha. Then fixed a few things before heading over into central SF to head towards the public library that was in this weird central area with all these huge buildings like court houses and city halls and anyway they were massive.<br><br>Fixed sooo many things on the website lol was so awesome I accomplished way more than I thought. But the main thing i tried to make it that you guys don&#039;t even see. Is I knew I was gonna have massive days and tight schedules, so I made it really really easy to update and fill out all this stuff for you guys and do photos and things. This issue is. When it becomes a massive process to do all of that, it&#039;s very hard to fit in the time so I&#039;m happy I can get back to it :) <br><br>Anyway walked around SF really cool city but the streets are just utterly diabolical. Saw Lombard street the famous hairpin turn street with crossing guards at the bottom of it who didn&#039;t care the tiniest amount about your photos lol, then some how survived the ups and downs of the roads for like the whole day. <br><br>Decided to compelte my promise to the legendary Mitch about getting clam chowder in fisherman&#039;s wharf which I was very happy about. And I was also blown away with how good the clam chowder was if I&#039;m being honest I didn&#039;t think it was going to be that good but it was awesome!! Anyway while I had my clam chowder I had a really great catch up with mum which was super nice - hope you and dad are feeling better soon!! - but yea went for a sight see around the Uber cramped fisherman&#039;s wharf and pier 39 which I&#039;m so happy I got to see in my life. Before driving out and heading into Silicon Valley currently for the night. I&#039;ll have a look around some massive HQs tomorrow but asides from that I still haven&#039;t decided where I want to end up tomorrow night but it&#039;ll be somewhere pretty down on the west coast of California :)) looking forward to it that&#039;s for sure</p></div></div>
+
+    <div class="spotify-song" id="spotify-song">
+        <div class="sony-monkey"><img data-src="../monkey_bg.webp" class="lazy"></div>
+        <h1 id="SOTD">Song Of The Day</h1>
+        <iframe id="THESONG" style="border-radius:12px" src="https://open.spotify.com/embed/track/2mbk9uIlbFUEeYof7I361V?utm_source=generator" width="100%" height="100%" frameborder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    </div>
+    <div class="gallery" id="gallery">
+          <a><i id="slideRight" class="fa fa-chevron-right"></i></a>
+          <div class="main-photo" id="main-photoid">
+                <img id="slidePic1" class="carowheel" src="../days/06July24/Pics/IMG_1611.jpeg">
+                <img id="slidePic2" class="carowheel" src="../days/06July24/Pics/IMG_1616.jpeg">
+                <img id="slidePic3" class="carowheel" src="../days/06July24/Pics/IMG_1623.jpeg">
+                <img id="slidePic4" class="carowheel" src="../days/06July24/Pics/IMG_1642.jpeg">
+                <em id="the-main-caption"></em>
+                <script>photo_up(`../days/06July24/Pics/IMG_1611.jpeg`, `This is my first test photo on my perfected website. If this works I know what song I&#039;ll be putting for today`, `1`, `4`)</script>
+          </div>
+          <a><i id="slideLeft" class="fa fa-chevron-left"></i></a>
+          <div class="slideNumberDots">
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/06July24/Pics/IMG_1611.jpeg`, `This is my first test photo on my perfected website. If this works I know what song I&#039;ll be putting for today`, `1`, `4`)" id="slideDot1" data-slide="1" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/06July24/Pics/IMG_1616.jpeg`, `This is the San Fransisco CITY HALL!! Why on earth it&#039;s that huge beats me`, `2`, `4`)" id="slideDot2" data-slide="2" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/06July24/Pics/IMG_1623.jpeg`, `My excellent, excellent clam chowder I had today for the first time ever straight off of fisherman&#039;s wharf! Jeez I&#039;m living good... cheers mitch huge time for this one!`, `3`, `4`)" id="slideDot3" data-slide="3" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/06July24/Pics/IMG_1642.jpeg`, `This stunning photo of the Golden Gates :)`, `4`, `4`)" id="slideDot4" data-slide="4" class="slideDot"></a></div>
+          </div>
+        </div>
+    <div class="comments">
+            <div class="comment-box" autocomplete="off">
+              <form id="theForm" name="theForm" onsubmit="return false;">
+                <div class="top-submits">
+                  <input class="username" autocomplete="off" placeholder="Username *Optional*" type="text" id="uname" name="uname" disabled><br>
+                  <input class="submit-button" type="submit" value="Static Demo" disabled><div class="loading-div" id="loading-comment"></div>
+                </div>
+                <input class="comment-text" autocomplete="off" placeholder="Comments are read-only on the static GitHub Pages demo" type="text" id="comment" name="comment" disabled>
+              </form>
+            </div>
+            <div id="horizontal-bar"></div>
+            <div class="text-comments" id="comments-id">
+                <div class="the-comments"><em class="username-text">Mumma</em><p class="comment-text">Karl really is thick, hope it clears so you can take in the sights xx</p></div>
+                <div class="the-comments"><em class="username-text">Stef the bro</em><p class="comment-text">Oh and the fog has a name his name is Karl</p></div>
+                <div class="the-comments"><em class="username-text">Gran</em><p class="comment-text">what a massive day you have had. Glad you got to see the bridge.Good work on the  website. hope you are somewhere safe tonight. love you xxx</p></div>
+                <div class="the-comments"><em class="username-text">B</em><p class="comment-text">Yo lookin good G!</p></div>
+                <div class="the-comments"><em class="username-text">Dad</em><p class="comment-text">Great to see the blog up &amp;amp; running :). Sounds like a good &amp;amp; productive day, hope that carries on for you. Luv ya xx</p></div>
+                <div class="the-comments"><em class="username-text">Anonymous</em><p class="comment-text">Stefan-just reading all of this and how awesome you are doing!!! I love it!!!Monteray Bay is beautiful as well as Big Sur and then Morro Bay and this big rock is also cooL Sydney and Morgan went to college in San Luis Obispo, also cute town!! Can&amp;#039;t wait to see you here in Colorado!!</p></div>
+                <div class="the-comments"><em class="username-text">B</em><p class="comment-text">Yo lookin good G!</p></div>
+            </div>
+        </div>
+</body>
+</html>

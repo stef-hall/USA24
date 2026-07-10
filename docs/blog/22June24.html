@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../styles.css">
+    <script src="../script.js"></script>
+    <link rel="icon" href="../icon.png" type="image/icon type">
+    <script src="https://code.jquery.com/jquery-3.5.1.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400..900&display=swap" rel="stylesheet">
+    <title>Blog - 22nd June '24</title>
+</head>
+<body id="body">
+    <iframe name="votar" id="votar" style="display:none;"></iframe>
+    <div class="nav">
+        <a id="home-button" href="../index.html"><img src="../home.png"/><p>Home</p></a>
+        <a id="blog-button" class="active-nav" href="../blog/17September24.html"><img src="../blog.png"/><p>Blog</p></a>
+        <a id="tracker-button" href="../tracker.html"><img src="../map.png"/><p>Tracker</p></a>
+        <a id="photos-button" href="../gallery.html"><img src="../gallery.png"/><p>Gallery</p></a>
+    </div>
+
+    <div class="banner">
+        <a class="arrow left" href="21June24.html">&lt;</a>
+        <p id="thtitle">22nd June '24</p>
+        <a class="arrow right" href="23June24.html">&gt;</a>
+    </div>
+
+    
+    <div class="image-container">
+        <picture><source media="(min-width:700px)" srcset="../exploring_3.webp"><img src="../exploring_2.webp" onload="this.style.opacity=1"></picture><div class="overlay-text">Type of Day: <div class="bold-overlay">Exploring</div></div>
+    </div>
+
+    
+    
+    
+
+    <div class="googlemaps" id="googlemaps">
+        <div id="map"></div>
+        <div id="capture"></div>
+        <script>
+          var r = 3736;
+          var src = new URL("../days/22June24/KML/ut4.kml?dummy=" + r, window.location.href).href;
+          function initMap() {
+            map = new google.maps.Map(document.getElementById("map"), {center: new google.maps.LatLng(0, 0), zoom: 1.2, mapTypeId: "satellite", gestureHandling: "greedy"});
+            var kmlLayer = new google.maps.KmlLayer(src, {preserveViewport: false, map: map});
+            kmlLayer.addListener("click", function(event) {
+              document.getElementById("capture").innerHTML = event.featureData.infoWindowHtml;
+            });
+          }
+        </script>
+        <script async src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDhUSS2wtUxN2lk8LuIAjSFVY9LRkQxGP8&callback=initMap"></script>
+    </div>
+    <div class="" style="display:flex;flex-direction:column;">
+      <div class="dropdown" id="dropdown">
+        <button class="dropbtn">Stats...</button>
+        <div class="dropdown-content">
+          <em>Distance Covered:</em>
+          <h1 id="distance">N/A</h1>
+          <script>GetDisNow(`<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+
+	<name>Untitled</name>
+	<gx:CascadingStyle kml:id="__managed_style_28C496A5E130FEADB848">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/rpc/cc/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>6</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_1CE200268630FEADB848">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/rpc/cc/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_012AE4302530FEADB848">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_1CE200268630FEADB848</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_28C496A5E130FEADB848</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Placemark id="0D39F2426430FEADB848">
+		<name>My Travels</name>
+		<LookAt>
+			<longitude>-115.301349747487</longitude>
+			<latitude>35.89454985298291</latitude>
+			<altitude>1206.445023566399</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>256237.9390188307</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_012AE4302530FEADB848</styleUrl>
+		<LineString>
+			<coordinates>
+-122.688468745865,45.5299600368915,0 -122.6881965297396,45.52295325826929,0 -122.6821054253888,45.52292849452974,0 -122.6823600375131,45.52163437814358,0 -122.6827424341088,45.52084220328686,0 -122.6837809818915,45.52120767752875,0 -122.6894731685901,45.52627072950875,0 -122.689475626121,45.5262701395367,0 -122.6894512113251,45.52627043109647,0 -122.7004157489499,45.52688309099091,0 -122.6894658505906,45.52614544929991,0 </coordinates>
+		</LineString>
+	</Placemark>
+
+    <name>Untitled</name><Style id="icon-1899-0288D1-normal"><IconStyle><color>ffd18802</color><scale>1</scale><Icon><href>https://cdn-icons-png.freepik.com/512/3687/3687416.png</href> </Icon><hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/></IconStyle><LabelStyle><scale>0</scale></LabelStyle></Style>
+<StyleMap id="icon-1899-0288D1"><Pair><key>normal</key><styleUrl>#icon-1899-0288D1-normal</styleUrl> </Pair><Pair><key>highlight</key><styleUrl>#icon-1899-0288D1-highlight</styleUrl></Pair></StyleMap><Placemark>
+	  <name></name>
+	  <description ><![CDATA[<img name="zoomspective_x1"  style="border-radius:8px;background-color:black;margin:0px;" src="https://stefusa24.replit.app/days/22June24/Pics/IMG_1092.jpeg" height="200" width="auto" /><br><br>]]></description>
+	  <styleUrl>#icon-1899-0288D1</styleUrl>
+	  <ExtendedData>
+		<Data name="gx_media_links">
+		  <value><![CDATA[https://stefusa24.replit.app/days/22June24/Pics/IMG_1092.jpeg]]></value>
+		</Data>
+	  </ExtendedData>
+	  <Point><coordinates>
+		  -122.68844586280443,45.52969321072852,0
+		</coordinates></Point></Placemark>
+</Document>
+</kml>
+`)</script>
+        </div>
+      </div>
+    </div>
+
+    <div class="desc-box" id="desc-box"><div class="description" id="youseeabadmutha"><p>Went to a stunning library this morning, and used a not so stunning computer to Band-Aid back together my website so: IT IS FULLY WORKING!<br>&lt;br&gt;<br>&lt;br&gt;Going to a huge rival soccer game (will be 30 thousand people there I didn&#039;t even know they liked soccer) tonight so I don&#039;t know when I&#039;ll be able to do everything for today because I don&#039;t know when it&#039;ll finish :)<br>&lt;br&gt;<br>&lt;br&gt;Go Portland Timbers!!!<br><br>TURNS OUT I had my tracker turned off cause my phone died for five minutes at like midday lol. Went to the Timbers game and was a total total shutout 2-0 so happy I got to see a home win. Went with a bunch of random people I met at a chipotle which seems to be how this country works. Each time the team scored it was the most hype thing ever haha<br><br>Awesome day, have no idea what tomorrow has in store for me haha</p></div></div>
+
+    <div class="spotify-song" id="spotify-song">
+        <div class="sony-monkey"><img data-src="../monkey_bg.webp" class="lazy"></div>
+        <h1 id="SOTD">Song Of The Day</h1>
+        <iframe id="THESONG" style="border-radius:12px" src="https://open.spotify.com/embed/track/27uJ4gX6S7bnMgMH7li8hf?utm_source=generator" width="100%" height="100%" frameborder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    </div>
+    <div class="gallery" id="gallery">
+          <a><i id="slideRight" class="fa fa-chevron-right"></i></a>
+          <div class="main-photo" id="main-photoid">
+                <img id="slidePic1" class="carowheel" src="../days/22June24/Pics/AE01E986-ADAB-465E-AC2C-FCBDA41E0919.jpeg">
+                <img id="slidePic2" class="carowheel" src="../days/22June24/Pics/IMG_1092.jpeg">
+                <img id="slidePic3" class="carowheel" src="../days/22June24/Pics/IMG_1107.jpeg">
+                <em id="the-main-caption"></em>
+                <script>photo_up(`../days/22June24/Pics/AE01E986-ADAB-465E-AC2C-FCBDA41E0919.jpeg`, `Me and the bros I met at chipotle. Total legends!!!`, `1`, `3`)</script>
+          </div>
+          <a><i id="slideLeft" class="fa fa-chevron-left"></i></a>
+          <div class="slideNumberDots">
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/22June24/Pics/AE01E986-ADAB-465E-AC2C-FCBDA41E0919.jpeg`, `Me and the bros I met at chipotle. Total legends!!!`, `1`, `3`)" id="slideDot1" data-slide="1" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/22June24/Pics/IMG_1092.jpeg`, `My baby all parked up`, `2`, `3`)" id="slideDot2" data-slide="2" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/22June24/Pics/IMG_1107.jpeg`, `The bro also hooked me up with the biggest dinner known to man kind lol. This was five bucks`, `3`, `3`)" id="slideDot3" data-slide="3" class="slideDot"></a></div>
+          </div>
+        </div>
+    <div class="comments">
+            <div class="comment-box" autocomplete="off">
+              <form id="theForm" name="theForm" onsubmit="return false;">
+                <div class="top-submits">
+                  <input class="username" autocomplete="off" placeholder="Username *Optional*" type="text" id="uname" name="uname" disabled><br>
+                  <input class="submit-button" type="submit" value="Static Demo" disabled><div class="loading-div" id="loading-comment"></div>
+                </div>
+                <input class="comment-text" autocomplete="off" placeholder="Comments are read-only on the static GitHub Pages demo" type="text" id="comment" name="comment" disabled>
+              </form>
+            </div>
+            <div id="horizontal-bar"></div>
+            <div class="text-comments" id="comments-id">
+                <div class="the-comments"><em class="username-text">muma</em><p class="comment-text">Tracker info looks good so far, will look back for stories shortly x</p></div>
+                <div class="the-comments"><em class="username-text">Gran</em><p class="comment-text">You are so clever getting the website fixed. Have a good rest of your day. xxx&lt;DIVIDERGran</p></div>
+                <div class="the-comments"><em class="username-text">Gran</em><p class="comment-text">Loved all the photos. The roses are beautiful. Your meal was huge.xxx</p></div>
+                <div class="the-comments"><em class="username-text">B</em><p class="comment-text">Can’t believe you went to the states to watch football 😂</p></div>
+            </div>
+        </div>
+</body>
+</html>

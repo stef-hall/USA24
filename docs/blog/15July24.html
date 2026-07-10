@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../styles.css">
+    <script src="../script.js"></script>
+    <link rel="icon" href="../icon.png" type="image/icon type">
+    <script src="https://code.jquery.com/jquery-3.5.1.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400..900&display=swap" rel="stylesheet">
+    <title>Blog - 15th July '24</title>
+</head>
+<body id="body">
+    <iframe name="votar" id="votar" style="display:none;"></iframe>
+    <div class="nav">
+        <a id="home-button" href="../index.html"><img src="../home.png"/><p>Home</p></a>
+        <a id="blog-button" class="active-nav" href="../blog/17September24.html"><img src="../blog.png"/><p>Blog</p></a>
+        <a id="tracker-button" href="../tracker.html"><img src="../map.png"/><p>Tracker</p></a>
+        <a id="photos-button" href="../gallery.html"><img src="../gallery.png"/><p>Gallery</p></a>
+    </div>
+
+    <div class="banner">
+        <a class="arrow left" href="14July24.html">&lt;</a>
+        <p id="thtitle">15th July '24</p>
+        <a class="arrow right" href="16July24.html">&gt;</a>
+    </div>
+
+    
+    <div class="image-container">
+        <picture><source media="(min-width:700px)" srcset="../travelling_1.webp"><img src="../travelling_2.webp" onload="this.style.opacity=1"></picture><div class="overlay-text">Type of Day: <div class="bold-overlay">Travelling</div></div>
+    </div>
+
+    <div style="margin-bottom:5vh;height:20vh;width:100%;background-color:red;display:flex;flex-direction:column;text-align:center;"><h1 style="margin:auto;"><i style="color:#14104d;">[The Website Will Automatically Direct to This Page.]</i><br><br>I Will Keep Updates on the Page of Whatever <strong style="font-weight:800;">*CURRENT DAY I AM IN*.</strong></h1><p>Remeber. My Accurate and Current day for my timezone, can be found on the <a href="../tracker.html">tracker page next to "Local Day"</a><br></p></div>
+    
+    
+
+    <div class="googlemaps" id="googlemaps">
+        <div id="map"></div>
+        <div id="capture"></div>
+        <script>
+          var r = 3877;
+          var src = new URL("../days/15July24/KML/ut4.kml?dummy=" + r, window.location.href).href;
+          function initMap() {
+            map = new google.maps.Map(document.getElementById("map"), {center: new google.maps.LatLng(0, 0), zoom: 1.2, mapTypeId: "satellite", gestureHandling: "greedy"});
+            var kmlLayer = new google.maps.KmlLayer(src, {preserveViewport: false, map: map});
+            kmlLayer.addListener("click", function(event) {
+              document.getElementById("capture").innerHTML = event.featureData.infoWindowHtml;
+            });
+          }
+        </script>
+        <script async src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDhUSS2wtUxN2lk8LuIAjSFVY9LRkQxGP8&callback=initMap"></script>
+    </div>
+    <div class="" style="display:flex;flex-direction:column;">
+      <div class="dropdown" id="dropdown">
+        <button class="dropbtn">Stats...</button>
+        <div class="dropdown-content">
+          <em>Distance Covered:</em>
+          <h1 id="distance">N/A</h1>
+          <script>GetDisNow(`<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+
+	<name>Untitled</name>
+	<gx:CascadingStyle kml:id="__managed_style_28C496A5E130FEADB848">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/rpc/cc/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>6</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_1CE200268630FEADB848">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/rpc/cc/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_012AE4302530FEADB848">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_1CE200268630FEADB848</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_28C496A5E130FEADB848</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Placemark id="0D39F2426430FEADB848">
+		<name>My Travels</name>
+		<LookAt>
+			<longitude>-115.301349747487</longitude>
+			<latitude>35.89454985298291</latitude>
+			<altitude>1206.445023566399</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>256237.9390188307</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_012AE4302530FEADB848</styleUrl>
+		<LineString>
+			<coordinates>-118.3709766527357,34.18790213305888,0 -118.5977097262391,34.417257059128,0 -118.5920473660611,34.42104464171729,0 -118.5967563775197,34.4240769604866,0 -118.5980076559171,34.4268700164066,0 -118.5984388683548,34.42603075934898,0 -118.5978682634795,34.42752224344014,0 -118.5978804112073,34.42753537863567,0 -118.598471234609,34.42714991092886,0 -118.5985771494496,34.42699641016321,0 -118.600512441746,34.42401040969998,0 -118.5993197160173,34.42308579954695,0 -118.5993316525778,34.42305675186581,0 -118.5993880435875,34.42311597001633,0 -118.5992638386329,34.42317283879468,0 -118.5993329358896,34.4230526475054,0 -118.5993461309366,34.42299047650869,0 -118.5993155280101,34.42303583171167,0 -118.5993086461692,34.42302466720194,0 -118.5935454094013,34.4215163043343,0 	-118.5943538326049,34.4184122669127,0 -118.583105665871,34.42311536226511,0 -118.5764171872918,34.40855805024378,0 -118.5695412118312,34.38737640454638,0 -118.5560071614118,34.36451639164783,0 -118.5489639711564,34.35281759546689,0 -118.5328565348752,34.34616271661459,0 -118.5085078121867,34.33429252415543,0 -118.4915023314844,34.3164126312651,0 -118.4659573929834,34.28953700567588,0 -118.4432173520641,34.26566536513893,0 -118.408965266518,34.23275073496669,0 -118.3885170643741,34.22655906142199,0 -118.3775570676004,34.22664190334607,0 -118.36852458914,34.22188174823273,0 -118.3583007649313,34.22074296049536,0 -118.3567839213483,34.21960974985832,0 -118.3575395067893,34.21895900617033,0 -118.364809701446,34.21895549495272,0 -118.3632692178751,34.20847941482858,0 -118.3701732830365,34.20841650981866,0 -118.3703023799202,34.20090742968143,0 -118.368837196105,34.20114983027607,0 </coordinates>
+		</LineString>
+	</Placemark>
+
+    
+</Document>
+</kml>
+`)</script>
+        </div>
+      </div>
+    </div>
+
+    <div class="desc-box" id="desc-box"><div class="description" id="youseeabadmutha"><p>Code Uber red. This is my only form of communication currently. Unbelievable.<br><br>My goddamn phone. Has most likely fallen from my pocket on the biggest ride at magic mountain.<br><br>I repeat, my phone is likely in one billion pieces. I will find out by 9pm tonight when the park closes.<br><br>I am uncontac-able.<br><br><br>I am phone less. My photos, gone, my SIM card, gone. My apps my everything. Gone.<br><br>I will keep you guys as posted as I can which is not at all. Seriously, this is absolutely as good as I can get for the foreseeable future.<br><br>I will struggle to sign into WhatsApp without a SIM card and my phone number. I will struggle to sign into my emails because of two factor authentication. 2 factor will *likely* lock me out of every form of communication I can imagine so far. Good on me for being so tech savvy right… Jesus thank god for this website. I am seriously as bad as anything situation currently. I am writing this from a display iPad in an At&amp;T phone store.<br><br><br>This is total worse case scenario. I started off thinking today might be one of the best of my life…<br><br>Signing out. For god knows how long.</p></div></div>
+
+    
+    <div class="gallery" id="gallery">
+          <a><i id="slideRight" class="fa fa-chevron-right"></i></a>
+          <div class="main-photo" id="main-photoid">
+                <img id="slidePic1" class="carowheel" src="../days/15July24/Pics/IMG_0045.jpeg">
+                <img id="slidePic2" class="carowheel" src="../days/15July24/Pics/IMG_1928.jpeg">
+                <em id="the-main-caption"></em>
+                <script>photo_up(`../days/15July24/Pics/IMG_0045.jpeg`, `Here’s me looking pissed off at an At&amp;T store. Dad I can’t do a call tonight either.`, `1`, `2`)</script>
+          </div>
+          <a><i id="slideLeft" class="fa fa-chevron-left"></i></a>
+          <div class="slideNumberDots">
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/15July24/Pics/IMG_0045.jpeg`, `Here’s me looking pissed off at an At&amp;T store. Dad I can’t do a call tonight either.`, `1`, `2`)" id="slideDot1" data-slide="1" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/15July24/Pics/IMG_1928.jpeg`, `Six flags more like I&#039;m about to be sick flags. Not good`, `2`, `2`)" id="slideDot2" data-slide="2" class="slideDot"></a></div>
+          </div>
+        </div>
+    <div class="comments">
+            <div class="comment-box" autocomplete="off">
+              <form id="theForm" name="theForm" onsubmit="return false;">
+                <div class="top-submits">
+                  <input class="username" autocomplete="off" placeholder="Username *Optional*" type="text" id="uname" name="uname" disabled><br>
+                  <input class="submit-button" type="submit" value="Static Demo" disabled><div class="loading-div" id="loading-comment"></div>
+                </div>
+                <input class="comment-text" autocomplete="off" placeholder="Comments are read-only on the static GitHub Pages demo" type="text" id="comment" name="comment" disabled>
+              </form>
+            </div>
+            <div id="horizontal-bar"></div>
+            <div class="text-comments" id="comments-id">
+                <div class="the-comments"><em class="username-text">B</em><p class="comment-text">🤘😔</p></div>
+                <div class="the-comments"><em class="username-text">Gran</em><p class="comment-text">hello Stefan. Are you ok? Missed your blog.Couldn&amp;#039;t decipher your photo message.  love you. Take care xxx</p></div>
+                <div class="the-comments"><em class="username-text">Gran</em><p class="comment-text">Dear Dear Stefan I am so sad for you and your lost phone. Maybe tonight you will get it back.Love you so much. you must feel so lost xxx</p></div>
+                <div class="the-comments"><em class="username-text">Mum</em><p class="comment-text">Really bad news!!! Was wondering why I had not heard from you all day. Got message to say lost phone and no call tonight. Try and keep us posted on Phone situation xx</p></div>
+                <div class="the-comments"><em class="username-text">Dad</em><p class="comment-text">Bugger ... my fingers are very crossed that you are able to recover some key bits tonite, hope it works out. Love ya xx</p></div>
+                <div class="the-comments"><em class="username-text">Anonymous</em><p class="comment-text">Hey breather, sure it&amp;#039;ll be a hot minute till you see this but seriously hoping you can recover at least the sim or some kinda access back into your life. We&amp;#039;ll be holding out for you, in fairness if anyone is gonna be able to get it sorted mate it&amp;#039;s you ❤️ Love you lots lil man </p></div>
+            </div>
+        </div>
+</body>
+</html>

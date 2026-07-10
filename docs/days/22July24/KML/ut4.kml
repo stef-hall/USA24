@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+
+	<name>Untitled</name>
+	<gx:CascadingStyle kml:id="__managed_style_28C496A5E130FEADB848">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/rpc/cc/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>6</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_1CE200268630FEADB848">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/rpc/cc/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_012AE4302530FEADB848">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_1CE200268630FEADB848</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_28C496A5E130FEADB848</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Placemark id="0D39F2426430FEADB848">
+		<name>My Travels</name>
+		<LookAt>
+			<longitude>-115.301349747487</longitude>
+			<latitude>35.89454985298291</latitude>
+			<altitude>1206.445023566399</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>256237.9390188307</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_012AE4302530FEADB848</styleUrl>
+		<LineString>
+			<coordinates>-111.66952857758073,35.186371794003236,0 -111.6694678926018,35.18644396218954,0 -111.6696476844248,35.18639400604664,0 -111.669523967534,35.18644027415215,0 -111.6694357060936,35.18639685589372,0 -111.661730138689,35.19202408849745,0 -111.6512399354127,35.19953993152379,0 -111.6524269805398,35.20014418292356,0 -111.6518890299943,35.20032586067468,0 -111.6463002270384,35.19830997768009,0 -111.646630112168,35.19807485216647,0 -111.6460233741548,35.19891631792783,0 -111.6459885892567,35.19895018081665,0 -111.6450134403833,35.19848024698057,0 -111.6139296204462,35.20534608996003,0 -111.5820681549215,35.22510362775002,0 -111.5421786511226,35.28336125954681,0 -111.568432458823,35.35193899031042,0 -111.5656994628031,35.4400285376181,0 -111.5407193010241,35.53272041778408,0 -111.5218356354089,35.62126540123264,0 -111.4915867620597,35.71120891058267,0 -111.4485336303903,35.79388280962755,0 -111.4148307885788,35.86727500207203,0 -111.4229479060615,35.85586947857948,0 -111.4235028718705,35.85546777586998,0 -111.5268105828311,35.8847952168769,0 -111.7816061900107,35.95264169390867,0 -111.807308541715,36.01702967196332,0 -111.8293909170775,36.03915559131283,0 -111.8260576018242,36.04434243872393,0 -111.8269430660753,36.0436153086238,0 -111.8533090968727,36.03274268101531,0 -111.8533137069194,36.03272696494687,0 -111.8533553649782,36.03274494412917,0 -111.8532505911885,36.03280261162299,0 -111.8533153833,36.03271820585805,0 -111.8528652750997,36.03284955028075,0 -111.8842620403616,36.00983514919506,0 -111.8922080845683,36.01083213466779,0 -111.8911101390718,36.00979856218771,0 -111.9107829387148,36.0101510057608,0 -111.9245965966135,36.00452227986977,0 -111.924561057344,36.0045006964691,0 </coordinates>
+		</LineString>
+	</Placemark>
+
+    <name>Untitled</name><Style id="icon-1899-0288D1-normal"><IconStyle><color>ffd18802</color><scale>1</scale><Icon><href>https://cdn-icons-png.freepik.com/512/3687/3687416.png</href> </Icon><hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/></IconStyle><LabelStyle><scale>0</scale></LabelStyle></Style>
+<StyleMap id="icon-1899-0288D1"><Pair><key>normal</key><styleUrl>#icon-1899-0288D1-normal</styleUrl> </Pair><Pair><key>highlight</key><styleUrl>#icon-1899-0288D1-highlight</styleUrl></Pair></StyleMap><Placemark>
+	  <name></name>
+	  <description ><![CDATA[<img name="zoomspective_x1"  style="border-radius:8px;background-color:black;margin:0px;" src="https://stefusa24.replit.app/days/22July24/Pics/IMG_0145.jpeg" height="200" width="auto" /><br><br>]]></description>
+	  <styleUrl>#icon-1899-0288D1</styleUrl>
+	  <ExtendedData>
+		<Data name="gx_media_links">
+		  <value><![CDATA[https://stefusa24.replit.app/days/22July24/Pics/IMG_0145.jpeg]]></value>
+		</Data>
+	  </ExtendedData>
+	  <Point><coordinates>
+		  -111.66101410191385,35.192547632109665,0
+		</coordinates></Point></Placemark><Placemark>
+	  <name></name>
+	  <description ><![CDATA[<img name="zoomspective_x1"  style="border-radius:8px;background-color:black;margin:0px;" src="https://stefusa24.replit.app/days/22July24/Pics/IMG_0149.jpeg" height="200" width="auto" /><br><br>]]></description>
+	  <styleUrl>#icon-1899-0288D1</styleUrl>
+	  <ExtendedData>
+		<Data name="gx_media_links">
+		  <value><![CDATA[https://stefusa24.replit.app/days/22July24/Pics/IMG_0149.jpeg]]></value>
+		</Data>
+	  </ExtendedData>
+	  <Point><coordinates>
+		  -111.5659902844535,35.42213488768411,0
+		</coordinates></Point></Placemark><Placemark>
+	  <name></name>
+	  <description ><![CDATA[<img name="zoomspective_x1"  style="border-radius:8px;background-color:black;margin:0px;" src="https://stefusa24.replit.app/days/22July24/Pics/IMG_0156.jpeg" height="200" width="auto" /><br><br>]]></description>
+	  <styleUrl>#icon-1899-0288D1</styleUrl>
+	  <ExtendedData>
+		<Data name="gx_media_links">
+		  <value><![CDATA[https://stefusa24.replit.app/days/22July24/Pics/IMG_0156.jpeg]]></value>
+		</Data>
+	  </ExtendedData>
+	  <Point><coordinates>
+		  -111.4940225157887,35.70811917920114,0
+		</coordinates></Point></Placemark><Placemark>
+	  <name></name>
+	  <description ><![CDATA[<img name="zoomspective_x1"  style="border-radius:8px;background-color:black;margin:0px;" src="https://stefusa24.replit.app/days/22July24/Pics/IMG_0183.jpeg" height="200" width="auto" /><br><br>]]></description>
+	  <styleUrl>#icon-1899-0288D1</styleUrl>
+	  <ExtendedData>
+		<Data name="gx_media_links">
+		  <value><![CDATA[https://stefusa24.replit.app/days/22July24/Pics/IMG_0183.jpeg]]></value>
+		</Data>
+	  </ExtendedData>
+	  <Point><coordinates>
+		  -111.82595664191396,36.045222354018286,0
+		</coordinates></Point></Placemark><Placemark>
+	  <name></name>
+	  <description ><![CDATA[<img name="zoomspective_x1"  style="border-radius:8px;background-color:black;margin:0px;" src="https://stefusa24.replit.app/days/22July24/Pics/IMG_0217.jpeg" height="200" width="auto" /><br><br>]]></description>
+	  <styleUrl>#icon-1899-0288D1</styleUrl>
+	  <ExtendedData>
+		<Data name="gx_media_links">
+		  <value><![CDATA[https://stefusa24.replit.app/days/22July24/Pics/IMG_0217.jpeg]]></value>
+		</Data>
+	  </ExtendedData>
+	  <Point><coordinates>
+		  -111.92137240749247,36.0052802505721,0
+		</coordinates></Point></Placemark>
+</Document>
+</kml>

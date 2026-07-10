@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../styles.css">
+    <script src="../script.js"></script>
+    <link rel="icon" href="../icon.png" type="image/icon type">
+    <script src="https://code.jquery.com/jquery-3.5.1.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400..900&display=swap" rel="stylesheet">
+    <title>Blog - 28th June '24</title>
+</head>
+<body id="body">
+    <iframe name="votar" id="votar" style="display:none;"></iframe>
+    <div class="nav">
+        <a id="home-button" href="../index.html"><img src="../home.png"/><p>Home</p></a>
+        <a id="blog-button" class="active-nav" href="../blog/17September24.html"><img src="../blog.png"/><p>Blog</p></a>
+        <a id="tracker-button" href="../tracker.html"><img src="../map.png"/><p>Tracker</p></a>
+        <a id="photos-button" href="../gallery.html"><img src="../gallery.png"/><p>Gallery</p></a>
+    </div>
+
+    <div class="banner">
+        <a class="arrow left" href="27June24.html">&lt;</a>
+        <p id="thtitle">28th June '24</p>
+        <a class="arrow right" href="29June24.html">&gt;</a>
+    </div>
+
+    
+    <div class="image-container">
+        <picture><source media="(min-width:700px)" srcset="../travelling_1.webp"><img src="../travelling_2.webp" onload="this.style.opacity=1"></picture><div class="overlay-text">Type of Day: <div class="bold-overlay">Travelling</div></div>
+    </div>
+
+    
+    
+    
+
+    <div class="googlemaps" id="googlemaps">
+        <div id="map"></div>
+        <div id="capture"></div>
+        <script>
+          var r = 4608;
+          var src = new URL("../days/28June24/KML/ut4.kml?dummy=" + r, window.location.href).href;
+          function initMap() {
+            map = new google.maps.Map(document.getElementById("map"), {center: new google.maps.LatLng(0, 0), zoom: 1.2, mapTypeId: "satellite", gestureHandling: "greedy"});
+            var kmlLayer = new google.maps.KmlLayer(src, {preserveViewport: false, map: map});
+            kmlLayer.addListener("click", function(event) {
+              document.getElementById("capture").innerHTML = event.featureData.infoWindowHtml;
+            });
+          }
+        </script>
+        <script async src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDhUSS2wtUxN2lk8LuIAjSFVY9LRkQxGP8&callback=initMap"></script>
+    </div>
+    <div class="" style="display:flex;flex-direction:column;">
+      <div class="dropdown" id="dropdown">
+        <button class="dropbtn">Stats...</button>
+        <div class="dropdown-content">
+          <em>Distance Covered:</em>
+          <h1 id="distance">N/A</h1>
+          <script>GetDisNow(`<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+
+	<name>Untitled</name>
+	<gx:CascadingStyle kml:id="__managed_style_28C496A5E130FEADB848">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/rpc/cc/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>6</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_1CE200268630FEADB848">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/rpc/cc/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_012AE4302530FEADB848">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_1CE200268630FEADB848</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_28C496A5E130FEADB848</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Placemark id="0D39F2426430FEADB848">
+		<name>My Travels</name>
+		<LookAt>
+			<longitude>-115.301349747487</longitude>
+			<latitude>35.89454985298291</latitude>
+			<altitude>1206.445023566399</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>256237.9390188307</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_012AE4302530FEADB848</styleUrl>
+		<LineString>
+			<coordinates>-119.8293757737147,39.29691609645369,0 -119.8094667004295,39.22462410663129,0 -119.7821734284661,39.23156033545546,0 -119.766479259876,39.23841383357249,0 -119.834919216207,39.30807290923445,0 -119.8348882767841,39.30821180827862,0 -119.8347692612962,39.30833548146303,0 -119.8329133629998,39.30758381425907,0 -119.7567097174995,39.25440760817905,0 -119.7655157057067,39.23824806027101,0 -119.7401734947292,38.93653561449777,0 -119.4494775142589,38.51078728790781,0 -119.4613064247236,38.47553377687828,0 -119.4547462245462,38.38962492873949,0 -119.416592836675,38.35465788741649,0 -119.3141814873249,38.31867941574453,0 -119.2274628340656,38.2559662201196,0 </coordinates>
+		</LineString>
+	</Placemark>
+
+    <name>Untitled</name><Style id="icon-1899-0288D1-normal"><IconStyle><color>ffd18802</color><scale>1</scale><Icon><href>https://cdn-icons-png.freepik.com/512/3687/3687416.png</href> </Icon><hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/></IconStyle><LabelStyle><scale>0</scale></LabelStyle></Style>
+<StyleMap id="icon-1899-0288D1"><Pair><key>normal</key><styleUrl>#icon-1899-0288D1-normal</styleUrl> </Pair><Pair><key>highlight</key><styleUrl>#icon-1899-0288D1-highlight</styleUrl></Pair></StyleMap><Placemark>
+	  <name></name>
+	  <description ><![CDATA[<img name="zoomspective_x1"  style="border-radius:8px;background-color:black;margin:0px;" src="https://stefusa24.replit.app/days/28June24/Pics/IMG_1381.jpeg" height="200" width="auto" /><br><br>]]></description>
+	  <styleUrl>#icon-1899-0288D1</styleUrl>
+	  <ExtendedData>
+		<Data name="gx_media_links">
+		  <value><![CDATA[https://stefusa24.replit.app/days/28June24/Pics/IMG_1381.jpeg]]></value>
+		</Data>
+	  </ExtendedData>
+	  <Point><coordinates>
+		  -119.45001010112655,38.51170542568663,0
+		</coordinates></Point></Placemark><Placemark>
+	  <name></name>
+	  <description ><![CDATA[<img name="zoomspective_x1"  style="border-radius:8px;background-color:black;margin:0px;" src="https://stefusa24.replit.app/days/28June24/Pics/B47566FF-037A-45AD-9C6C-622F0423C53D.jpeg" height="200" width="auto" /><br><br>]]></description>
+	  <styleUrl>#icon-1899-0288D1</styleUrl>
+	  <ExtendedData>
+		<Data name="gx_media_links">
+		  <value><![CDATA[https://stefusa24.replit.app/days/28June24/Pics/B47566FF-037A-45AD-9C6C-622F0423C53D.jpeg]]></value>
+		</Data>
+	  </ExtendedData>
+	  <Point><coordinates>
+		  -119.2404049239901,38.26673249471306,0
+		</coordinates></Point></Placemark>
+</Document>
+</kml>
+`)</script>
+        </div>
+      </div>
+    </div>
+
+    <div class="desc-box" id="desc-box"><div class="description" id="youseeabadmutha"><p>Had litteraly zero coverage this whole day (currently writing this on the 29th) and navigated my way all the way down to Yosemite through nothing but road signs that only pointed to a town near I entrance that I&#039;d memorised. A town called &quot;Lee Vinning&quot; strange. Anyway started out the day in my besuitful pine tree drive in campground which was funny. Then made my way to a local lake and did a big walk up to a gazebo on a hill which was very pretty. Anyway then started making my way down south on US 395, which was pretty standard driving however I began to see my first glimpses of that famous white Yosemite granite. Which got me very exicted haha. I pulled over at one point to try my luck fishing which went how it goes everytime lol, but other than that it was just driving until the very end. I did however pull into another small town called Bridgeport which is where the tracking for this day ends and ordered a &quot;side&quot; of chicken wings to get me started.<br><br>Well, as you&#039;ll see in the photo they were very far from any New Zealand side lol. <br><br>Anyway then made my way towards the entrance of tioga road. The one of two ways, and much less common, entrance into Yosemite, something I had been lining up for months :) the caddilac sure took its time climbing the hills into Yosemite, and sure loves bombing down those hills. But eventually I found myself at an incredibily stunning lake called Tenaya Lake, which, I called my home for the night as the sun setting on those massive white stones.</p></div></div>
+
+    <div class="spotify-song" id="spotify-song">
+        <div class="sony-monkey"><img data-src="../monkey_bg.webp" class="lazy"></div>
+        <h1 id="SOTD">Song Of The Day</h1>
+        <iframe id="THESONG" style="border-radius:12px" src="https://open.spotify.com/embed/track/1hIQPCM3oWXrpnXmgTDaKG?utm_source=generator" width="100%" height="100%" frameborder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    </div>
+    <div class="gallery" id="gallery">
+          <a><i id="slideRight" class="fa fa-chevron-right"></i></a>
+          <div class="main-photo" id="main-photoid">
+                <img id="slidePic1" class="carowheel" src="../days/28June24/Pics/B47566FF-037A-45AD-9C6C-622F0423C53D.jpeg">
+                <img id="slidePic2" class="carowheel" src="../days/28June24/Pics/IMG_1381.jpeg">
+                <img id="slidePic3" class="carowheel" src="../days/28June24/Pics/IMG_1382.jpeg">
+                <em id="the-main-caption"></em>
+                <script>photo_up(`../days/28June24/Pics/B47566FF-037A-45AD-9C6C-622F0423C53D.jpeg`, `11 full size chicken wings. This was the side I ordered`, `1`, `3`)</script>
+          </div>
+          <a><i id="slideLeft" class="fa fa-chevron-left"></i></a>
+          <div class="slideNumberDots">
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/28June24/Pics/B47566FF-037A-45AD-9C6C-622F0423C53D.jpeg`, `11 full size chicken wings. This was the side I ordered`, `1`, `3`)" id="slideDot1" data-slide="1" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/28June24/Pics/IMG_1381.jpeg`, `Didn&#039;t have any luck, but I never do lol`, `2`, `3`)" id="slideDot2" data-slide="2" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/28June24/Pics/IMG_1382.jpeg`, `Tenaya lake, photos don&#039;t do it one percent the justice`, `3`, `3`)" id="slideDot3" data-slide="3" class="slideDot"></a></div>
+          </div>
+        </div>
+    <div class="comments">
+            <div class="comment-box" autocomplete="off">
+              <form id="theForm" name="theForm" onsubmit="return false;">
+                <div class="top-submits">
+                  <input class="username" autocomplete="off" placeholder="Username *Optional*" type="text" id="uname" name="uname" disabled><br>
+                  <input class="submit-button" type="submit" value="Static Demo" disabled><div class="loading-div" id="loading-comment"></div>
+                </div>
+                <input class="comment-text" autocomplete="off" placeholder="Comments are read-only on the static GitHub Pages demo" type="text" id="comment" name="comment" disabled>
+              </form>
+            </div>
+            <div id="horizontal-bar"></div>
+            <div class="text-comments" id="comments-id">
+                <div class="the-comments"><em class="username-text">gran</em><p class="comment-text">how is your day going Stefan? Have a god day. Are you in the desert? Love you xxx</p></div>
+            </div>
+        </div>
+</body>
+</html>

@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../styles.css">
+    <script src="../script.js"></script>
+    <link rel="icon" href="../icon.png" type="image/icon type">
+    <script src="https://code.jquery.com/jquery-3.5.1.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400..900&display=swap" rel="stylesheet">
+    <title>Blog - 17th July '24</title>
+</head>
+<body id="body">
+    <iframe name="votar" id="votar" style="display:none;"></iframe>
+    <div class="nav">
+        <a id="home-button" href="../index.html"><img src="../home.png"/><p>Home</p></a>
+        <a id="blog-button" class="active-nav" href="../blog/17September24.html"><img src="../blog.png"/><p>Blog</p></a>
+        <a id="tracker-button" href="../tracker.html"><img src="../map.png"/><p>Tracker</p></a>
+        <a id="photos-button" href="../gallery.html"><img src="../gallery.png"/><p>Gallery</p></a>
+    </div>
+
+    <div class="banner">
+        <a class="arrow left" href="16July24.html">&lt;</a>
+        <p id="thtitle">17th July '24</p>
+        <a class="arrow right" href="18July24.html">&gt;</a>
+    </div>
+
+    
+    <div class="image-container">
+        <picture><source media="(min-width:700px)" srcset="../exploring_3.webp"><img src="../exploring_2.webp" onload="this.style.opacity=1"></picture><div class="overlay-text">Type of Day: <div class="bold-overlay">Exploring</div></div>
+    </div>
+
+    
+    
+    
+
+    <div class="googlemaps" id="googlemaps">
+        <div id="map"></div>
+        <div id="capture"></div>
+        <script>
+          var r = 2914;
+          var src = new URL("../days/17July24/KML/ut4.kml?dummy=" + r, window.location.href).href;
+          function initMap() {
+            map = new google.maps.Map(document.getElementById("map"), {center: new google.maps.LatLng(0, 0), zoom: 1.2, mapTypeId: "satellite", gestureHandling: "greedy"});
+            var kmlLayer = new google.maps.KmlLayer(src, {preserveViewport: false, map: map});
+            kmlLayer.addListener("click", function(event) {
+              document.getElementById("capture").innerHTML = event.featureData.infoWindowHtml;
+            });
+          }
+        </script>
+        <script async src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDhUSS2wtUxN2lk8LuIAjSFVY9LRkQxGP8&callback=initMap"></script>
+    </div>
+    <div class="" style="display:flex;flex-direction:column;">
+      <div class="dropdown" id="dropdown">
+        <button class="dropbtn">Stats...</button>
+        <div class="dropdown-content">
+          <em>Distance Covered:</em>
+          <h1 id="distance">N/A</h1>
+          <script>GetDisNow(`<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+
+	<name>Untitled</name>
+	<gx:CascadingStyle kml:id="__managed_style_28C496A5E130FEADB848">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/rpc/cc/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>6</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_1CE200268630FEADB848">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/rpc/cc/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_012AE4302530FEADB848">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_1CE200268630FEADB848</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_28C496A5E130FEADB848</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Placemark id="0D39F2426430FEADB848">
+		<name>My Travels</name>
+		<LookAt>
+			<longitude>-115.301349747487</longitude>
+			<latitude>35.89454985298291</latitude>
+			<altitude>1206.445023566399</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>256237.9390188307</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_012AE4302530FEADB848</styleUrl>
+		<LineString>
+			<coordinates>-117.4276710091295,33.25584582795207,0 -117.3864186151809,33.20777203927599,0 -117.3404571114317,33.16036144755311,0 -117.2538382121977,33.00200660449089,0 -117.2376811086113,32.93272354079004,0 -117.2356854494059,32.8301439305752,0 -117.2040468167661,32.75715131517179,0 -117.1639362094636,32.72347344986173,0 -117.1648370165255,32.70713157997707,0 -117.132990626759,32.69325840463082,0 -117.1111570963437,32.68112911456233,0 -117.1181516116449,32.71684064770173,0 -117.1041651993721,32.7192923917278,0 -117.1332390526917,32.77517506189928,0 -117.1633398576994,32.76768080248659,0 -117.0195663852693,32.7719145791305,0 -117.1110799906181,32.78389726118996,0 -117.1568022108785,32.77313800184766,0 
+</coordinates>
+		</LineString>
+	</Placemark>
+
+    
+</Document>
+</kml>
+`)</script>
+        </div>
+      </div>
+    </div>
+
+    <div class="desc-box" id="desc-box"><div class="description" id="youseeabadmutha"><p>just to re-iterate, I do not have access to any of the following:<br>Text, Calls, Whatsapp, Instagram, Any Email/Gmail, iMessage, Messenger Piegeon.<br><br>well i made it to San Diego off nothing but will power and trial and error. I am currently in the san diego public libary writing this (which i found by sheer luck). I arrived in this morning. the drive from LA to san diego is listed as being 2 hours, and my excursion took me 6.5 hours, and ended with me at a rest area 40 miles from SanDo and basically arrived and fell asleep in my seat.<br><br>navigation is down to my sense of direction. remebering every street name i see and i cannot actually stress this enough: the caddilacs built in compass lol<br><br><br>once it got dark i kept getting lost, before eventually finding the i-5 and almost shedding a tear when i saw the first San diego sign. anyway was a total doozy. to recap ive driven from santa clarita to san diego off the compass built into my rear view mirror. there WERE three things that hadnt failed me once on my trip. My phone, the caddy, and Chipotle. Now it is just the caddy and Chipotle... dark days, i owe my life to both of them.<br><br>for fi - firstly your comments are keeping me alive bless. also importantly, i saw two aircraft carriers and a dozen battleships this morning in san diego, all of which i havent got a single photo of lol. the aircraft carriers were sweet. theyre like if you took one of the sky scrapers and put it down horizontal in the water. so cool<br><br>for Dadman - the only pro so far of this, is without a phone, i listened to the radio for probally the first time of my own choosing. and despite most stations being total grbage. some were seriously, really cool. with really cool radio hosts and total bangers. one i found played nothing but 70s and 80s and 90s and you would of loved every song they played haha was thinking of ya. i put one as the song of the day *yesterday* so thats cool so make sure to check that out.<br><br>for muma - could you let scott and nancy know the situation? i feel terribile i havent got any way to contact them and i was just talking with Nance the other day about days and theres a fair they said sounded really cool. also love ya<br><br>for bubman - im praying a phone store can help me out man. i dont know how ill send a photo of my phone to you guys, but by god is it totally wrecked lol. no falling off a dryer in japan or car door wrecked haha. but im praying.<br><br>for tilda - love u missing you tonnes i cant even see photos of you im heart broken.<br><br>for mum + dad - There is a possibile route i have convienced in my head of accessing my email again and would take involment from you guys. only issue is if i need you guys to do it which i will keep you super posted about, i will not be able to give fast tech response seeing as im talking throuhg a website right now. so.. yea. but ill let you guys know<br><br>in other news. uh, ill probally get a phone soon cause im sick of getting lost driving or having to ask random people what the time is every 10 mintues. oh and look at me man i made it! ive travelled the ENTIRE west coast of the United States!!! whattt thats incredibile!!! bought my car in Washington State and here i am in San Diego!<br><br>to celebrate this. i have landed on a name for my mighty stallion... Norah. officaly making the caddy. a Californian girl. cause they really are the sweetest in the world, thank you beach boys. oh and i keep fixing stuff on her like i fixed all of the interior lights. mainly cause i didnt have a phone torch anymore and didnt have a choice but thats cool.<br><br></p></div></div>
+
+    <div class="spotify-song" id="spotify-song">
+        <div class="sony-monkey"><img data-src="../monkey_bg.webp" class="lazy"></div>
+        <h1 id="SOTD">Song Of The Day</h1>
+        <iframe id="THESONG" style="border-radius:12px" src="https://open.spotify.com/embed/track/0mwr3py9MZIOdvOrI31h6r?utm_source=generator" width="100%" height="100%" frameborder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    </div>
+    <div class="gallery" id="gallery">
+          <a><i id="slideRight" class="fa fa-chevron-right"></i></a>
+          <div class="main-photo" id="main-photoid">
+                <img id="slidePic1" class="carowheel" src="../days/17July24/Pics/Screenshot(1).png">
+                <em id="the-main-caption"></em>
+                <script>photo_up(`../days/17July24/Pics/Screenshot(1).png`, `i got stuck in that penisula for like 30 minutes in the dark last night. birds eye view is so different to at night on the ground i thought i was in the suburbs i only found out that was a penisula like 5 minutes ago`, `1`, `1`)</script>
+          </div>
+          <a><i id="slideLeft" class="fa fa-chevron-left"></i></a>
+          <div class="slideNumberDots">
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/17July24/Pics/Screenshot(1).png`, `i got stuck in that penisula for like 30 minutes in the dark last night. birds eye view is so different to at night on the ground i thought i was in the suburbs i only found out that was a penisula like 5 minutes ago`, `1`, `1`)" id="slideDot1" data-slide="1" class="slideDot"></a></div>
+          </div>
+        </div>
+    <div class="comments">
+            <div class="comment-box" autocomplete="off">
+              <form id="theForm" name="theForm" onsubmit="return false;">
+                <div class="top-submits">
+                  <input class="username" autocomplete="off" placeholder="Username *Optional*" type="text" id="uname" name="uname" disabled><br>
+                  <input class="submit-button" type="submit" value="Static Demo" disabled><div class="loading-div" id="loading-comment"></div>
+                </div>
+                <input class="comment-text" autocomplete="off" placeholder="Comments are read-only on the static GitHub Pages demo" type="text" id="comment" name="comment" disabled>
+              </form>
+            </div>
+            <div id="horizontal-bar"></div>
+            <div class="text-comments" id="comments-id">
+                <div class="the-comments"><em class="username-text">Dad</em><p class="comment-text">Yo - hope you&amp;#039;re doing ok, &amp;amp; things are progressing with a phone. NB I have emailed you on your gmail address. Keen to hear your latest xx</p></div>
+                <div class="the-comments"><em class="username-text">dad</em><p class="comment-text">Yo - very pleased to hear from you (that is an understatement actually - I was beginning to get concerned).  We&amp;#039;ll do whatever we can to help you, just let us know. Nb it is currently ~0900 Thurs morning &amp;amp; I&amp;#039;m back at work now &amp;amp; Mumma is actually up here skiing with Linda &amp;amp; bros. We&amp;#039;re about to go &amp;amp; ski with them for an hour then will come back to my computer ~1000 NZ time (ie in ~75mins) to see if there is any update/instructions from you. PS Get a phone ASAP!! :) xx</p></div>
+                <div class="the-comments"><em class="username-text">Gran</em><p class="comment-text">hi Stefan so god to see your blog, Have been worried about you,.It must be so hard for you. Have you got the sim card from your phone? Hope you can get a new phone soon.Thanks for your blogs. Love you very much.Take god care of yourself xxx</p></div>
+                <div class="the-comments"><em class="username-text">Dad again (still see &amp;#039;dad&amp;#039; one too)</em><p class="comment-text">Yo - 1015 &amp;amp; nothing heard, but we have some questions we&amp;#039;d like to know about please:   1. Phone - happy to hear details, but primarily want to know when you expect to be back up &amp;amp; running again on a phone.   2. Money - we assume you&amp;#039;re now on your credit card, please confirm you&amp;#039;re all good re $$.   3. Emails - plse let us know what we can to help you get back up on emails.   Also, Mum has let Scot &amp;amp; Nancy know you are phoneless (nb they expect you from 26/7);  &amp;amp; finally we MUST hear from you somehow every NZ day please.  Love you lots, looking forward to response &amp;amp; update soon xx </p></div>
+            </div>
+        </div>
+</body>
+</html>

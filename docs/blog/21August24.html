@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../styles.css">
+    <script src="../script.js"></script>
+    <link rel="icon" href="../icon.png" type="image/icon type">
+    <script src="https://code.jquery.com/jquery-3.5.1.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400..900&display=swap" rel="stylesheet">
+    <title>Blog - 21st August '24</title>
+</head>
+<body id="body">
+    <iframe name="votar" id="votar" style="display:none;"></iframe>
+    <div class="nav">
+        <a id="home-button" href="../index.html"><img src="../home.png"/><p>Home</p></a>
+        <a id="blog-button" class="active-nav" href="../blog/17September24.html"><img src="../blog.png"/><p>Blog</p></a>
+        <a id="tracker-button" href="../tracker.html"><img src="../map.png"/><p>Tracker</p></a>
+        <a id="photos-button" href="../gallery.html"><img src="../gallery.png"/><p>Gallery</p></a>
+    </div>
+
+    <div class="banner">
+        <a class="arrow left" href="20August24.html">&lt;</a>
+        <p id="thtitle">21st August '24</p>
+        <a class="arrow right" href="22August24.html">&gt;</a>
+    </div>
+
+    
+    <div class="image-container">
+        <picture><source media="(min-width:700px)" srcset="../exploring_3.webp"><img src="../exploring_2.webp" onload="this.style.opacity=1"></picture><div class="overlay-text">Type of Day: <div class="bold-overlay">Exploring</div></div>
+    </div>
+
+    
+    
+    
+
+    <div class="googlemaps" id="googlemaps">
+        <div id="map"></div>
+        <div id="capture"></div>
+        <script>
+          var r = 6421;
+          var src = new URL("../days/21August24/KML/ut4.kml?dummy=" + r, window.location.href).href;
+          function initMap() {
+            map = new google.maps.Map(document.getElementById("map"), {center: new google.maps.LatLng(0, 0), zoom: 1.2, mapTypeId: "satellite", gestureHandling: "greedy"});
+            var kmlLayer = new google.maps.KmlLayer(src, {preserveViewport: false, map: map});
+            kmlLayer.addListener("click", function(event) {
+              document.getElementById("capture").innerHTML = event.featureData.infoWindowHtml;
+            });
+          }
+        </script>
+        <script async src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDhUSS2wtUxN2lk8LuIAjSFVY9LRkQxGP8&callback=initMap"></script>
+    </div>
+    <div class="" style="display:flex;flex-direction:column;">
+      <div class="dropdown" id="dropdown">
+        <button class="dropbtn">Stats...</button>
+        <div class="dropdown-content">
+          <em>Distance Covered:</em>
+          <h1 id="distance">N/A</h1>
+          <script>GetDisNow(`<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+
+	<name>Untitled</name>
+	<gx:CascadingStyle kml:id="__managed_style_28C496A5E130FEADB848">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/rpc/cc/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>6</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_1CE200268630FEADB848">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/rpc/cc/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_012AE4302530FEADB848">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_1CE200268630FEADB848</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_28C496A5E130FEADB848</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Placemark id="0D39F2426430FEADB848">
+		<name>My Travels</name>
+		<LookAt>
+			<longitude>-115.301349747487</longitude>
+			<latitude>35.89454985298291</latitude>
+			<altitude>1206.445023566399</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>256237.9390188307</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_012AE4302530FEADB848</styleUrl>
+		<LineString>
+			<coordinates>-73.87866796001222,41.19326743766776,0 -73.87857257395413,41.1932492908474,0 -73.8785743341538,41.19334203660599,0 -73.87853116735246,41.19331684898696,0 -73.8786414731982,41.1932955589529,0 -73.87855513959553,41.19334170132986,0 -73.87864340103593,41.19320465721301,0 -73.8785967976543,41.19326689284406,0 -73.87860300026264,41.19322251066676,0 -73.87858682318952,41.19332229722402,0 -73.87859160087433,41.19321559559665,0 -73.87861507020321,41.19325243406109,0 -73.87858288369503,41.19333310987911,0 -73.87871406047967,41.19328436911217,0 -73.87857768691507,41.19316031694523,0 -73.87860551483359,41.1933304276701,0 -73.87863879098919,41.19325771466008,0 -73.88100215240743,41.19328805714957,0 -73.88254827826646,41.18966531477999,0 -73.88282798237529,41.19004011158011,0 -73.88254727243807,41.18992372885457,0 -73.88274416334357,41.18992519568763,0 -73.88277509256628,41.19008495476208,0 -73.88249865739968,41.19020179849229,0 -73.88279805898097,41.19001995310298,0 -73.88284931697174,41.18986023011625,0 -73.8828708139005,41.19039533663652,0 -73.94327105961176,40.79941086009219,0 -73.97742496456308,40.75281114790732,0 -73.9801212230546,40.75805433483023,0 -73.98780662573314,40.75470618907451,0 -73.98332943215405,40.74594869282183,0 -73.97045457742547,40.7490726700434,0 -73.9702614583764,40.75382562823681,0 -73.97726573356047,40.75195007778614,0 -74.04455638497512,40.68863009572093,0 -74.01596185758153,40.70138257466322,0 -74.01511972776987,40.70193075113064,0 -74.01432337322859,40.70420353855712,0 -73.94217467041392,40.66928846463128,0 -73.93190937448604,40.66885598633782,0 -73.98114716346346,40.68918073772893,0 -73.99701327827751,40.72227593831633,0 -73.9783034253862,40.7526032645418,0 -73.98478528491592,40.75380278755049,0 -73.9845129449256,40.75513382718979,0 -73.98739012758502,40.75456492108219,0 -73.98741066462732,40.75359759856085,0 -73.98674287840164,40.75406283609639,0 -73.98704764440096,40.75385618027369,0 </coordinates>
+		</LineString>
+	</Placemark>
+
+    <name>Untitled</name><Style id="icon-1899-0288D1-normal"><IconStyle><color>ffd18802</color><scale>1</scale><Icon><href>https://cdn-icons-png.freepik.com/512/3687/3687416.png</href> </Icon><hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/></IconStyle><LabelStyle><scale>0</scale></LabelStyle></Style>
+<StyleMap id="icon-1899-0288D1"><Pair><key>normal</key><styleUrl>#icon-1899-0288D1-normal</styleUrl> </Pair><Pair><key>highlight</key><styleUrl>#icon-1899-0288D1-highlight</styleUrl></Pair></StyleMap><Placemark>
+	  <name></name>
+	  <description ><![CDATA[<img name="zoomspective_x1"  style="border-radius:8px;background-color:black;margin:0px;" src="https://stefusa24.replit.app/days/21August24/Pics/IMG_1420.jpeg" height="200" width="auto" /><br><br>]]></description>
+	  <styleUrl>#icon-1899-0288D1</styleUrl>
+	  <ExtendedData>
+		<Data name="gx_media_links">
+		  <value><![CDATA[https://stefusa24.replit.app/days/21August24/Pics/IMG_1420.jpeg]]></value>
+		</Data>
+	  </ExtendedData>
+	  <Point><coordinates>
+		  -73.9703162226014,40.74915604289156,0
+		</coordinates></Point></Placemark><Placemark>
+	  <name></name>
+	  <description ><![CDATA[<img name="zoomspective_x1"  style="border-radius:8px;background-color:black;margin:0px;" src="https://stefusa24.replit.app/days/21August24/Pics/IMG_1465.jpeg" height="200" width="auto" /><br><br>]]></description>
+	  <styleUrl>#icon-1899-0288D1</styleUrl>
+	  <ExtendedData>
+		<Data name="gx_media_links">
+		  <value><![CDATA[https://stefusa24.replit.app/days/21August24/Pics/IMG_1465.jpeg]]></value>
+		</Data>
+	  </ExtendedData>
+	  <Point><coordinates>
+		  -73.987904814765,40.75468466417231,0
+		</coordinates></Point></Placemark><Placemark>
+	  <name></name>
+	  <description ><![CDATA[<img name="zoomspective_x1"  style="border-radius:8px;background-color:black;margin:0px;" src="https://stefusa24.replit.app/days/21August24/Pics/IMG_1441.jpeg" height="200" width="auto" /><br><br>]]></description>
+	  <styleUrl>#icon-1899-0288D1</styleUrl>
+	  <ExtendedData>
+		<Data name="gx_media_links">
+		  <value><![CDATA[https://stefusa24.replit.app/days/21August24/Pics/IMG_1441.jpeg]]></value>
+		</Data>
+	  </ExtendedData>
+	  <Point><coordinates>
+		  -74.04452115028359,40.68860929247341,0
+		</coordinates></Point></Placemark>
+</Document>
+</kml>
+`)</script>
+        </div>
+      </div>
+    </div>
+
+    <div class="desc-box" id="desc-box"><div class="description" id="youseeabadmutha"><p>I’m writing this at mid day, but I really can’t figure out how the ticket conductors do it on the trains here. I’m good at looking for patterns man and it shouldn’t be that hard, but they have it downnnn. And they always know exactly who to check the ticket of and not? But like there’s no lights or checks or things he flicks over there’s nothing he strolled the whole carriage spotted like me and three other dudes out of the 30 in here, checked our tickets and just left… for that many people, for that many carriages, for that many trains, each and every day, there’s no way they can remember person for person exactly who had and had not paid a ticket so far right?? But I just cannot come up with any other way they have checked my ticket perfectly on every single train so far.<br><br>I’m home bound on the Hudson line writing this right now so I’d respond to some comments I thought :)<br><br>Gran - yea on the line that goes up the Hudson River I can always find a seat and the train is huge. On the subway which I’ve only used today that was actually a bit of a pinch to find a seat, and I was standing for most of it actually<br><br>Mum - thanks for your kind words haha❤️<br><br>So today I started out awakening in my fine chariot as I often do, before heading straight to New York City! Why wait right! It’s so exciting to think about it’s like this massive party on this island that I know I can just catch a train down to and be apart of. The vibes in nyc are really awesome haha :)<br><br>Once I was there I had this cool idea on the train and I had some cool check points I wanted to see, and so if you zoom in on very central New York on my tracker, and you look out for it, you can see I walked in the shape of a heart and it popped up on the tracker haha.<br><br>Well after I finished getting my “$0.99 fresh pizza” lunch, exploring all the locations around central NY. I decided to catch a train down to Manhatten for the first time with the purpose of catching the ferry out to Liberty Island !!! So I caught my first subway so far down to Battery park (the very tip) which was also an experience but really not as bad as I’ve heard lol. Walked around for a bit and then…<br><br>For the first time in my life…<br><br>I actually lay eyes on her. The woman of my dreams…<br><br>Lady Liberty 🗽 <br><br>Man she’s beautiful, the Statue of Liberty for me at least, utterly summarizes my entire experiences travelling. My savings account which I had for travellings photo has been of the state of Liberty since I got my job, the idea of freedom is fundamentally intertwined with my desire to explore and learn I mean this was really.. really special to me.<br><br><br>So after taking her in still from NYC which actually it’s not that huge from main city which is funny lol but anyway caught the last ferry to Liberty Island, stepped off, walked around the base, looked up… and mannnnn there she was. shed a tear 😪 <br><br>Then took the wrong train into Brooklyn, headed back up to Times Square to round out the night with some more “$0.99 fresh pizza”, and now I’m on the train home!<br><br>I feel like I really managed to nail out all the famous things in other city’s pretty easily, or the downtown was very small, but New York is realllly a bigger fish lol. I feel like I’ve been going ham and cheese and i haven’t touched on anything like Brooklyn or Central Park or anything in Manhatten yet.. it’s crazy!<br><br><br>I’m still kinda just rambling and getting reminded by photos I upload or notes I’d written down. But I had a blinder from my adventures in the world. And this blinder is probably the most profound one I’d think… as I was strolling back tonight through Times Square, I saw a man kneeling on a  plastic garbage bag by the corner of the food stand he was running.. after seeing such bizarre stuff 24/7 it was weird it stuck with me, anyway In a heartbeat I kinda took note of the direction he was facing just to check something…<br> and sure enough, he was facing just off east. Directly towards Mecca.<br><br> He was praying, and using a garbage bag as a prayer mat..<br><br>But anyway there’s a nice message of “life finds a way” for you folk out there, and an insight to the life quality of many in big Apple unfortunately.<br><br>Love you guys<br><br><br></p></div></div>
+
+    <div class="spotify-song" id="spotify-song">
+        <div class="sony-monkey"><img data-src="../monkey_bg.webp" class="lazy"></div>
+        <h1 id="SOTD">Song Of The Day</h1>
+        <iframe id="THESONG" style="border-radius:12px" src="https://open.spotify.com/embed/track/2YkIDPL5lGhRhomCq4S2RO?utm_source=generator" width="100%" height="100%" frameborder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    </div>
+    <div class="gallery" id="gallery">
+          <a><i id="slideRight" class="fa fa-chevron-right"></i></a>
+          <div class="main-photo" id="main-photoid">
+                <img id="slidePic1" class="carowheel" src="../days/21August24/Pics/IMG_1418.jpeg">
+                <img id="slidePic2" class="carowheel" src="../days/21August24/Pics/IMG_1420.jpeg">
+                <img id="slidePic3" class="carowheel" src="../days/21August24/Pics/IMG_1434.jpeg">
+                <img id="slidePic4" class="carowheel" src="../days/21August24/Pics/IMG_1441.jpeg">
+                <img id="slidePic5" class="carowheel" src="../days/21August24/Pics/IMG_1447.jpeg">
+                <img id="slidePic6" class="carowheel" src="../days/21August24/Pics/IMG_1460.jpeg">
+                <img id="slidePic7" class="carowheel" src="../days/21August24/Pics/IMG_1462.jpeg">
+                <img id="slidePic8" class="carowheel" src="../days/21August24/Pics/IMG_1465.jpeg">
+                <em id="the-main-caption"></em>
+                <script>photo_up(`../days/21August24/Pics/IMG_1418.jpeg`, `Chrysler building :) look at those gargoyles!`, `1`, `8`)</script>
+          </div>
+          <a><i id="slideLeft" class="fa fa-chevron-left"></i></a>
+          <div class="slideNumberDots">
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/21August24/Pics/IMG_1418.jpeg`, `Chrysler building :) look at those gargoyles!`, `1`, `8`)" id="slideDot1" data-slide="1" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/21August24/Pics/IMG_1420.jpeg`, `UN headquarters that’s a neat one right!`, `2`, `8`)" id="slideDot2" data-slide="2" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/21August24/Pics/IMG_1434.jpeg`, `Beautiful New York skyline 🏙️`, `3`, `8`)" id="slideDot3" data-slide="3" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/21August24/Pics/IMG_1441.jpeg`, `This has been a longggg time coming 🗽`, `4`, `8`)" id="slideDot4" data-slide="4" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/21August24/Pics/IMG_1447.jpeg`, `Me and my girl don’t tell Norah`, `5`, `8`)" id="slideDot5" data-slide="5" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/21August24/Pics/IMG_1460.jpeg`, `I will return one day`, `6`, `8`)" id="slideDot6" data-slide="6" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/21August24/Pics/IMG_1462.jpeg`, `The subway nyoom`, `7`, `8`)" id="slideDot7" data-slide="7" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/21August24/Pics/IMG_1465.jpeg`, `Times Square at night. Not like the movies thattt much actually`, `8`, `8`)" id="slideDot8" data-slide="8" class="slideDot"></a></div>
+          </div>
+        </div>
+    <div class="comments">
+            <div class="comment-box" autocomplete="off">
+              <form id="theForm" name="theForm" onsubmit="return false;">
+                <div class="top-submits">
+                  <input class="username" autocomplete="off" placeholder="Username *Optional*" type="text" id="uname" name="uname" disabled><br>
+                  <input class="submit-button" type="submit" value="Static Demo" disabled><div class="loading-div" id="loading-comment"></div>
+                </div>
+                <input class="comment-text" autocomplete="off" placeholder="Comments are read-only on the static GitHub Pages demo" type="text" id="comment" name="comment" disabled>
+              </form>
+            </div>
+            <div id="horizontal-bar"></div>
+            <div class="text-comments" id="comments-id">
+                <div class="the-comments"><em class="username-text">Gran</em><p class="comment-text">Are the trains comfortable and do you always get a seat? Have a good day today seeing more amazing things.Thanks for writing your blog. Love you .Take care xxx</p></div>
+                <div class="the-comments"><em class="username-text">Mum</em><p class="comment-text">You must either look like a criminal, a person too poor looking to have paid or a FOREIGNER!!!!! Keep up the great blogs xx</p></div>
+                <div class="the-comments"><em class="username-text">Mum</em><p class="comment-text">Such an amazing you for you. Love hearing about your adventures and the thought provoking moments that have come to pass for you during your travels. You never cease to impress me Stefan with your ability to look at life and the satisfaction you get from what you undertake. A real self awareness - love you so much xx  </p></div>
+                <div class="the-comments"><em class="username-text">Gran</em><p class="comment-text">Wow Stefan what a day you have had. Seeing the statue of liberty ,what an awe inspiring thing to see and walk around. Then back to faithful caddy. You write amazing blogs Stefan. you are very talented. Love you lots. Take care of yourself xxx</p></div>
+                <div class="the-comments"><em class="username-text">Dad</em><p class="comment-text">Good blog, G. Glad you&amp;#039;re enjoying New York - I thought you would. Are you going to the 911/Twin Towers site memorial? Central Park is cool too, but don&amp;#039;t think there&amp;#039;s much in Brooklyn. Take care, and keep us posted. Love ya lots xx</p></div>
+            </div>
+        </div>
+</body>
+</html>

@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../styles.css">
+    <script src="../script.js"></script>
+    <link rel="icon" href="../icon.png" type="image/icon type">
+    <script src="https://code.jquery.com/jquery-3.5.1.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400..900&display=swap" rel="stylesheet">
+    <title>Blog - 15th September '24</title>
+</head>
+<body id="body">
+    <iframe name="votar" id="votar" style="display:none;"></iframe>
+    <div class="nav">
+        <a id="home-button" href="../index.html"><img src="../home.png"/><p>Home</p></a>
+        <a id="blog-button" class="active-nav" href="../blog/17September24.html"><img src="../blog.png"/><p>Blog</p></a>
+        <a id="tracker-button" href="../tracker.html"><img src="../map.png"/><p>Tracker</p></a>
+        <a id="photos-button" href="../gallery.html"><img src="../gallery.png"/><p>Gallery</p></a>
+    </div>
+
+    <div class="banner">
+        <a class="arrow left" href="14September24.html">&lt;</a>
+        <p id="thtitle">15th September '24</p>
+        <a class="arrow right" href="16September24.html">&gt;</a>
+    </div>
+
+    
+    <div class="image-container">
+        <picture><source media="(min-width:700px)" srcset="../travelling_1.webp"><img src="../travelling_2.webp" onload="this.style.opacity=1"></picture><div class="overlay-text">Type of Day: <div class="bold-overlay">Travelling</div></div>
+    </div>
+
+    
+    
+    
+
+    <div class="googlemaps" id="googlemaps">
+        <div id="map"></div>
+        <div id="capture"></div>
+        <script>
+          var r = 4815;
+          var src = new URL("../days/15September24/KML/ut4.kml?dummy=" + r, window.location.href).href;
+          function initMap() {
+            map = new google.maps.Map(document.getElementById("map"), {center: new google.maps.LatLng(0, 0), zoom: 1.2, mapTypeId: "satellite", gestureHandling: "greedy"});
+            var kmlLayer = new google.maps.KmlLayer(src, {preserveViewport: false, map: map});
+            kmlLayer.addListener("click", function(event) {
+              document.getElementById("capture").innerHTML = event.featureData.infoWindowHtml;
+            });
+          }
+        </script>
+        <script async src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDhUSS2wtUxN2lk8LuIAjSFVY9LRkQxGP8&callback=initMap"></script>
+    </div>
+    <div class="" style="display:flex;flex-direction:column;">
+      <div class="dropdown" id="dropdown">
+        <button class="dropbtn">Stats...</button>
+        <div class="dropdown-content">
+          <em>Distance Covered:</em>
+          <h1 id="distance">N/A</h1>
+          <script>GetDisNow(`<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+
+	<name>Untitled</name>
+	<gx:CascadingStyle kml:id="__managed_style_28C496A5E130FEADB848">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/rpc/cc/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>6</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_1CE200268630FEADB848">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/rpc/cc/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_012AE4302530FEADB848">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_1CE200268630FEADB848</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_28C496A5E130FEADB848</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Placemark id="0D39F2426430FEADB848">
+		<name>My Travels</name>
+		<LookAt>
+			<longitude>-115.301349747487</longitude>
+			<latitude>35.89454985298291</latitude>
+			<altitude>1206.445023566399</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>256237.9390188307</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_012AE4302530FEADB848</styleUrl>
+		<LineString>
+			<coordinates>-96.75228118787454,32.93502065290019,0 -97.10811146544023,32.75895017202269,0 -97.10479399198397,32.75748752991925,0 -97.10255669438941,32.7570803789727,0 -97.09768655718965,32.754791155488,0 -97.09282047624738,32.74782110510824,0 -97.09295946650977,32.7479149791872,0 -97.09318886588619,32.74766084734199,0 -97.09304924360499,32.74812104167031,0 -97.09291143519259,32.74787913731929,0 -97.09297290775476,32.74792573295007,0 -97.09297281333619,32.74858796068914,0 -97.09284265534681,32.74826420939783,0 -97.09288925872845,32.74787466044801,0 -97.09262656988305,32.74785869292239,0 -97.09294461612865,32.74789799885223,0 -97.09308589817685,32.74804447780619,0 -97.09354229280454,32.74848012722353,0 -97.09317348906499,32.74806006814609,0 -97.09145246598646,32.74762183011638,0 -97.09089729943973,32.74894444274978,0 -97.09569878885252,32.75200111328881,0 -97.10112487790528,32.75651699591891,0 -97.10812219427629,32.75900637268346,0 -97.10806930446728,32.75890796914022,0 -97.10810232916577,32.75910896717828,0 -97.10805069664224,32.75901006072085,0 -97.10812554703756,32.75904044511985,0 -97.10808648736878,32.75901400021534,0 -97.10809880876644,32.75906571655791,0 -97.10802689203723,32.7590915747292,0 -97.10814029918714,32.75867264720868,0 -97.1080838889788,32.75866577404808,0 -97.10818455563589,32.75850727225911,0 -97.10810702303155,32.75867034218531,0 -97.10810241298481,32.75857214818966,0 -97.10818966859682,32.75868417232554,0 -97.10813661114975,32.75871707129549,0 -97.10804709242387,32.75871648456227,0 -97.10812261337145,32.75861799720001,0 -97.10802747877045,32.75865768551152,0 -97.10813803607329,32.75876530914825,0 -97.1081045084606,32.75875168855559,0 -97.10813309075041,32.75860919620168,0 -97.10806217984958,32.75868626780134,0 -97.1081734915237,32.75874703659933,0 -97.1080889181207,32.75860546625476,0 -97.10808774465426,32.75873831942003,0 -97.10814373576744,32.75865957143974,0 -97.10802588620885,32.75865567385476,0 -97.10807953038915,32.7587702125616,0 -97.10806628698214,32.75870646818798,0 -97.10807735109432,32.75872151370417,0 -97.10802563475175,32.75851565416228,0 -97.10811926061018,32.75857881180268,0 -97.10805983291669,32.7585809910975,0 -97.10816578017278,32.75860412515026,0 -97.10809176796778,32.75864833968949,0 -97.10816117012604,32.7586491778798,0 -97.10821179682119,32.75871149732988,0 -97.10806352095409,32.75865500330251,0 -97.10816267886861,32.75867658670317,0 -97.09770818249983,32.75552637412469,0 -97.09756971345944,32.75529490786861,0 -97.0975783468197,32.75524285624991,0 -97.09863010802967,32.75572506713937,0 -97.09855785602433,32.75554892144422,0 </coordinates>
+		</LineString>
+	</Placemark>
+
+    
+</Document>
+</kml>
+`)</script>
+        </div>
+      </div>
+    </div>
+
+    <div class="desc-box" id="desc-box"><div class="description" id="youseeabadmutha"><p>I am writing this here at half time at AT&amp;T stadium. The cowboys are being destroyed unfortunately. Ceedee my favourite guy had one cool catch which was about the only thing that’s gone our way so far, I’m also surrounded by fans of the opposing teams.<br><br> Half time score: 16-35<br><br><br><br><br>Well we lost very very badly in the game unfortunately, it was embarrassing and we are being made fun of it around the entire world. It was so so much fun when we felt like we were still kinda in the running’s for it, and I can imagine if a game was close or neck and neck for most of it. It would be so interesting and fun.<br><br>However there is one combination which is no fun. And that is a blow out. Where you didn’t even stand a chance of coming back. When they had 4 touchdowns in you with a quarter left, so you take out your quarterback you just paid 240 million dollars to play. For a quarter of the entire game. That’s what a blow out truly was, esoicslly in a game where we were the overdogs. Meant to destroy the saints and victory lap around them. Totally embarrassing and unfortunately a tough memory. But the first ish half of the quarter was actually incredible. I kept leaping out of my seat instinctually I was so excited and everyone around me screaming at the top of their lungs it was fantastic it was impossible not to leap and scream with joy when your favourite guy actually caught the most incredible catch of the season against two guys… that stuff was awesome…. I just wish the whole game could of been somewhat like that haha<br><br>Then I had a really good dinner :)<br><br>Make sure so check out the 12th where I talked about Christian Rappers aswel<br><br><br>Love you guys</p></div></div>
+
+    <div class="spotify-song" id="spotify-song">
+        <div class="sony-monkey"><img data-src="../monkey_bg.webp" class="lazy"></div>
+        <h1 id="SOTD">Song Of The Day</h1>
+        <iframe id="THESONG" style="border-radius:12px" src="https://open.spotify.com/embed/track/43DeSV93pJPT4lCZaWZ6b1?utm_source=generator" width="100%" height="100%" frameborder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    </div>
+    <div class="gallery" id="gallery">
+          <a><i id="slideRight" class="fa fa-chevron-right"></i></a>
+          <div class="main-photo" id="main-photoid">
+                <img id="slidePic1" class="carowheel" src="../days/15September24/Pics/E107DCAE-ED07-4B1A-A800-F66AE90C7AFF.jpeg">
+                <img id="slidePic2" class="carowheel" src="../days/15September24/Pics/IMG_2358.jpeg">
+                <img id="slidePic3" class="carowheel" src="../days/15September24/Pics/IMG_2369.jpeg">
+                <img id="slidePic4" class="carowheel" src="../days/15September24/Pics/IMG_2403.jpeg">
+                <img id="slidePic5" class="carowheel" src="../days/15September24/Pics/IMG_2404.jpeg">
+                <img id="slidePic6" class="carowheel" src="../days/15September24/Pics/IMG_2407.jpeg">
+                <em id="the-main-caption"></em>
+                <script>photo_up(`../days/15September24/Pics/E107DCAE-ED07-4B1A-A800-F66AE90C7AFF.jpeg`, `This fantastic view of the field and seats`, `1`, `6`)</script>
+          </div>
+          <a><i id="slideLeft" class="fa fa-chevron-left"></i></a>
+          <div class="slideNumberDots">
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/15September24/Pics/E107DCAE-ED07-4B1A-A800-F66AE90C7AFF.jpeg`, `This fantastic view of the field and seats`, `1`, `6`)" id="slideDot1" data-slide="1" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/15September24/Pics/IMG_2358.jpeg`, `The stadium - look like an Ailen mothership, you can actually see yourself in the reflection of it`, `2`, `6`)" id="slideDot2" data-slide="2" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/15September24/Pics/IMG_2369.jpeg`, `Tom Brady is a commentator for this game today. Maybe the only nfl player you guys might lnkw`, `3`, `6`)" id="slideDot3" data-slide="3" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/15September24/Pics/IMG_2403.jpeg`, `My cool free towel they gave me`, `4`, `6`)" id="slideDot4" data-slide="4" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/15September24/Pics/IMG_2404.jpeg`, `Super Bowl champions… in the 70s`, `5`, `6`)" id="slideDot5" data-slide="5" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/15September24/Pics/IMG_2407.jpeg`, `Some guy offered me this gun for the caddy`, `6`, `6`)" id="slideDot6" data-slide="6" class="slideDot"></a></div>
+          </div>
+        </div>
+    <div class="comments">
+            <div class="comment-box" autocomplete="off">
+              <form id="theForm" name="theForm" onsubmit="return false;">
+                <div class="top-submits">
+                  <input class="username" autocomplete="off" placeholder="Username *Optional*" type="text" id="uname" name="uname" disabled><br>
+                  <input class="submit-button" type="submit" value="Static Demo" disabled><div class="loading-div" id="loading-comment"></div>
+                </div>
+                <input class="comment-text" autocomplete="off" placeholder="Comments are read-only on the static GitHub Pages demo" type="text" id="comment" name="comment" disabled>
+              </form>
+            </div>
+            <div id="horizontal-bar"></div>
+            <div class="text-comments" id="comments-id">
+                <div class="the-comments"><em class="username-text">Gran</em><p class="comment-text">What a fantastic photo of the ground. It&amp;#039;s huge and the big cowboys sign across the end, Shame about the score. You must have been there really early to get such a good photo.. Love you. Enjoy the experiencexxx</p></div>
+                <div class="the-comments"><em class="username-text">Gran</em><p class="comment-text">Oh Stefan did you run into the christian rappers again? Hope they treated you right. Love you very much.Take good carte of yourself xxx</p></div>
+                <div class="the-comments"><em class="username-text">Mum</em><p class="comment-text">Just reread the 12th comments and now understand your reference to Christian Rappers!!! So good to talk with you this afternoon and am very excited for you to finish off this adventure with a good sale of Caddy and the experience of catching the Silver Dog down to Houston and then the plane home. Love you so much xxx</p></div>
+            </div>
+        </div>
+</body>
+</html>

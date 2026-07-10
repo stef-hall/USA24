@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../styles.css">
+    <script src="../script.js"></script>
+    <link rel="icon" href="../icon.png" type="image/icon type">
+    <script src="https://code.jquery.com/jquery-3.5.1.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400..900&display=swap" rel="stylesheet">
+    <title>Blog - 18th August '24</title>
+</head>
+<body id="body">
+    <iframe name="votar" id="votar" style="display:none;"></iframe>
+    <div class="nav">
+        <a id="home-button" href="../index.html"><img src="../home.png"/><p>Home</p></a>
+        <a id="blog-button" class="active-nav" href="../blog/17September24.html"><img src="../blog.png"/><p>Blog</p></a>
+        <a id="tracker-button" href="../tracker.html"><img src="../map.png"/><p>Tracker</p></a>
+        <a id="photos-button" href="../gallery.html"><img src="../gallery.png"/><p>Gallery</p></a>
+    </div>
+
+    <div class="banner">
+        <a class="arrow left" href="17August24.html">&lt;</a>
+        <p id="thtitle">18th August '24</p>
+        <a class="arrow right" href="19August24.html">&gt;</a>
+    </div>
+
+    
+    <div class="image-container">
+        <picture><source media="(min-width:700px)" srcset="../travelling_1.webp"><img src="../travelling_2.webp" onload="this.style.opacity=1"></picture><div class="overlay-text">Type of Day: <div class="bold-overlay">Travelling</div></div>
+    </div>
+
+    
+    
+    
+
+    <div class="googlemaps" id="googlemaps">
+        <div id="map"></div>
+        <div id="capture"></div>
+        <script>
+          var r = 5630;
+          var src = new URL("../days/18August24/KML/ut4.kml?dummy=" + r, window.location.href).href;
+          function initMap() {
+            map = new google.maps.Map(document.getElementById("map"), {center: new google.maps.LatLng(0, 0), zoom: 1.2, mapTypeId: "satellite", gestureHandling: "greedy"});
+            var kmlLayer = new google.maps.KmlLayer(src, {preserveViewport: false, map: map});
+            kmlLayer.addListener("click", function(event) {
+              document.getElementById("capture").innerHTML = event.featureData.infoWindowHtml;
+            });
+          }
+        </script>
+        <script async src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDhUSS2wtUxN2lk8LuIAjSFVY9LRkQxGP8&callback=initMap"></script>
+    </div>
+    <div class="" style="display:flex;flex-direction:column;">
+      <div class="dropdown" id="dropdown">
+        <button class="dropbtn">Stats...</button>
+        <div class="dropdown-content">
+          <em>Distance Covered:</em>
+          <h1 id="distance">N/A</h1>
+          <script>GetDisNow(`<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+
+	<name>Untitled</name>
+	<gx:CascadingStyle kml:id="__managed_style_28C496A5E130FEADB848">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/rpc/cc/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>6</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_1CE200268630FEADB848">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/rpc/cc/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_012AE4302530FEADB848">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_1CE200268630FEADB848</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_28C496A5E130FEADB848</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Placemark id="0D39F2426430FEADB848">
+		<name>My Travels</name>
+		<LookAt>
+			<longitude>-115.301349747487</longitude>
+			<latitude>35.89454985298291</latitude>
+			<altitude>1206.445023566399</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>256237.9390188307</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_012AE4302530FEADB848</styleUrl>
+		<LineString>
+			<coordinates>-80.0437837125742,42.03238931151073,0 -80.04380123697226,42.03251454517434,0 -80.04382215227912,42.03237911113855,0 -80.04379360944037,42.03243650965582,0 -80.04369319424038,42.03260980550389,0 -80.04375765107577,42.03250838447551,0 -80.04378070130949,42.03259987294863,0 -80.04382881343369,42.03252246607284,0 -80.04413156777625,42.0326064108331,0 -80.04373820506041,42.03258507888953,0 -80.0437698886544,42.03253005169521,0 -80.04378254532818,42.03244765758703,0 -80.04378438934688,42.03264345884512,0 -80.04391321919863,42.03249610498737,0 -80.04411698326473,42.03289755623977,0 -80.04394188530748,42.03284378633092,0 -80.04409208901231,42.0328994840777,0 -80.04409225665037,42.03287282962541,0 -80.0440426357836,42.03284097839336,0 -80.04399754114453,42.03287324872057,0 -80.04369604408745,42.03573168724964,0 -80.04367886118595,42.03570779882561,0 -80.04361465580766,42.03572607137452,0 -80.04373652867977,42.03580850739221,0 -80.04367249093954,42.03576018572064,0 -80.04365375890818,42.03575567068054,0 -80.04370591820474,42.04942463219933,0 -80.02126382221809,42.08268056400862,0 -79.94392245911739,42.12945614679568,0 -79.85130737570864,42.16891388321331,0 -79.78059831467647,42.2315285230035,0 -79.59561829556721,42.34083022323154,0 -79.5828201542861,42.34313025153043,0 -79.55238609582143,42.35626421407084,0 -79.5017588977511,42.38565401643736,0 -79.4328921577638,42.41911137041223,0 -79.38064651571156,42.46244851038089,0 -79.33211206730654,42.48776580759929,0 -79.32340241452171,42.48988417819272,0 -78.85088012866521,42.78190926386043,0 -78.84974397930539,42.82418219611598,0 -78.91152366224895,42.98811459913105,0 -78.87539718652523,43.00174730331806,0 -78.87652678918199,43.02422004781214,0 -78.89000016083575,43.04728771233567,0 -79.06144176617177,43.08131941598196,0 -79.07026170760307,43.08190304789979,0 -79.07323409810576,43.08005894538302,0 -79.07321356244299,43.08019624095697,0 -79.07327106229874,43.08016707193393,0 -79.07102102421138,43.08169132102568,0 -79.06415037818165,43.08378260586698,0 -79.06007224701257,43.082274911034,0 -79.05808729426684,43.08223982002306,0 -79.05804919086309,43.08219716888208,0 -79.05802907429548,43.08224071286906,0 -79.05803888112219,43.08223576754619,0 -79.05808375150046,43.08224394931508,0 -79.05808901805914,43.08223539682783,0 -79.0581008279226,43.08223215036985,0 -79.05811695096077,43.08224152786875,0 -79.02589231200389,43.0784784963609,0 -78.94280499220481,43.07328094740885,0 -78.89423518757003,43.05207975472398,0 -78.88010701812051,43.02162960356836,0 -78.88310831492323,42.9939279300789,0 -78.82251077024667,43.00193701769899,0 -78.81888960495482,42.99917860891971,0 -78.81814758565312,42.99818466762932,0 -78.81824033981277,42.99836959802924,0 -78.81892179146298,42.99917496279161,0 -78.81889372720629,42.99915563335446,0 -78.82005482428289,42.99962948799865,0 -78.7880638412343,42.98114799719305,0 -78.76672198638809,42.91241489343533,0 -78.79102953728687,42.85375886614886,0 -78.69713719714755,42.83407867107787,0 -78.60615282324913,42.79605699211672,0 -78.5900366929924,42.7210667709296,0 -78.57779701574414,42.70906987923502,0 -78.57779206272306,42.70906865261208,0 -78.57798465192515,42.70929497613203,0 -78.56588456511214,42.68389814944226,0 -78.55114113715133,42.65199941821142,0 -78.50827515893907,42.61346181413155,0 -78.47776917879483,42.55990165540794,0 -78.45366127137771,42.55142832878235,0 -78.38808917841423,42.55248791437988,0 </coordinates>
+		</LineString>
+	</Placemark>
+
+    
+</Document>
+</kml>
+`)</script>
+        </div>
+      </div>
+    </div>
+
+    <div class="desc-box" id="desc-box"><div class="description" id="youseeabadmutha"><p>Ok absurd life hack detected: municipal buildings are regarded as government and therefore public property, they often have public utilities, And they’re almost always closed on the weekend. Like no one in the world would roll up on the weekend how genius is that.<br><br><br>Well today was just driving through the absurd New York State haha, it’s got super weird vibes and so far hasn’t stopped raining!<br><br>I eventually made it to Buffalo which is a very Canadian feeling city lol felt like I was in this big stirring pot of cultures. However I did hear a lot of French to so that was cool.<br><br>Anyway drove through Buffalo on this interstate that was hundreds of meters in the air like seriously we drove higher than the Buffalo Bills stadium which is like a 90,000 person stadium it was so weird.<br><br>But then I was at Niagara Falls! The real legit Niagara Falls how incredible.<br><br><br>They’re maybe slightly less big than you’d imagine haha. They’re massive don’t get me wrong! But like not Grand Canyon big. Like the size of a building tho, it’s phenomenal. It is quite loud like I would have never stood a chance to making a phone call lol, but the mist was actually very obtrusive!! It was cold and sometimes would pick up pretty strong and really whipped the hell out of you sometimes actually haha. Also the place was packed out with tourists, but I’m a tourist so it’s alright.<br><br>The. I just kinda began driving till I got bored through New York state. Which is just such a weird place, the people are a bit funny but super friendly so far. And the geography is so weird?? I was driving through massive hills then bombing it down monster hills to get to where I ended up at tonight. It was so weird ? And then suddenly corn fields for another 30 miles haha. So weird. This place is probably the greenest vegative state I’ve seen so far. Michigan had trees and corn fields but this has very big trees and admitted smaller corn fields.<br><br>Anyway, saw a lot as I always do. Tomorrow is just kinda driving to New York :) New York New York!!<br><br><br>Oh and mum had a good song of the day - my distance left to New York haha</p></div></div>
+
+    <div class="spotify-song" id="spotify-song">
+        <div class="sony-monkey"><img data-src="../monkey_bg.webp" class="lazy"></div>
+        <h1 id="SOTD">Song Of The Day</h1>
+        <iframe id="THESONG" style="border-radius:12px" src="https://open.spotify.com/embed/track/66S14BkJDxgkYxLl5DCqOz?utm_source=generator" width="100%" height="100%" frameborder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    </div>
+    <div class="gallery" id="gallery">
+          <a><i id="slideRight" class="fa fa-chevron-right"></i></a>
+          <div class="main-photo" id="main-photoid">
+                <img id="slidePic1" class="carowheel" src="../days/18August24/Pics/IMG_1297.jpeg">
+                <img id="slidePic2" class="carowheel" src="../days/18August24/Pics/IMG_1302.jpeg">
+                <img id="slidePic3" class="carowheel" src="../days/18August24/Pics/IMG_1304.jpeg">
+                <img id="slidePic4" class="carowheel" src="../days/18August24/Pics/IMG_1316.jpeg">
+                <img id="slidePic5" class="carowheel" src="../days/18August24/Pics/IMG_1321.jpeg">
+                <img id="slidePic6" class="carowheel" src="../days/18August24/Pics/IMG_1323.jpeg">
+                <img id="slidePic7" class="carowheel" src="../days/18August24/Pics/IMG_1328.jpeg">
+                <em id="the-main-caption"></em>
+                <script>photo_up(`../days/18August24/Pics/IMG_1297.jpeg`, `One thing that really surprised me, is the water coming in before the fall the actual Niagara river, is diabolically scary lol. Like there isn’t a cm of the surface that isn’t anything lower than a grade 3 rapid. This massive wide river and all of it is scary looking`, `1`, `7`)</script>
+          </div>
+          <a><i id="slideLeft" class="fa fa-chevron-left"></i></a>
+          <div class="slideNumberDots">
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/18August24/Pics/IMG_1297.jpeg`, `One thing that really surprised me, is the water coming in before the fall the actual Niagara river, is diabolically scary lol. Like there isn’t a cm of the surface that isn’t anything lower than a grade 3 rapid. This massive wide river and all of it is scary looking`, `1`, `7`)" id="slideDot1" data-slide="1" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/18August24/Pics/IMG_1302.jpeg`, `It is a very sheer drop off. Super weird`, `2`, `7`)" id="slideDot2" data-slide="2" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/18August24/Pics/IMG_1304.jpeg`, `Niagara Falls ticked off the list hell yea!`, `3`, `7`)" id="slideDot3" data-slide="3" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/18August24/Pics/IMG_1316.jpeg`, `Massive boat for reference lol. The entire roof of that ship is covered in people shoulder to shoulder. It’s called the maid of the mist haha`, `4`, `7`)" id="slideDot4" data-slide="4" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/18August24/Pics/IMG_1321.jpeg`, `Corn sunset :)`, `5`, `7`)" id="slideDot5" data-slide="5" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/18August24/Pics/IMG_1323.jpeg`, `New York sunset. What a really weird and different state!`, `6`, `7`)" id="slideDot6" data-slide="6" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/18August24/Pics/IMG_1328.jpeg`, `When it got night time and I was in these huge trees it was actually spooky as hell. New York state vibe is un like anything I’ve seen so fsr`, `7`, `7`)" id="slideDot7" data-slide="7" class="slideDot"></a></div>
+          </div>
+        </div>
+    <div class="comments">
+            <div class="comment-box" autocomplete="off">
+              <form id="theForm" name="theForm" onsubmit="return false;">
+                <div class="top-submits">
+                  <input class="username" autocomplete="off" placeholder="Username *Optional*" type="text" id="uname" name="uname" disabled><br>
+                  <input class="submit-button" type="submit" value="Static Demo" disabled><div class="loading-div" id="loading-comment"></div>
+                </div>
+                <input class="comment-text" autocomplete="off" placeholder="Comments are read-only on the static GitHub Pages demo" type="text" id="comment" name="comment" disabled>
+              </form>
+            </div>
+            <div id="horizontal-bar"></div>
+            <div class="text-comments" id="comments-id">
+                <div class="the-comments"><em class="username-text">Mum</em><p class="comment-text">Your are ingenious at finding hacks that work for you Ha!!!</p></div>
+                <div class="the-comments"><em class="username-text">Gran</em><p class="comment-text">Well Stefan you are very good at finding your way to places you want to see -Niagra Falls awesome and the photo of the river before the falls is as you say very scary looking. I hope they don&amp;#039;t let you get anywhere near the edge. Well New York what an experience it will be. Hope you find somewhere safe to park caddy. Love you.Take care in the big city xxx</p></div>
+            </div>
+        </div>
+</body>
+</html>

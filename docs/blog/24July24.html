@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../styles.css">
+    <script src="../script.js"></script>
+    <link rel="icon" href="../icon.png" type="image/icon type">
+    <script src="https://code.jquery.com/jquery-3.5.1.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400..900&display=swap" rel="stylesheet">
+    <title>Blog - 24th July '24</title>
+</head>
+<body id="body">
+    <iframe name="votar" id="votar" style="display:none;"></iframe>
+    <div class="nav">
+        <a id="home-button" href="../index.html"><img src="../home.png"/><p>Home</p></a>
+        <a id="blog-button" class="active-nav" href="../blog/17September24.html"><img src="../blog.png"/><p>Blog</p></a>
+        <a id="tracker-button" href="../tracker.html"><img src="../map.png"/><p>Tracker</p></a>
+        <a id="photos-button" href="../gallery.html"><img src="../gallery.png"/><p>Gallery</p></a>
+    </div>
+
+    <div class="banner">
+        <a class="arrow left" href="23July24.html">&lt;</a>
+        <p id="thtitle">24th July '24</p>
+        <a class="arrow right" href="25July24.html">&gt;</a>
+    </div>
+
+    
+    <div class="image-container">
+        <picture><source media="(min-width:700px)" srcset="../travelling_1.webp"><img src="../travelling_2.webp" onload="this.style.opacity=1"></picture><div class="overlay-text">Type of Day: <div class="bold-overlay">Travelling</div></div>
+    </div>
+
+    
+    
+    
+
+    <div class="googlemaps" id="googlemaps">
+        <div id="map"></div>
+        <div id="capture"></div>
+        <script>
+          var r = 5446;
+          var src = new URL("../days/24July24/KML/ut4.kml?dummy=" + r, window.location.href).href;
+          function initMap() {
+            map = new google.maps.Map(document.getElementById("map"), {center: new google.maps.LatLng(0, 0), zoom: 1.2, mapTypeId: "satellite", gestureHandling: "greedy"});
+            var kmlLayer = new google.maps.KmlLayer(src, {preserveViewport: false, map: map});
+            kmlLayer.addListener("click", function(event) {
+              document.getElementById("capture").innerHTML = event.featureData.infoWindowHtml;
+            });
+          }
+        </script>
+        <script async src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDhUSS2wtUxN2lk8LuIAjSFVY9LRkQxGP8&callback=initMap"></script>
+    </div>
+    <div class="" style="display:flex;flex-direction:column;">
+      <div class="dropdown" id="dropdown">
+        <button class="dropbtn">Stats...</button>
+        <div class="dropdown-content">
+          <em>Distance Covered:</em>
+          <h1 id="distance">N/A</h1>
+          <script>GetDisNow(`<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+
+	<name>Untitled</name>
+	<gx:CascadingStyle kml:id="__managed_style_28C496A5E130FEADB848">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/rpc/cc/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>6</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_1CE200268630FEADB848">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/rpc/cc/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_012AE4302530FEADB848">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_1CE200268630FEADB848</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_28C496A5E130FEADB848</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Placemark id="0D39F2426430FEADB848">
+		<name>My Travels</name>
+		<LookAt>
+			<longitude>-115.301349747487</longitude>
+			<latitude>35.89454985298291</latitude>
+			<altitude>1206.445023566399</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>256237.9390188307</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_012AE4302530FEADB848</styleUrl>
+		<LineString>
+			<coordinates>-111.485082702815,36.9055399066181,0 -111.4791248460407,36.93597111854417,0 -111.4790980239506,36.93597585431946,0 -111.4791376703526,36.93597090899659,0 -111.4793010690809,36.94009275576197,0 -111.4808236901755,36.93977331746085,0 -111.4830322378422,36.94289674985869,0 -111.4867612627442,36.94731124680205,0 -111.4868037589933,36.94731246217801,0 -111.4869064373071,36.94739783186181,0 -111.4868488536323,36.9472672418104,0 -111.4868918527956,36.94731682076766,0 -111.4868805372263,36.94732645995631,0 -111.4856833499963,36.94665431514098,0 -111.4851384424711,36.94615898657305,0 -111.4841294289673,36.94614821582748,0 -111.4762741607721,36.93626511379791,0 -111.502480536275,36.95590823749615,0 -111.5724996664669,37.00139962605853,0 -111.6952766944763,37.08702852021631,0 -111.8004176114796,37.10048193581132,0 -111.9007453044056,37.1068831114444,0 -112.0237398428023,37.1713806409735,0 -112.1055618860872,37.11921976417035,0 -112.2803088346827,37.03965243821023,0 -112.524816971377,37.04364391512893,0 -112.524983519793,37.04364341221474,0 -112.5248631556635,37.04365187793709,0 -112.5249486510758,37.04361533283912,0 -112.5247575436835,37.04352656848453,0 -112.5333855227815,37.04820651489723,0 -112.5498419552056,37.10978629385026,0 -112.5897118875055,37.16139338856367,0 -112.6687116985229,37.19941874151626,0 -112.838482610225,37.23839957691057,0 -112.8843094223299,37.22655485387633,0 -112.9805704709847,37.20911041852285,0 -112.9800647870758,37.20894208647051,0 -112.9865283240685,37.19876167833544,0 -112.9863614403764,37.19788840975351,0 </coordinates>
+		</LineString>
+	</Placemark>
+
+    <name>Untitled</name><Style id="icon-1899-0288D1-normal"><IconStyle><color>ffd18802</color><scale>1</scale><Icon><href>https://cdn-icons-png.freepik.com/512/3687/3687416.png</href> </Icon><hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/></IconStyle><LabelStyle><scale>0</scale></LabelStyle></Style>
+<StyleMap id="icon-1899-0288D1"><Pair><key>normal</key><styleUrl>#icon-1899-0288D1-normal</styleUrl> </Pair><Pair><key>highlight</key><styleUrl>#icon-1899-0288D1-highlight</styleUrl></Pair></StyleMap><Placemark>
+	  <name></name>
+	  <description ><![CDATA[<img name="zoomspective_x1"  style="border-radius:8px;background-color:black;margin:0px;" src="https://stefusa24.replit.app/days/24July24/Pics/IMG_0300.jpeg" height="200" width="auto" /><br><br>]]></description>
+	  <styleUrl>#icon-1899-0288D1</styleUrl>
+	  <ExtendedData>
+		<Data name="gx_media_links">
+		  <value><![CDATA[https://stefusa24.replit.app/days/24July24/Pics/IMG_0300.jpeg]]></value>
+		</Data>
+	  </ExtendedData>
+	  <Point><coordinates>
+		  -111.57139382325308,37.00077279577566,0
+		</coordinates></Point></Placemark><Placemark>
+	  <name></name>
+	  <description ><![CDATA[<img name="zoomspective_x1"  style="border-radius:8px;background-color:black;margin:0px;" src="https://stefusa24.replit.app/days/24July24/Pics/IMG_0319.jpeg" height="200" width="auto" /><br><br>]]></description>
+	  <styleUrl>#icon-1899-0288D1</styleUrl>
+	  <ExtendedData>
+		<Data name="gx_media_links">
+		  <value><![CDATA[https://stefusa24.replit.app/days/24July24/Pics/IMG_0319.jpeg]]></value>
+		</Data>
+	  </ExtendedData>
+	  <Point><coordinates>
+		  -112.97830834383582,37.209658770965056,0
+		</coordinates></Point></Placemark>
+</Document>
+</kml>
+`)</script>
+        </div>
+      </div>
+    </div>
+
+    <div class="desc-box" id="desc-box"><div class="description" id="youseeabadmutha"><p>Today I will probably cross my first Timezone. From Pacific to Mountain time oooooh exciting. It puts me an hour forward. So when it was 5pm in NZT. That used to be 10pm for me. But now it’s 11pm. <br>My tracker page keeps *updated information* on my current and accurate timezones so all the information you’ll need will be on there :) well, off I go and start the day!<br><br><br>Well to start off the actual write up I found a total banger of a song so look forward to that<br><br>Well I woke up and pretty much hit the ground running, thought I shouldn’t waste anytime. Well I started my journey towards Zion however didn’t leave the town I started in before I realised I can go swimming at lake Powell. Which is exactly what I did as a quick side mission. Well let me tell you! It was excellent! The water was literally room temperature, the rocks were stunningly warm and the outside air was also so hot so it was just the perfect swimming conditions I could hardly get myself out of the water :) I found a big rock to do massive flips off into the water but yea. It was just above the page dam and the swimming area was called the chains which I assume was related lol.<br><br>Well then I did start the two hour drive up to Zion, I arrived from the eastern side which is also where I’ll leave from tomorrow at some point. Now, there is a certain mesa, and I love mesas and buttes dearly, there is a certain mesa called crazy quilt mesa. This certain mesa has one outstounding photo taken of it, that was my background on my old phone for like easily a year. And today, I drove past it and instantly recognized this rock. And scoured up and down the road till I found the exact spot the person took while they took the photo I stared at each day for a year. And I found it :) after being chuffed with myself I perfectly replicated it as well!! (To the best of my ability’s) so that was a neat personal moment. Seeing my dreams in real life I guess :)<br><br>Well then I made it to Zion which is also stunning, and I had a very pleasant and hot drive through haha. I arrived kinda late with all my adventures and etc, so I picked one hike and decided to just do it.<br><br>That hike, was called: “the narrows”.<br><br>Now the narrows are not your average hike at ALL. You walk along side a river on the aptly named riverside path for about a mile. Then you get to the narrows… which, is the Zion valley slimming into a ehhh 10-15m wide valley. Very narrow on a valleys scale haha.  But the thing is the river keeps flowing down this valley and so at this point the entire valley floor is just the river!! Well some genius had the idea, because it’s kinda shallow, to just start walking up it! And that’s the narrows hike!! Your knee deep in water literally half of the time, walking up this narrow as hell valley with walls as tall as a regular valley just going through the most stunning views of mountains above you and it’s just so entertaining to be stomping through this water haha anyway it was awesome. The deepest water it got however was like armpit height on me. And over some people’s head so people were swimming and kids on dads shoulders and just it broke down everything a normal hike would be haha, and it’s like 37c outside and the waters like 25c so just no body cares haha was so much fun.<br><br><br><br>Well, Bryce Canyon tomorrow at some point… the sun has officially sunken in the west. I don’t have a rifle but I do have my pony, so it’s sure time for this cowboy to dream</p></div></div>
+
+    <div class="spotify-song" id="spotify-song">
+        <div class="sony-monkey"><img data-src="../monkey_bg.webp" class="lazy"></div>
+        <h1 id="SOTD">Song Of The Day</h1>
+        <iframe id="THESONG" style="border-radius:12px" src="https://open.spotify.com/embed/track/0dG69tIjOO6DSltDSINNOJ?utm_source=generator" width="100%" height="100%" frameborder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    </div>
+    <div class="gallery" id="gallery">
+          <a><i id="slideRight" class="fa fa-chevron-right"></i></a>
+          <div class="main-photo" id="main-photoid">
+                <img id="slidePic1" class="carowheel" src="../days/24July24/Pics/IMG_0284.jpeg">
+                <img id="slidePic2" class="carowheel" src="../days/24July24/Pics/IMG_0292.jpeg">
+                <img id="slidePic3" class="carowheel" src="../days/24July24/Pics/IMG_0300.jpeg">
+                <img id="slidePic4" class="carowheel" src="../days/24July24/Pics/IMG_0314.jpeg">
+                <img id="slidePic5" class="carowheel" src="../days/24July24/Pics/IMG_0319.jpeg">
+                <img id="slidePic6" class="carowheel" src="../days/24July24/Pics/IMG_0331.jpeg">
+                <img id="slidePic7" class="carowheel" src="../days/24July24/Pics/IMG_0341.jpeg">
+                <em id="the-main-caption"></em>
+                <script>photo_up(`../days/24July24/Pics/IMG_0284.jpeg`, `Lake Powell / Page dam. The water you can see held behind the dam, maybe a KM up is where I was swimming :)`, `1`, `7`)</script>
+          </div>
+          <a><i id="slideLeft" class="fa fa-chevron-left"></i></a>
+          <div class="slideNumberDots">
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/24July24/Pics/IMG_0284.jpeg`, `Lake Powell / Page dam. The water you can see held behind the dam, maybe a KM up is where I was swimming :)`, `1`, `7`)" id="slideDot1" data-slide="1" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/24July24/Pics/IMG_0292.jpeg`, `This is where I was swimming at perfect conditions. The rocks were so warm and so was the water. And crystal clear too!`, `2`, `7`)" id="slideDot2" data-slide="2" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/24July24/Pics/IMG_0300.jpeg`, `Officially in Utah let’s go`, `3`, `7`)" id="slideDot3" data-slide="3" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/24July24/Pics/IMG_0314.jpeg`, `My recreation of the same mountain, of a photo that meant a lot to me`, `4`, `7`)" id="slideDot4" data-slide="4" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/24July24/Pics/IMG_0319.jpeg`, `Look at the view in Zion wow. I was talking with mum about this but I think I’m all “stunning view”ed out lol`, `5`, `7`)" id="slideDot5" data-slide="5" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/24July24/Pics/IMG_0331.jpeg`, `This was one of the views walking through the narrows :)`, `6`, `7`)" id="slideDot6" data-slide="6" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/24July24/Pics/IMG_0341.jpeg`, `Me knee deep in water having the time of my life haha`, `7`, `7`)" id="slideDot7" data-slide="7" class="slideDot"></a></div>
+          </div>
+        </div>
+    <div class="comments">
+            <div class="comment-box" autocomplete="off">
+              <form id="theForm" name="theForm" onsubmit="return false;">
+                <div class="top-submits">
+                  <input class="username" autocomplete="off" placeholder="Username *Optional*" type="text" id="uname" name="uname" disabled><br>
+                  <input class="submit-button" type="submit" value="Static Demo" disabled><div class="loading-div" id="loading-comment"></div>
+                </div>
+                <input class="comment-text" autocomplete="off" placeholder="Comments are read-only on the static GitHub Pages demo" type="text" id="comment" name="comment" disabled>
+              </form>
+            </div>
+            <div id="horizontal-bar"></div>
+            <div class="text-comments" id="comments-id">
+                <div class="the-comments"><em class="username-text">Gran</em><p class="comment-text">How amazing swimming in the dam! You find so many things to do out of the ordinary. Love your spirit Stef and love you so much xxx</p></div>
+                <div class="the-comments"><em class="username-text">Dad</em><p class="comment-text">Awesome blog &amp;amp; photos, G - sounds &amp;amp; looks really great. Hope you have another good day today :)</p></div>
+                <div class="the-comments"><em class="username-text">Mum</em><p class="comment-text">Am with you in spirit as that combo of outside temp, water temp and depth is perfect swimming conditions for me too Ha!!!The photos are wonderful, keep them coming. You can almost feel the heat coming off the rock faces xxx</p></div>
+            </div>
+        </div>
+</body>
+</html>

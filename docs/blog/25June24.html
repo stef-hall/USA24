@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../styles.css">
+    <script src="../script.js"></script>
+    <link rel="icon" href="../icon.png" type="image/icon type">
+    <script src="https://code.jquery.com/jquery-3.5.1.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400..900&display=swap" rel="stylesheet">
+    <title>Blog - 25th June '24</title>
+</head>
+<body id="body">
+    <iframe name="votar" id="votar" style="display:none;"></iframe>
+    <div class="nav">
+        <a id="home-button" href="../index.html"><img src="../home.png"/><p>Home</p></a>
+        <a id="blog-button" class="active-nav" href="../blog/17September24.html"><img src="../blog.png"/><p>Blog</p></a>
+        <a id="tracker-button" href="../tracker.html"><img src="../map.png"/><p>Tracker</p></a>
+        <a id="photos-button" href="../gallery.html"><img src="../gallery.png"/><p>Gallery</p></a>
+    </div>
+
+    <div class="banner">
+        <a class="arrow left" href="24June24.html">&lt;</a>
+        <p id="thtitle">25th June '24</p>
+        <a class="arrow right" href="26June24.html">&gt;</a>
+    </div>
+
+    
+    <div class="image-container">
+        <picture><source media="(min-width:700px)" srcset="../travelling_1.webp"><img src="../travelling_2.webp" onload="this.style.opacity=1"></picture><div class="overlay-text">Type of Day: <div class="bold-overlay">Travelling</div></div>
+    </div>
+
+    
+    
+    
+
+    <div class="googlemaps" id="googlemaps">
+        <div id="map"></div>
+        <div id="capture"></div>
+        <script>
+          var r = 4142;
+          var src = new URL("../days/25June24/KML/ut4.kml?dummy=" + r, window.location.href).href;
+          function initMap() {
+            map = new google.maps.Map(document.getElementById("map"), {center: new google.maps.LatLng(0, 0), zoom: 1.2, mapTypeId: "satellite", gestureHandling: "greedy"});
+            var kmlLayer = new google.maps.KmlLayer(src, {preserveViewport: false, map: map});
+            kmlLayer.addListener("click", function(event) {
+              document.getElementById("capture").innerHTML = event.featureData.infoWindowHtml;
+            });
+          }
+        </script>
+        <script async src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDhUSS2wtUxN2lk8LuIAjSFVY9LRkQxGP8&callback=initMap"></script>
+    </div>
+    <div class="" style="display:flex;flex-direction:column;">
+      <div class="dropdown" id="dropdown">
+        <button class="dropbtn">Stats...</button>
+        <div class="dropdown-content">
+          <em>Distance Covered:</em>
+          <h1 id="distance">N/A</h1>
+          <script>GetDisNow(`<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+
+	<name>Untitled</name>
+	<gx:CascadingStyle kml:id="__managed_style_28C496A5E130FEADB848">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/rpc/cc/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>6</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_1CE200268630FEADB848">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/rpc/cc/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_012AE4302530FEADB848">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_1CE200268630FEADB848</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_28C496A5E130FEADB848</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Placemark id="0D39F2426430FEADB848">
+		<name>My Travels</name>
+		<LookAt>
+			<longitude>-115.301349747487</longitude>
+			<latitude>35.89454985298291</latitude>
+			<altitude>1206.445023566399</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>256237.9390188307</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_012AE4302530FEADB848</styleUrl>
+		<LineString>
+			<coordinates>-123.0496556747173,44.7395143979093,0 -123.0539341535841,44.7089988384497,0 -123.062040191369,44.54774225955521,0 -123.0615297509499,44.38770884984613,0 -123.0610046248103,44.22726290408748,0 -123.0668847308682,44.08764713788929,0 -123.0953431103134,44.09546692417807,0 -123.0953713134678,44.09549870703382,0 -123.0953083117282,44.09547872654536,0 -123.0955873812301,44.0937562808345,0 -123.0952436545,44.0940877996815,0 -123.0952625043293,44.09415085758777,0 -123.1017463702686,44.06024264217359,0 -123.0991767820938,44.06257256117914,0 -123.0828711135354,44.05683141285715,0 -123.0829347888145,44.05679286634612,0 -123.0830016315958,44.05628347899316,0 -123.101771096051,44.06236459090316,0 -123.1017035608563,44.0624374160485,0 -123.1169393591084,44.05328701094763,0 -123.1423688193984,44.04897932243323,0 -123.141304704742,44.04980589057509,0 -123.1414055218001,44.0479907391238,0 -123.1698972311777,44.0462137019427,0 -123.1694147644076,44.04627629483657,0 -123.170608041363,44.04689020157534,0 -123.1706308291292,44.04689784219042,0 -123.1705955057831,44.04685964351411,0 -123.1705985500864,44.0468836446638,0 -123.1677727394197,44.04671319704423,0 -123.2344145319534,43.84355873314487,0 -123.216953027591,43.63694207673007,0 -123.3181123542303,43.50696949948068,0 -123.3301726000487,43.34339327932955,0 -123.37374749192,43.18436524735895,0 -123.3299821123014,43.0350851380317,0 -123.2860076408937,42.93859170294841,0 -123.2540749580688,42.80777695839918,0 -123.3792613701178,42.70114958839694,0 -123.3730211177443,42.57391504285455,0 -123.2981136003171,42.4405926485961,0 -123.1081896444567,42.42629614721407,0 -122.901553261269,42.37619533476165,0 -122.8574335504351,42.31378215818941,0 -122.8578662414156,42.31393675645005,0 -122.8577704544839,42.31392983924542,0 -122.8578718255085,42.31397404215672,0 -122.8578511623897,42.31391978999768,0 -122.857822494488,42.3139545834601,0 -122.8578830858002,42.31394130379553,0 </coordinates>
+		</LineString>
+	</Placemark>
+
+    
+</Document>
+</kml>
+`)</script>
+        </div>
+      </div>
+    </div>
+
+    <div class="desc-box" id="desc-box"><div class="description" id="youseeabadmutha"><p>Heyo, I&#039;m orettty exhausted so unfortunately might have to make a brief message today. Drove down to Eugene and spent the day wandering around a couple parks trying to plug a hole I felt I was leaving in this trip.<br><br>I realised that my best course of action, and to be honest it&#039;s an obvious one but I just had to piece it together. Is that there&#039;s nothing for me here in Oregon that I really want to do, and there won&#039;t be anything I want to do in a million places but that&#039;s alright. What I should focus on is instead of spending 5 days meandering down to Sacramento stopping at small Oregon towns and driving 30-60 minutes each day. And spending the rest of the day meandering around random parks.<br>I should dedicate some days to a lot more driving, and then that frees up the others for me to do whatever I want in whatever much higher quality locations I&#039;m in. Even if that is meandering around a park, I&#039;ll feel like I deserved and earned it instead of I&#039;m just killing time which is a terrible feeling to have on any trip lol. Any way I tried it out today and I said you know what I&#039;m gonna crush some driving and make some big plays. And you know what, I absolutely loved it. I loved driving down the highway in the caddy. It&#039;s so comfortable, it&#039;s fun to drive. It makes good noises and the stereos alright, they have cool snacks over here I can load up on, the drafting of massive semis then doing 80 mph passing them and seeing chargers and hell cats race by... all of it was litteraly so entertaining lol. My experiences of driving my whole life have been sitting in the back bored out of my mind. But being behind the wheel of as dad out it a big v8, and when I&#039;m as comfortable as I am with my tunes and just being apart of something on the road... it was awesome I loved it. All of this however is litteraly trumped by the views. Wow. They were stunning today, I&#039;m not sure that&#039;s the standard but the caddy&#039;s enourmous windshield had my jaw sitting next to the brake pedal for half the drive down here. It was on the I-5 a 6 lane highway half the time for christs sake and it was totally stunning!! It&#039;s not even known as a pretty one! Watching the landscape change and the trees change and the grass go from green to gold under the trees and climbing passes and seeing the hills. It was besuitful :)<br><br>Anyway, I totally lied about keeping it brief it seems. I didn&#039;t think I was gonna write this much haha. Well, goodnight :)</p></div></div>
+
+    <div class="spotify-song" id="spotify-song">
+        <div class="sony-monkey"><img data-src="../monkey_bg.webp" class="lazy"></div>
+        <h1 id="SOTD">Song Of The Day</h1>
+        <iframe id="THESONG" style="border-radius:12px" src="https://open.spotify.com/embed/track/43LjRHyyetSWnPpW7CWThG?utm_source=generator" width="100%" height="100%" frameborder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    </div>
+    <div class="gallery" id="gallery">
+          <a><i id="slideRight" class="fa fa-chevron-right"></i></a>
+          <div class="main-photo" id="main-photoid">
+                <img id="slidePic1" class="carowheel" src="../days/25June24/Pics/IMG_1202.jpeg">
+                <img id="slidePic2" class="carowheel" src="../days/25June24/Pics/IMG_1203.jpeg">
+                <em id="the-main-caption"></em>
+                <script>photo_up(`../days/25June24/Pics/IMG_1202.jpeg`, `Look at this stunning highway I was on before I hit the interstate. I never saw a car infront or behind once!!`, `1`, `2`)</script>
+          </div>
+          <a><i id="slideLeft" class="fa fa-chevron-left"></i></a>
+          <div class="slideNumberDots">
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/25June24/Pics/IMG_1202.jpeg`, `Look at this stunning highway I was on before I hit the interstate. I never saw a car infront or behind once!!`, `1`, `2`)" id="slideDot1" data-slide="1" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/25June24/Pics/IMG_1203.jpeg`, `I sure am gonna miss oregons roses!`, `2`, `2`)" id="slideDot2" data-slide="2" class="slideDot"></a></div>
+          </div>
+        </div>
+    <div class="comments">
+            <div class="comment-box" autocomplete="off">
+              <form id="theForm" name="theForm" onsubmit="return false;">
+                <div class="top-submits">
+                  <input class="username" autocomplete="off" placeholder="Username *Optional*" type="text" id="uname" name="uname" disabled><br>
+                  <input class="submit-button" type="submit" value="Static Demo" disabled><div class="loading-div" id="loading-comment"></div>
+                </div>
+                <input class="comment-text" autocomplete="off" placeholder="Comments are read-only on the static GitHub Pages demo" type="text" id="comment" name="comment" disabled>
+              </form>
+            </div>
+            <div id="horizontal-bar"></div>
+            <div class="text-comments" id="comments-id">
+                <div class="the-comments"><em class="username-text">Gran</em><p class="comment-text">hi Stefan wonder what you are doing today. You seem to have been in a park for quite some time. Take care.Hope caddy is going well xxx</p></div>
+                <div class="the-comments"><em class="username-text">Mumma</em><p class="comment-text">Awesome to think you are making up your moves to enable you to take advantage of particular destinations, but also enjoy your surroundings as part of the journey, love ya xx</p></div>
+                <div class="the-comments"><em class="username-text">Warren</em><p class="comment-text">I was walkin&amp;#039; down a one way street today when I remembered I needed to check out your blog. So I have read from the start and am all caught up. I have been listening to Huey Lewis (tried Digital Planets, but couldn&amp;#039;t quite get into them, can see why they would have been good for driving though). I am liking the tracker, I even swapped to google maps for a bit so I could check out street view for a couple of places you had visited. Hopefully it will be salmon for dinner before too long.</p></div>
+                <div class="the-comments"><em class="username-text">Gran</em><p class="comment-text">what a great blog! love your descriptive writing. You paint a great picture of how the trip is for you.you are great Stefxxx</p></div>
+            </div>
+        </div>
+</body>
+</html>

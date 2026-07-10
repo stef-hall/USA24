@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../styles.css">
+    <script src="../script.js"></script>
+    <link rel="icon" href="../icon.png" type="image/icon type">
+    <script src="https://code.jquery.com/jquery-3.5.1.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400..900&display=swap" rel="stylesheet">
+    <title>Blog - 23rd August '24</title>
+</head>
+<body id="body">
+    <iframe name="votar" id="votar" style="display:none;"></iframe>
+    <div class="nav">
+        <a id="home-button" href="../index.html"><img src="../home.png"/><p>Home</p></a>
+        <a id="blog-button" class="active-nav" href="../blog/17September24.html"><img src="../blog.png"/><p>Blog</p></a>
+        <a id="tracker-button" href="../tracker.html"><img src="../map.png"/><p>Tracker</p></a>
+        <a id="photos-button" href="../gallery.html"><img src="../gallery.png"/><p>Gallery</p></a>
+    </div>
+
+    <div class="banner">
+        <a class="arrow left" href="22August24.html">&lt;</a>
+        <p id="thtitle">23rd August '24</p>
+        <a class="arrow right" href="24August24.html">&gt;</a>
+    </div>
+
+    
+    <div class="image-container">
+        <picture><source media="(min-width:700px)" srcset="../exploring_3.webp"><img src="../exploring_2.webp" onload="this.style.opacity=1"></picture><div class="overlay-text">Type of Day: <div class="bold-overlay">Exploring</div></div>
+    </div>
+
+    
+    
+    
+
+    <div class="googlemaps" id="googlemaps">
+        <div id="map"></div>
+        <div id="capture"></div>
+        <script>
+          var r = 5786;
+          var src = new URL("../days/23August24/KML/ut4.kml?dummy=" + r, window.location.href).href;
+          function initMap() {
+            map = new google.maps.Map(document.getElementById("map"), {center: new google.maps.LatLng(0, 0), zoom: 1.2, mapTypeId: "satellite", gestureHandling: "greedy"});
+            var kmlLayer = new google.maps.KmlLayer(src, {preserveViewport: false, map: map});
+            kmlLayer.addListener("click", function(event) {
+              document.getElementById("capture").innerHTML = event.featureData.infoWindowHtml;
+            });
+          }
+        </script>
+        <script async src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDhUSS2wtUxN2lk8LuIAjSFVY9LRkQxGP8&callback=initMap"></script>
+    </div>
+    <div class="" style="display:flex;flex-direction:column;">
+      <div class="dropdown" id="dropdown">
+        <button class="dropbtn">Stats...</button>
+        <div class="dropdown-content">
+          <em>Distance Covered:</em>
+          <h1 id="distance">N/A</h1>
+          <script>GetDisNow(`<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+
+	<name>Untitled</name>
+	<gx:CascadingStyle kml:id="__managed_style_28C496A5E130FEADB848">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/rpc/cc/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>6</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_1CE200268630FEADB848">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/rpc/cc/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_012AE4302530FEADB848">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_1CE200268630FEADB848</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_28C496A5E130FEADB848</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Placemark id="0D39F2426430FEADB848">
+		<name>My Travels</name>
+		<LookAt>
+			<longitude>-115.301349747487</longitude>
+			<latitude>35.89454985298291</latitude>
+			<altitude>1206.445023566399</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>256237.9390188307</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_012AE4302530FEADB848</styleUrl>
+		<LineString>
+			<coordinates>-73.87916922160917,41.19285898455696,0 -73.87856796390739,41.19310834914557,0 -73.87861850678351,41.19315482679865,0 -73.87924507475333,41.19236943479648,0 -73.87852328836348,41.19316509463004,0 -73.8785206899735,41.19317586537561,0 -73.87838934555079,41.19325771466008,0 -73.87850275270071,41.19315436579398,0 -73.87846386067,41.19319422174356,0 -73.87830393395747,41.19325666692219,0 -73.87845455675748,41.19307708464674,0 -73.87842622592474,41.19314900137595,0 -73.87852337218251,41.19318697139732,0 -73.88248994022038,41.19162772785983,0 -73.87618783868278,41.17679850667825,0 -73.86733596220041,41.13973293457286,0 -73.86931702501501,41.08875331938368,0 -73.87292484759713,41.04133974298932,0 -73.87942811481085,41.01321849975829,0 -73.88907216496196,40.97396478992046,0 -73.90193654231159,40.9371217992538,0 -73.91358210712104,40.90563643727535,0 -73.92146629288226,40.87816642601125,0 -73.91646414070755,40.8595495904245,0 -73.93077556982071,40.82625185143279,0 -73.93769657481768,40.80723267135931,0 -73.95318426139139,40.78552169918788,0 -73.95870218585415,40.77813271369629,0 -73.97713560199145,40.75262980431693,0 -73.97741391751075,40.75272244014538,0 -74.00428527973034,40.71202662777222,0 -74.00090578019061,40.70947220087118,0 -73.99847921922243,40.70733875505692,0 -73.99579709402657,40.70527927953815,0 -73.99386439479328,40.70381081201219,0 -73.99166255264915,40.70193146359241,0 -73.9907826204542,40.70072773847812,0 -73.99271791807747,40.70195065815067,0 -73.99412540725804,40.70447147362,0 -73.99417963817156,40.70449909199095,0 -73.99402809336222,40.70440353829479,0 -73.99409682496822,40.70442956410414,0 -73.99428952492214,40.70433468096041,0 -73.99424392736888,40.70418158549881,0 -73.99402298040128,40.70446908477777,0 -73.9940705896113,40.70337449204242,0 -73.99186472415364,40.70141882639444,0 -73.99194619625247,40.70214348383313,0 -73.99441634311712,40.70417953193253,0 -73.99740256376005,40.7064332580573,0 -74.00077099918761,40.7091461448378,0 -74.00440388366022,40.71219020061261,0 -74.00605369366147,40.71181661918826,0 -74.01159061125853,40.71145791564203,0 -74.01217952379262,40.71226235626352,0 -74.01319733827748,40.71237766187704,0 -74.01372908621468,40.71265497714347,0 -74.01340252726712,40.71287776812977,0 -74.01337620809116,40.71268632546133,0 -74.01299734606781,40.71140029005772,0 -74.01397802873888,40.71194528140194,0 -74.01253280921568,40.71020158461661,0 -74.01439066983201,40.70642261304027,0 -74.01247096254863,40.70663375318116,0 -74.01091695770063,40.70670768156732,0 -74.01009583675288,40.7068474760997,0 -74.01048236366589,40.70974194446718,0 -74.01045889976911,40.70972090345498,0 -74.01046530743197,40.70974035383468,0 -74.01046139187723,40.70972995405764,0 -74.01044693892572,40.70968018080294,0 -74.01281822479703,40.70688093550569,0 -74.01349711454876,40.70544250925577,0 -74.01204286573044,40.71097468610326,0 -74.00932347537254,40.7154958344186,0 -74.01237827834565,40.71114008503857,0 -73.99127082021124,40.75020838045376,0 -73.9793708269242,40.76877332761955,0 -73.97782461724614,40.77120043341142,0 -73.97661795846557,40.7754487591244,0 -73.97338438786005,40.77763069424851,0 -73.97356191656922,40.77762289907856,0 -73.97396332591211,40.77574065890235,0 -73.97129721015131,40.77272489205075,0 -73.97036438814735,40.77188494153393,0 -73.96982132464085,40.77217118352723,0 -73.96987169987891,40.77201896816564,0 -73.97011043146145,40.77247831115832,0 -73.97041467956637,40.77257137749416,0 -73.97039523355102,40.77252066698015,0 -73.96996071569059,40.77254250183773,0 -73.97273831076359,40.76912352353406,0 </coordinates>
+		</LineString>
+	</Placemark>
+
+    
+</Document>
+</kml>
+`)</script>
+        </div>
+      </div>
+    </div>
+
+    <div class="desc-box" id="desc-box"><div class="description" id="youseeabadmutha"><p>today my goal was to focus on lower manhatten! This included 9/11 memorial, aswell as the new one World Trade Center, and also to check out everything on Wall Street - charging bull, stock exchange and stuff :)<br><br>So I immediately headed down to grand central, and then straight to lower manhatten in the subwa which is always an experience lol but this time went smoothly.<br><br>Got off at the World Trade Center, annd actually quickly dashed ancross the Brooklyn bridge which marked my first step into Brooklyn, but that was pretty chill just cruised and walked back across the east river, but anyway then I began my journey!<br><br>Did you know, the one World Trade Center, is exactly 541 meters tall. It is the tallest building in the US, in The Americas, and in the entire western hemisphere. 541 meters however, equals a particular number in feet. That of course being 1,776 feet tall. The same year the Declaration of Independence was signed.. keep in mind this is the building that follows in the wake of 9/11! And they rebuild the tallest building in half of the entire world and put a damn signature on it just to flex! That’s insane!!!<br><br>Anyway lmao, I headed to the actual memorial which was very touching and the footprint of those pools in the space where they used to be buildings is heavy. They are not small squares that is for sure, those things would of been some enormous buildings for sure<br><br>Afterwards I started walking down into the financial district,  which was only a short walk, into the legendarryyy Wall Street! How cool!! I visited the New York stock exchange to start off which was a fantastic looking building, and one that is very important. Made my way to a McDonald’s which was located on main Wall Street, and then kept walking down till I hit the infamous charging bull statue!<br><br>This for some reason was just utterly flooded with tourists at like 3pm on a Friday which was odd but I’ve seen weirder in New York, anyway there was a line for taking photos with the head of it, and a line for taking photos with the actually golden balls of the poor creature haha. Alas an iconic monument nonetheless.<br><br>Uhhh,  then I caught the very delayed subway back up to Central Park and just kicked it in there that place is so beautiful man I might just spend the whole day there tomorrow it’s so cool. Until it hit 7pm and I wanted to head back early to get a shower and some laundry done..<br><br>Until. As I am simply walking through Central Park.. I start to hear incredibly phat beats bumping out through the park. <br><br>Well I’m a man who likes to investigate fat beats that is for sure (think I got it from my dad ;) and so I wandered over. As I stroll over, something clicks inside of me and I suddenly realise I recognize the song.<br><br>The REASON. WHY I RECOGNIZED THE SONG!!!! Is because I had been listening to it recently… because, IT WAS THE SONG OF THE DAY YESTERDAY!!!!!!!<br><br>DIGABLE PLANETS. HE RANDOM GROUP SOME GUY BACK IN PORTLAND!!!!! Put me on and I put that one song and washer said something funny. They are from New York!!!! And so I was listening to one of there songs all about New York because I finally made it, AND WALKIMG THROUGH CENTRAL PARK. DIGABLE PLANETS WERE PREFORMING LIVE ON STAGE!!!!<br>PLAYING THE SONG OF THE DAY YESTERDAY! How insane is that what that doesn’t make any sense!!!!!! These guys are from like the 90s????? One in a billion!!!!<br><br>Anyway so nothing could top that last excursion I went on which was spontaneously buying a ticket and experiencing a live digable planets concert just sporadically<br></p></div></div>
+
+    <div class="spotify-song" id="spotify-song">
+        <div class="sony-monkey"><img data-src="../monkey_bg.webp" class="lazy"></div>
+        <h1 id="SOTD">Song Of The Day</h1>
+        <iframe id="THESONG" style="border-radius:12px" src="https://open.spotify.com/embed/track/6qMMQzYTKabamnMPlCmfxb?utm_source=generator" width="100%" height="100%" frameborder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    </div>
+    <div class="gallery" id="gallery">
+          <a><i id="slideRight" class="fa fa-chevron-right"></i></a>
+          <div class="main-photo" id="main-photoid">
+                <img id="slidePic1" class="carowheel" src="../days/23August24/Pics/IMG_1497.jpeg">
+                <img id="slidePic2" class="carowheel" src="../days/23August24/Pics/IMG_1502.jpeg">
+                <img id="slidePic3" class="carowheel" src="../days/23August24/Pics/IMG_1509.jpeg">
+                <img id="slidePic4" class="carowheel" src="../days/23August24/Pics/IMG_1517.jpeg">
+                <img id="slidePic5" class="carowheel" src="../days/23August24/Pics/IMG_1519.jpeg">
+                <img id="slidePic6" class="carowheel" src="../days/23August24/Pics/IMG_1520.jpeg">
+                <img id="slidePic7" class="carowheel" src="../days/23August24/Pics/IMG_1522.jpeg">
+                <img id="slidePic8" class="carowheel" src="../days/23August24/Pics/IMG_1527.jpeg">
+                <img id="slidePic9" class="carowheel" src="../days/23August24/Pics/IMG_1532.jpeg">
+                <img id="slidePic10" class="carowheel" src="../days/23August24/Pics/IMG_1548.jpeg">
+                <em id="the-main-caption"></em>
+                <script>photo_up(`../days/23August24/Pics/IMG_1497.jpeg`, `The Brooklyn bridge`, `1`, `10`)</script>
+          </div>
+          <a><i id="slideLeft" class="fa fa-chevron-left"></i></a>
+          <div class="slideNumberDots">
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/23August24/Pics/IMG_1497.jpeg`, `The Brooklyn bridge`, `1`, `10`)" id="slideDot1" data-slide="1" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/23August24/Pics/IMG_1502.jpeg`, `Brooklyn bridge and the wonderful New York skyline!`, `2`, `10`)" id="slideDot2" data-slide="2" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/23August24/Pics/IMG_1509.jpeg`, `This ridiculous looking thing which actually is the roof of this monster mall that’s actually underneath my feet!! The mall is probably 20 meters below the ground level under that thing and it’s glass u can look down into it so werid`, `3`, `10`)" id="slideDot3" data-slide="3" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/23August24/Pics/IMG_1517.jpeg`, `The New York stock exchange! Wonder what the world would of looked like without this one building`, `4`, `10`)" id="slideDot4" data-slide="4" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/23August24/Pics/IMG_1519.jpeg`, `Tiffany and Co. the clearance rack was a bit light so I left empty handed`, `5`, `10`)" id="slideDot5" data-slide="5" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/23August24/Pics/IMG_1520.jpeg`, `So insane`, `6`, `10`)" id="slideDot6" data-slide="6" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/23August24/Pics/IMG_1522.jpeg`, `This massive church a step off Wall St? So random`, `7`, `10`)" id="slideDot7" data-slide="7" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/23August24/Pics/IMG_1527.jpeg`, `The famous charging bull of Wall Street! Note: people take photos with the head of it at the left, and with the.. um… on the right`, `8`, `10`)" id="slideDot8" data-slide="8" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/23August24/Pics/IMG_1532.jpeg`, `This is the view from my John Denver seat from yesterday, I revisited it :)`, `9`, `10`)" id="slideDot9" data-slide="9" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/23August24/Pics/IMG_1548.jpeg`, `Digable planets!!!`, `10`, `10`)" id="slideDot10" data-slide="10" class="slideDot"></a></div>
+          </div>
+        </div>
+    <div class="comments">
+            <div class="comment-box" autocomplete="off">
+              <form id="theForm" name="theForm" onsubmit="return false;">
+                <div class="top-submits">
+                  <input class="username" autocomplete="off" placeholder="Username *Optional*" type="text" id="uname" name="uname" disabled><br>
+                  <input class="submit-button" type="submit" value="Static Demo" disabled><div class="loading-div" id="loading-comment"></div>
+                </div>
+                <input class="comment-text" autocomplete="off" placeholder="Comments are read-only on the static GitHub Pages demo" type="text" id="comment" name="comment" disabled>
+              </form>
+            </div>
+            <div id="horizontal-bar"></div>
+            <div class="text-comments" id="comments-id">
+                <div class="the-comments"><em class="username-text">Gran</em><p class="comment-text">Stefan you have the most remarkable coincidences happen to you fancy hearing THAT song in central park just randomly.  What a day you&amp;#039;ve had. Love you. Take care xxx</p></div>
+                <div class="the-comments"><em class="username-text">Mum </em><p class="comment-text">Pretty amazing what being in the right place at the right time can bring about! You really are taking your time to soak up the atmosphere and have some fantastic moments - enjoy them all xxxx</p></div>
+            </div>
+        </div>
+</body>
+</html>

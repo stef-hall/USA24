@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../styles.css">
+    <script src="../script.js"></script>
+    <link rel="icon" href="../icon.png" type="image/icon type">
+    <script src="https://code.jquery.com/jquery-3.5.1.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400..900&display=swap" rel="stylesheet">
+    <title>Blog - 7th July '24</title>
+</head>
+<body id="body">
+    <iframe name="votar" id="votar" style="display:none;"></iframe>
+    <div class="nav">
+        <a id="home-button" href="../index.html"><img src="../home.png"/><p>Home</p></a>
+        <a id="blog-button" class="active-nav" href="../blog/17September24.html"><img src="../blog.png"/><p>Blog</p></a>
+        <a id="tracker-button" href="../tracker.html"><img src="../map.png"/><p>Tracker</p></a>
+        <a id="photos-button" href="../gallery.html"><img src="../gallery.png"/><p>Gallery</p></a>
+    </div>
+
+    <div class="banner">
+        <a class="arrow left" href="06July24.html">&lt;</a>
+        <p id="thtitle">7th July '24</p>
+        <a class="arrow right" href="08July24.html">&gt;</a>
+    </div>
+
+    
+    <div class="image-container">
+        <picture><source media="(min-width:700px)" srcset="../exploring_3.webp"><img src="../exploring_2.webp" onload="this.style.opacity=1"></picture><div class="overlay-text">Type of Day: <div class="bold-overlay">Exploring</div></div>
+    </div>
+
+    
+    
+    
+
+    <div class="googlemaps" id="googlemaps">
+        <div id="map"></div>
+        <div id="capture"></div>
+        <script>
+          var r = 5168;
+          var src = new URL("../days/07July24/KML/ut4.kml?dummy=" + r, window.location.href).href;
+          function initMap() {
+            map = new google.maps.Map(document.getElementById("map"), {center: new google.maps.LatLng(0, 0), zoom: 1.2, mapTypeId: "satellite", gestureHandling: "greedy"});
+            var kmlLayer = new google.maps.KmlLayer(src, {preserveViewport: false, map: map});
+            kmlLayer.addListener("click", function(event) {
+              document.getElementById("capture").innerHTML = event.featureData.infoWindowHtml;
+            });
+          }
+        </script>
+        <script async src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDhUSS2wtUxN2lk8LuIAjSFVY9LRkQxGP8&callback=initMap"></script>
+    </div>
+    <div class="" style="display:flex;flex-direction:column;">
+      <div class="dropdown" id="dropdown">
+        <button class="dropbtn">Stats...</button>
+        <div class="dropdown-content">
+          <em>Distance Covered:</em>
+          <h1 id="distance">N/A</h1>
+          <script>GetDisNow(`<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+
+	<name>Untitled</name>
+	<gx:CascadingStyle kml:id="__managed_style_28C496A5E130FEADB848">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/rpc/cc/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>6</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_1CE200268630FEADB848">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/rpc/cc/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_012AE4302530FEADB848">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_1CE200268630FEADB848</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_28C496A5E130FEADB848</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Placemark id="0D39F2426430FEADB848">
+		<name>My Travels</name>
+		<LookAt>
+			<longitude>-115.301349747487</longitude>
+			<latitude>35.89454985298291</latitude>
+			<altitude>1206.445023566399</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>256237.9390188307</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_012AE4302530FEADB848</styleUrl>
+		<LineString>
+			<coordinates>-122.4643304373509,37.67780187960567,0 -122.4644580500053,37.67773105592673,0 -122.4643505779209,37.67781519414143,0 -122.4643760812102,37.67780228878849,0 -122.4643813617384,37.67780332175947,0 -122.4643864794341,37.67781333772046,0 -122.464386564576,37.67781168030393,0 -122.4643852383789,37.6778324447297,0 -122.4644809411663,37.67776647579374,0 -122.4644809411663,37.67776647579388,0 -122.4643532537674,37.67781897230491,0 -122.4643532537674,37.67781897230505,0 -122.4643466985447,37.67781447162805,0 -122.464386253399,37.67782667462539,0 -122.464391171254,37.67783688798034,0 -122.4643798378838,37.67782265163128,0 -122.4643302323814,37.67784702165563,0 -122.4643252225811,37.67783098789079,0 -122.4644340798613,37.67781669275085,0 -122.4644501857022,37.67783150753758,0 -122.4643458467462,37.67780088352146,0 -122.4642972191648,37.67780806491177,0 -122.4649117623763,37.67759621112621,0 -122.470649790162,37.68247455982545,0 -122.0825710813492,37.42234015563569,0 -122.0826548504453,37.42226465014149,0 -122.0849831064707,37.42222439277474,0 -122.0864559803882,37.42202533092428,0 -122.0847293274056,37.4222821859174,0 -122.0849888631301,37.42211155025799,0 -122.0847293274056,37.4222821859174,0 -122.08465589352,37.42217241800738,0 -122.0849469306254,37.42263327960892,0 -122.0811911476447,37.42227226896481,0 -122.0811825144473,37.42218160226649,0 -122.0812532847311,37.42214798141782,0 -122.0811836618314,37.42217911202259,0 -122.0847293274056,37.4222821859174,0 -122.08465589352,37.42217241800738,0 -122.0812555305466,37.42226053387976,0 -122.0806087138618,37.42460811307208,0 -122.0780779281382,37.41708304851723,0 -122.0775676412899,37.41523420716558,0 -122.077619488969,37.41439708095157,0 -122.0774316149758,37.41393507489269,0 -122.0771578713977,37.41421191218883,0 -122.0772339291654,37.41428378242775,0 -121.943799910173,36.97914141523409,0 </coordinates>
+		</LineString>
+	</Placemark>
+
+    <name>Untitled</name><Style id="icon-1899-0288D1-normal"><IconStyle><color>ffd18802</color><scale>1</scale><Icon><href>https://cdn-icons-png.freepik.com/512/3687/3687416.png</href> </Icon><hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/></IconStyle><LabelStyle><scale>0</scale></LabelStyle></Style>
+<StyleMap id="icon-1899-0288D1"><Pair><key>normal</key><styleUrl>#icon-1899-0288D1-normal</styleUrl> </Pair><Pair><key>highlight</key><styleUrl>#icon-1899-0288D1-highlight</styleUrl></Pair></StyleMap><Placemark>
+	  <name></name>
+	  <description ><![CDATA[<img name="zoomspective_x1"  style="border-radius:8px;background-color:black;margin:0px;" src="https://stefusa24.replit.app/days/07July24/Pics/IMG_1664.jpeg" height="200" width="auto" /><br><br>]]></description>
+	  <styleUrl>#icon-1899-0288D1</styleUrl>
+	  <ExtendedData>
+		<Data name="gx_media_links">
+		  <value><![CDATA[https://stefusa24.replit.app/days/07July24/Pics/IMG_1664.jpeg]]></value>
+		</Data>
+	  </ExtendedData>
+	  <Point><coordinates>
+		  -121.94426028274565,36.98139729044132,0
+		</coordinates></Point></Placemark>
+</Document>
+</kml>
+`)</script>
+        </div>
+      </div>
+    </div>
+
+    <div class="desc-box" id="desc-box"><div class="description" id="youseeabadmutha"><p>First off I&#039;d like to say a massive thank you to all you guys leaving comments :)<br><br>As you know this website is kinda my diary and took a lot of effort to make, but I only made it because it&#039;s a good platform to share my adventures with you guys. And it just makes me stoked to see you guys interact with it so thank u. D and B and Gran and Washer and Mum and even Nancy!! Love you guys.<br><br><br>Well now the actual write up. Today I rode the line of the legendary Silicon Valley. Out of all the meccas of slices of life that I have and will see on this trip. This one was defnitley the closest to home. For someone who values technology and views it as an art, it&#039;s creation and complexity and usefulness! It meant a lot to visit the capital of.. well, litteraly technology itself.<br><br>I first off drove by the Facebook headquarters but didn&#039;t stop because you can see the whole thing from the freeway and Facebook sucks anyway there was only a big thumbs up outside lol.<br>Then I drove to the legendary Googleplex!! Headquarters of google which was pretty sweet. I rode around on a G-bike they call it which had a fat label on it saying there only for use for employees on the google campus but.. when in rome right lol. Anyway that was awesome hung out there checking out everything. Saw Stan the dinosaur. A massive r Rex dinosaur out in by Larry page the man himself to remind everyone at google not to let the company go the way of the dinosaurs! Right next to that was a volleyball court with sand too lol weird anyway.<br><br>Then I went to maybe the coolest museum of my life. The computer history museum. Which documented in a masssssive building and tour litteraly the beginning to present of all of computers and machines and technology and it was just super cool :) really liked seeing everything, and I litteraly could of been in there all day but I was in there for 2.5 hours so that felt like enough.<br><br>Anyway then I made my way down finally onto the mighty Californian coast where I first actually touched the Pacific Ocean on the west coast. Which consisted of a dive into the water next to the pier at Santa Cruz!!! Super awesome. Also was super fortunate enough that one of the guys I went bullfrog hunting just like texted his mum and now I&#039;m staying in there house for the night which is a legit blessing. Each time I&#039;ve slept in a bed over here or had a hot shower has been like the greatest experience ever. So all you guys out there with beds and hot showers. Don&#039;t take it for granted, and enjoy a nice sleep for me!!<br><br>Well in closing I have a few profound and cool things. First off, the word Robot comes from a Czech playwright who wrote a play about metal men who were made in a factory, and is the actual first recorded origin of the word robot. Cool right. The play ends in the robots revolting and crushing humanity while taking over the world. True story.<br><br>Lastly, a quote I saw at the computer history museum from a Donald Knuth. Some guy who just balled out back in the day (under statement)<br><br>&quot;computer programming is an art, because it applies accumulated knowledge to the world, because it requires skill and ingenuity, and especially because it produces objects of beauty&quot;</p></div></div>
+
+    <div class="spotify-song" id="spotify-song">
+        <div class="sony-monkey"><img data-src="../monkey_bg.webp" class="lazy"></div>
+        <h1 id="SOTD">Song Of The Day</h1>
+        <iframe id="THESONG" style="border-radius:12px" src="https://open.spotify.com/embed/track/3BcH252CGECgOWfKBjAaBC?utm_source=generator" width="100%" height="100%" frameborder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    </div>
+    <div class="gallery" id="gallery">
+          <a><i id="slideRight" class="fa fa-chevron-right"></i></a>
+          <div class="main-photo" id="main-photoid">
+                <img id="slidePic1" class="carowheel" src="../days/07July24/Pics/IMG_1662.jpeg">
+                <img id="slidePic2" class="carowheel" src="../days/07July24/Pics/IMG_1664.jpeg">
+                <img id="slidePic3" class="carowheel" src="../days/07July24/Pics/IMG_1668.jpeg">
+                <em id="the-main-caption"></em>
+                <script>photo_up(`../days/07July24/Pics/IMG_1662.jpeg`, `Me popping a monster wheelie on there trash g bike things, litteraly inside google headquarters lol`, `1`, `3`)</script>
+          </div>
+          <a><i id="slideLeft" class="fa fa-chevron-left"></i></a>
+          <div class="slideNumberDots">
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/07July24/Pics/IMG_1662.jpeg`, `Me popping a monster wheelie on there trash g bike things, litteraly inside google headquarters lol`, `1`, `3`)" id="slideDot1" data-slide="1" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/07July24/Pics/IMG_1664.jpeg`, `Santa Cruz! Whooo!!`, `2`, `3`)" id="slideDot2" data-slide="2" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/07July24/Pics/IMG_1668.jpeg`, `Dog at the place I&#039;m staying. His name is Charlie say hi to charlie`, `3`, `3`)" id="slideDot3" data-slide="3" class="slideDot"></a></div>
+          </div>
+        </div>
+    <div class="comments">
+            <div class="comment-box" autocomplete="off">
+              <form id="theForm" name="theForm" onsubmit="return false;">
+                <div class="top-submits">
+                  <input class="username" autocomplete="off" placeholder="Username *Optional*" type="text" id="uname" name="uname" disabled><br>
+                  <input class="submit-button" type="submit" value="Static Demo" disabled><div class="loading-div" id="loading-comment"></div>
+                </div>
+                <input class="comment-text" autocomplete="off" placeholder="Comments are read-only on the static GitHub Pages demo" type="text" id="comment" name="comment" disabled>
+              </form>
+            </div>
+            <div id="horizontal-bar"></div>
+            <div class="text-comments" id="comments-id">
+                <div class="the-comments"><em class="username-text">Mumma</em><p class="comment-text">Great blog today. Not bad that your mother and Aunties have contacts still in California. Enjoy the shower and bed xx</p></div>
+                <div class="the-comments"><em class="username-text">Gran</em><p class="comment-text">what day Stefan.Bet you just loved the computer museum.Fancy swimming in the pacific the USA. Enjoy your shower and have a good sleep. Ready for new adventures tomorrow.Love yay xxx</p></div>
+                <div class="the-comments"><em class="username-text">Dadman</em><p class="comment-text">Great blog, G!! - love it that you&amp;#039;re getting to significant places like the Google Museum - you never know what part or influence that may play (&amp;amp; my head of Admin told me the other day no-one uses Facebook these days - so I guess I must have just been ahead of my time ...). Keep up the good travels &amp;amp; great blogs. Stay safe, luv ya lots xx. PS mean wheelie! :)</p></div>
+            </div>
+        </div>
+</body>
+</html>

@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../styles.css">
+    <script src="../script.js"></script>
+    <link rel="icon" href="../icon.png" type="image/icon type">
+    <script src="https://code.jquery.com/jquery-3.5.1.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400..900&display=swap" rel="stylesheet">
+    <title>Blog - 11th August '24</title>
+</head>
+<body id="body">
+    <iframe name="votar" id="votar" style="display:none;"></iframe>
+    <div class="nav">
+        <a id="home-button" href="../index.html"><img src="../home.png"/><p>Home</p></a>
+        <a id="blog-button" class="active-nav" href="../blog/17September24.html"><img src="../blog.png"/><p>Blog</p></a>
+        <a id="tracker-button" href="../tracker.html"><img src="../map.png"/><p>Tracker</p></a>
+        <a id="photos-button" href="../gallery.html"><img src="../gallery.png"/><p>Gallery</p></a>
+    </div>
+
+    <div class="banner">
+        <a class="arrow left" href="10August24.html">&lt;</a>
+        <p id="thtitle">11th August '24</p>
+        <a class="arrow right" href="12August24.html">&gt;</a>
+    </div>
+
+    
+    <div class="image-container">
+        <picture><source media="(min-width:700px)" srcset="../exploring_3.webp"><img src="../exploring_2.webp" onload="this.style.opacity=1"></picture><div class="overlay-text">Type of Day: <div class="bold-overlay">Exploring</div></div>
+    </div>
+
+    
+    
+    
+
+    <div class="googlemaps" id="googlemaps">
+        <div id="map"></div>
+        <div id="capture"></div>
+        <script>
+          var r = 5081;
+          var src = new URL("../days/11August24/KML/ut4.kml?dummy=" + r, window.location.href).href;
+          function initMap() {
+            map = new google.maps.Map(document.getElementById("map"), {center: new google.maps.LatLng(0, 0), zoom: 1.2, mapTypeId: "satellite", gestureHandling: "greedy"});
+            var kmlLayer = new google.maps.KmlLayer(src, {preserveViewport: false, map: map});
+            kmlLayer.addListener("click", function(event) {
+              document.getElementById("capture").innerHTML = event.featureData.infoWindowHtml;
+            });
+          }
+        </script>
+        <script async src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDhUSS2wtUxN2lk8LuIAjSFVY9LRkQxGP8&callback=initMap"></script>
+    </div>
+    <div class="" style="display:flex;flex-direction:column;">
+      <div class="dropdown" id="dropdown">
+        <button class="dropbtn">Stats...</button>
+        <div class="dropdown-content">
+          <em>Distance Covered:</em>
+          <h1 id="distance">N/A</h1>
+          <script>GetDisNow(`<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+
+	<name>Untitled</name>
+	<gx:CascadingStyle kml:id="__managed_style_28C496A5E130FEADB848">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/rpc/cc/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>6</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_1CE200268630FEADB848">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/rpc/cc/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_012AE4302530FEADB848">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_1CE200268630FEADB848</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_28C496A5E130FEADB848</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Placemark id="0D39F2426430FEADB848">
+		<name>My Travels</name>
+		<LookAt>
+			<longitude>-115.301349747487</longitude>
+			<latitude>35.89454985298291</latitude>
+			<altitude>1206.445023566399</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>256237.9390188307</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_012AE4302530FEADB848</styleUrl>
+		<LineString>
+			<coordinates>-87.70869604320052,42.01988595076093,0 -87.70877282143357,42.01992140621135,0 -87.7058633790237,42.01993385333756,0 -87.70595046699765,42.01978595465609,0 -87.70578626551452,42.01985749419966,0 -87.70586170264306,42.01995698739031,0 -87.70587041982236,42.01993326660433,0 -87.70587633441517,42.01992440975539,0 -87.71096620418842,42.02017804588122,0 -87.70827660935353,42.03106422493999,0 -87.70829731606665,42.03108756806891,0 -87.7082961426002,42.03109280675839,0 -87.70827711568,42.03103191223185,0 -87.70825783730271,42.03105311844687,0 -87.70825565800789,42.0310748694856,0 -87.70828415647867,42.03111518643986,0 -87.70829991445663,42.03103291806023,0 -87.7083016746563,42.03107331883373,0 -87.71075183587024,42.04037872336659,0 -87.71708456667876,42.04098541149059,0 -87.71713335075202,42.04090382442068,0 -87.71721809179309,42.04099925238829,0 -87.71717274569693,42.04105348330181,0 -87.71712538794401,42.0409805188347,0 -87.71709253088358,42.04100063540231,0 -87.71080088653733,42.04045590350104,0 -87.71051342466397,42.0382266209096,0 -87.70569414803902,42.04098203349994,0 -87.69008745286457,42.02881211850495,0 -87.6899616316057,41.99916823767791,0 -87.68950313591139,41.98404675862075,0 -87.68896538813303,41.96878111662112,0 -87.68850368033281,41.95389563827798,0 -87.6881368089943,41.93998993894897,0 -87.67536405381229,41.92984494013398,0 -87.66450428497299,41.92168752114458,0 -87.63992059984024,41.91469495188623,0 -87.62824519545551,41.91521089993596,0 -87.62385928080195,41.91346993673771,0 -87.62549685322458,41.91360563975005,0 -87.64051697788646,41.91459872046647,0 -87.64346156922815,41.91074330820327,0 -87.64333581848591,41.90714829169754,0 -87.64298236925087,41.8973112945296,0 -87.62437466385389,41.87826940676637,0 -87.62437024161929,41.87215025540615,0 -87.6239828300547,41.85605473820313,0 -87.62400412008876,41.85601299632513,0 -87.62702164277933,41.8511824908494,0 -87.63064800456701,41.82161057631801,0 -87.62574207524948,41.75575568674824,0 -87.6246677416033,41.7275106164258,0 -87.59847788329147,41.69203736459805,0 -87.5346579214492,41.57760250461344,0 -87.48665025871831,41.57408906168334,0 -87.46205042741884,41.57848741567139,0 -87.46172035019363,41.57883280635737,0 -87.46202526622216,41.57853382177798,0 -87.46199257679979,41.57851844098566,0 -87.4620676786522,41.57852120701391,0 -87.46203557596306,41.57855624336896,0 -87.46201577854845,41.57850216653907,0 -87.11410639925917,41.60711198520936,0 -87.09309230169227,41.60943409827842,0 -87.00570127746536,41.63636946550611,0 -86.59759403834315,41.89031148801472,0 -86.54818247370677,41.97198495520642,0 -86.50272376375679,42.03900331989853,0 -86.41701995505024,42.07891282288484,0 -86.36838950840051,42.15157098875833,0 -86.36215996072892,42.23593515365442,0 -86.30868710982817,42.30147560441681,0 -86.26213205108915,42.374269160941,0 -86.23423343544258,42.45696295513395,0 </coordinates>
+		</LineString>
+	</Placemark>
+
+    
+</Document>
+</kml>
+`)</script>
+        </div>
+      </div>
+    </div>
+
+    <div class="desc-box" id="desc-box"><div class="description" id="youseeabadmutha"><p>Today I saw the air show again!! I actually was fixing up and cleaning the car out this morning, and I had a pretty late night the night before so I skipped the early wake up this morning and just meandered over to the airshow a bit later this time. They do all the cool stuff at the end anyway so I had it all sorted. <br><br>I was actually in the city driving around when they had 4 A-10 planes in perfect formation like do a lap of the city it was unreal! And the early morning single F-35 also did a lap of the city which I could see just driving around lol and it is unreal to see them in a raw setting like that. They cover entire city distances in just a few second all while dipping and diving and it is just insane.<br><br>The blue angels were phenomenal again today, but the F-35 plane was really actually something incredible. It is silly, mind clashingly awesome, to watch these planes just go wherever they want. Instantly. They’ll be flying one direction and then oh I want to do a 180 and blast off at 400 mph oh just let me do that in like litteraly a heartbeat. So incredible.<br><br>But anyway I’m lucky I didn’t actually go early, because I was just walking around taking in the very, very full Chicago vibe, when I managed to score like the best seats in the entire house just randomly!!<br><br>I was a couple of meters away from the main stage with the commentators and the news and it felt like no one knew about it or something?? It was the target area the pilots were aiming for when they do the fly overs or cross overs. The focal point they called it and I just like somehow managed to be there??? It was awesome!!!<br><br>So the planes were going right over head and doing tricks right in front, it was super cool and the videos and photos I have are incredible :)<br><br>Well then I checked out what else Chicago had, did a big old drive through the city. I’m really sad I didn’t get to see the bean but I will one day.. Chicago has definitely been a city I have a burning passion to get back to one day it’s really hard to describe… I feel like I could talk a lot about Chicago without actually having been there that long but just it is an extremely different vibe to any city I’ve been to so far. <br><br>I think a very big part of it is that I’m in the east now, these places are old and very historical. Almost all of LA is concrete. Almost all of Chicago is brick. It’s old and the sidewalks are tiny and none of the brick houses connect they leave tinnnny slivers in between each house and there’s cast iron fences and… it’s intriguing! It’s a raw sense of living or survival in that city that. It just really felt like something to be in Chicago :) so that’s cool<br><br>I’m currently writing this in Michigan which is a place I’ve been looking forward to for awhile, very green beautiful place and everything so that’s nice. Staying with Deb Gabitie :)<br><br>Anyway cool day, love u guys</p></div></div>
+
+    <div class="spotify-song" id="spotify-song">
+        <div class="sony-monkey"><img data-src="../monkey_bg.webp" class="lazy"></div>
+        <h1 id="SOTD">Song Of The Day</h1>
+        <iframe id="THESONG" style="border-radius:12px" src="https://open.spotify.com/embed/track/1wHJ3n8ERZljmfGXc1PRbe?utm_source=generator" width="100%" height="100%" frameborder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    </div>
+    <div class="gallery" id="gallery">
+          <a><i id="slideRight" class="fa fa-chevron-right"></i></a>
+          <div class="main-photo" id="main-photoid">
+                <img id="slidePic1" class="carowheel" src="../days/11August24/Pics/IMG_1055.jpeg">
+                <img id="slidePic2" class="carowheel" src="../days/11August24/Pics/IMG_1061.mov">
+                <img id="slidePic3" class="carowheel" src="../days/11August24/Pics/IMG_1068.jpeg">
+                <img id="slidePic4" class="carowheel" src="../days/11August24/Pics/IMG_1069.mov">
+                <img id="slidePic5" class="carowheel" src="../days/11August24/Pics/IMG_1084.jpeg">
+                <img id="slidePic6" class="carowheel" src="../days/11August24/Pics/IMG_1093.jpeg">
+                <em id="the-main-caption"></em>
+                <script>photo_up(`../days/11August24/Pics/IMG_1055.jpeg`, `Look how packed out the beach is, that goes up and down like a 10km beach lol. The attendance averages one million people each year`, `1`, `6`)</script>
+          </div>
+          <a><i id="slideLeft" class="fa fa-chevron-left"></i></a>
+          <div class="slideNumberDots">
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/11August24/Pics/IMG_1055.jpeg`, `Look how packed out the beach is, that goes up and down like a 10km beach lol. The attendance averages one million people each year`, `1`, `6`)" id="slideDot1" data-slide="1" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/11August24/Pics/IMG_1061.mov`, `The blue angels fly with an 18 inch separation wing tip to tip. That’s like half a metre less…. Going like full blast some times how`, `2`, `6`)" id="slideDot2" data-slide="2" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/11August24/Pics/IMG_1068.jpeg`, `One of the steps to becoming a blue angel, is you have to actually be able to do the commentary on one of the performances?? So that incredibly stern looking young man with two 60 million dollar planes doing pony tricks in the background is actually on his way to becoming a blue angel pilot isn’t that cool!`, `3`, `6`)" id="slideDot3" data-slide="3" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/11August24/Pics/IMG_1069.mov`, `My favourite video of the two days of the planes.. soooo awesome`, `4`, `6`)" id="slideDot4" data-slide="4" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/11August24/Pics/IMG_1084.jpeg`, `Oh I passed into Indiana for like 20 minutes too`, `5`, `6`)" id="slideDot5" data-slide="5" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/11August24/Pics/IMG_1093.jpeg`, `The Blue Angels “Delta Breakout” so cool`, `6`, `6`)" id="slideDot6" data-slide="6" class="slideDot"></a></div>
+          </div>
+        </div>
+    <div class="comments">
+            <div class="comment-box" autocomplete="off">
+              <form id="theForm" name="theForm" onsubmit="return false;">
+                <div class="top-submits">
+                  <input class="username" autocomplete="off" placeholder="Username *Optional*" type="text" id="uname" name="uname" disabled><br>
+                  <input class="submit-button" type="submit" value="Static Demo" disabled><div class="loading-div" id="loading-comment"></div>
+                </div>
+                <input class="comment-text" autocomplete="off" placeholder="Comments are read-only on the static GitHub Pages demo" type="text" id="comment" name="comment" disabled>
+              </form>
+            </div>
+            <div id="horizontal-bar"></div>
+            <div class="text-comments" id="comments-id">
+                <div class="the-comments"><em class="username-text">Mum</em><p class="comment-text">Just heard a great song to add to your collection - The Cars - &amp;quot;Drive&amp;quot; xx</p></div>
+                <div class="the-comments"><em class="username-text">Gran</em><p class="comment-text">Hi Stefan how great to have such a close up view of the air show. Wonderful blog so interesting. Have a good night. You are awesome xxx</p></div>
+                <div class="the-comments"><em class="username-text">Gran</em><p class="comment-text">Wonderful photos of the planes.How amazing the would be pilot has to do a commentary before becoming a pilot! Love you.Thanks xxx</p></div>
+                <div class="the-comments"><em class="username-text">Mum</em><p class="comment-text">Great shot of the split! love ya heaps xx</p></div>
+                <div class="the-comments"><em class="username-text">Dad</em><p class="comment-text">Very interesting day for you - sounds cool (tho I think Chicago isn&amp;#039;t so great in winter). That Delta Breakout photo is awesome. PS you missed some awesome pow skiing in the Chutes at Remarks today. Luv ya xx</p></div>
+            </div>
+        </div>
+</body>
+</html>

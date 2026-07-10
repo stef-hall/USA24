@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../styles.css">
+    <script src="../script.js"></script>
+    <link rel="icon" href="../icon.png" type="image/icon type">
+    <script src="https://code.jquery.com/jquery-3.5.1.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400..900&display=swap" rel="stylesheet">
+    <title>Blog - 23rd July '24</title>
+</head>
+<body id="body">
+    <iframe name="votar" id="votar" style="display:none;"></iframe>
+    <div class="nav">
+        <a id="home-button" href="../index.html"><img src="../home.png"/><p>Home</p></a>
+        <a id="blog-button" class="active-nav" href="../blog/17September24.html"><img src="../blog.png"/><p>Blog</p></a>
+        <a id="tracker-button" href="../tracker.html"><img src="../map.png"/><p>Tracker</p></a>
+        <a id="photos-button" href="../gallery.html"><img src="../gallery.png"/><p>Gallery</p></a>
+    </div>
+
+    <div class="banner">
+        <a class="arrow left" href="22July24.html">&lt;</a>
+        <p id="thtitle">23rd July '24</p>
+        <a class="arrow right" href="24July24.html">&gt;</a>
+    </div>
+
+    
+    <div class="image-container">
+        <picture><source media="(min-width:700px)" srcset="../travelling_1.webp"><img src="../travelling_2.webp" onload="this.style.opacity=1"></picture><div class="overlay-text">Type of Day: <div class="bold-overlay">Travelling</div></div>
+    </div>
+
+    
+    
+    
+
+    <div class="googlemaps" id="googlemaps">
+        <div id="map"></div>
+        <div id="capture"></div>
+        <script>
+          var r = 6182;
+          var src = new URL("../days/23July24/KML/ut4.kml?dummy=" + r, window.location.href).href;
+          function initMap() {
+            map = new google.maps.Map(document.getElementById("map"), {center: new google.maps.LatLng(0, 0), zoom: 1.2, mapTypeId: "satellite", gestureHandling: "greedy"});
+            var kmlLayer = new google.maps.KmlLayer(src, {preserveViewport: false, map: map});
+            kmlLayer.addListener("click", function(event) {
+              document.getElementById("capture").innerHTML = event.featureData.infoWindowHtml;
+            });
+          }
+        </script>
+        <script async src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDhUSS2wtUxN2lk8LuIAjSFVY9LRkQxGP8&callback=initMap"></script>
+    </div>
+    <div class="" style="display:flex;flex-direction:column;">
+      <div class="dropdown" id="dropdown">
+        <button class="dropbtn">Stats...</button>
+        <div class="dropdown-content">
+          <em>Distance Covered:</em>
+          <h1 id="distance">N/A</h1>
+          <script>GetDisNow(`<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+
+	<name>Untitled</name>
+	<gx:CascadingStyle kml:id="__managed_style_28C496A5E130FEADB848">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/rpc/cc/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>6</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_1CE200268630FEADB848">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/rpc/cc/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_012AE4302530FEADB848">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_1CE200268630FEADB848</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_28C496A5E130FEADB848</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Placemark id="0D39F2426430FEADB848">
+		<name>My Travels</name>
+		<LookAt>
+			<longitude>-115.301349747487</longitude>
+			<latitude>35.89454985298291</latitude>
+			<altitude>1206.445023566399</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>256237.9390188307</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_012AE4302530FEADB848</styleUrl>
+		<LineString>
+			<coordinates>-111.9555777871161,35.97933901942892,0 -111.9557051920443,35.97920821982993,0 -111.9557451737225,35.97919564697517,0 -111.9556398131996,35.97924577075614,0 -111.9721759670526,35.96796293280643,0 -111.9710109421824,35.96824555973704,0 -111.9877451007366,35.99777308761701,0 -111.9870729559213,35.99852113056555,0 -111.9878407382518,35.9983656043522,0 -111.9897409157008,35.99401694725826,0 -112.1077898797692,36.06174310207,0 -112.1087349393518,36.06173316951474,0 -112.1092303098292,36.061563394066,0 -112.1090285574199,36.05871639683475,0 -112.1089656931461,36.05868261776497,0 -112.1089527011962,36.05866388421138,0 -112.1090173256696,36.05874472766747,0 -112.1090082732142,36.05871513954928,0 -112.1090043337197,36.05871241543089,0 -112.1090328812298,36.05873240989395,0 -112.1089969576449,36.0587529838421,0 -112.1447304130345,36.05718217994529,0 -112.1447569226028,36.05703402313968,0 -112.1446852573307,36.05699219744285,0 -112.1206415864435,36.05362958163815,0 -112.1210918762834,36.05329950809111,0 -112.1205611826719,36.0543009754304,0 -111.9658095763176,35.97002555153888,0 -111.9004819450079,36.0093267867677,0 -111.8400231936125,36.03562157138813,0 -111.7455117032973,35.92306489128239,0 -111.4255923126931,35.85345058705271,0 -111.395418718561,35.97420602574569,0 -111.3939888496989,36.06209551918885,0 -111.3970014733368,36.1469613248819,0 -111.4014163055563,36.22702593452877,0 -111.4477428033653,36.28845879813635,0 -111.5179572814251,36.37852388903161,0 -111.5639849939491,36.45798135552225,0 -111.6137284879681,36.53790778949534,0 -111.6542286706266,36.61875308960361,0 -111.4859456197466,36.90424331001649,0 -111.4859160316284,36.90423932861248,0 -111.4858798308032,36.90421252250802,0 </coordinates>
+		</LineString>
+	</Placemark>
+
+    <name>Untitled</name><Style id="icon-1899-0288D1-normal"><IconStyle><color>ffd18802</color><scale>1</scale><Icon><href>https://cdn-icons-png.freepik.com/512/3687/3687416.png</href> </Icon><hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/></IconStyle><LabelStyle><scale>0</scale></LabelStyle></Style>
+<StyleMap id="icon-1899-0288D1"><Pair><key>normal</key><styleUrl>#icon-1899-0288D1-normal</styleUrl> </Pair><Pair><key>highlight</key><styleUrl>#icon-1899-0288D1-highlight</styleUrl></Pair></StyleMap><Placemark>
+	  <name></name>
+	  <description ><![CDATA[<img name="zoomspective_x1"  style="border-radius:8px;background-color:black;margin:0px;" src="https://stefusa24.replit.app/days/23July24/Pics/IMG_0280.jpeg" height="200" width="auto" /><br><br>]]></description>
+	  <styleUrl>#icon-1899-0288D1</styleUrl>
+	  <ExtendedData>
+		<Data name="gx_media_links">
+		  <value><![CDATA[https://stefusa24.replit.app/days/23July24/Pics/IMG_0280.jpeg]]></value>
+		</Data>
+	  </ExtendedData>
+	  <Point><coordinates>
+		  -111.4882724645703,36.90119849031466,0
+		</coordinates></Point></Placemark><Placemark>
+	  <name></name>
+	  <description ><![CDATA[<img name="zoomspective_x1"  style="border-radius:8px;background-color:black;margin:0px;" src="https://stefusa24.replit.app/days/23July24/Pics/IMG_0274.jpeg" height="200" width="auto" /><br><br>]]></description>
+	  <styleUrl>#icon-1899-0288D1</styleUrl>
+	  <ExtendedData>
+		<Data name="gx_media_links">
+		  <value><![CDATA[https://stefusa24.replit.app/days/23July24/Pics/IMG_0274.jpeg]]></value>
+		</Data>
+	  </ExtendedData>
+	  <Point><coordinates>
+		  -111.60807930825283,36.68777437806578,0
+		</coordinates></Point></Placemark><Placemark>
+	  <name></name>
+	  <description ><![CDATA[<img name="zoomspective_x1"  style="border-radius:8px;background-color:black;margin:0px;" src="https://stefusa24.replit.app/days/23July24/Pics/IMG_0264.jpeg" height="200" width="auto" /><br><br>]]></description>
+	  <styleUrl>#icon-1899-0288D1</styleUrl>
+	  <ExtendedData>
+		<Data name="gx_media_links">
+		  <value><![CDATA[https://stefusa24.replit.app/days/23July24/Pics/IMG_0264.jpeg]]></value>
+		</Data>
+	  </ExtendedData>
+	  <Point><coordinates>
+		  -112.14276695635085,36.05764229200203,0
+		</coordinates></Point></Placemark>
+</Document>
+</kml>
+`)</script>
+        </div>
+      </div>
+    </div>
+
+    <div class="desc-box" id="desc-box"><div class="description" id="youseeabadmutha"><p>Well today I woke up and could see the Grand Canyon. Like from the caddy. At like 7am, what a thing. Anyway went about along the next few view points, until I was in the main kinda village thing that’s where I found out there was a bus service. Oh wait I also got lunch and they gave me a hotdog like just in a bag I think I took a photo anyway they had a shuttle service and it went to a bunch more view points out in the damn hermit trail. The best one was Pima point I think, but it was impossible not to take a good photo of the Grand Canyon. Anyway my phone rsn out of battery and the bus took forever, but I made it back to the main village wheee I had a very nice call with mum and dad shout out you guys. Bought some food at the “general store” which was a regular sized supermarket, to fuel the Grand Canyon high school and Gran canyon high football team. Or maybe when they need snacks for the Grand Canyon IMAX theatre they have up there. In just a national park on the edge of the Grand Canyon. So weird.<br><br>Anyway started driving to Paige which I did and was fun the whole drive felt like I was on Venus or radiator springs in the Cars movie it was weird,  but ended up in Paige and honing pigeoned the closest Walmart in like 2 minutes no navigation.<br><br>Well, a very cool day. I’m off to Zion tomorrow! Very big. Love you guys</p></div></div>
+
+    <div class="spotify-song" id="spotify-song">
+        <div class="sony-monkey"><img data-src="../monkey_bg.webp" class="lazy"></div>
+        <h1 id="SOTD">Song Of The Day</h1>
+        <iframe id="THESONG" style="border-radius:12px" src="https://open.spotify.com/embed/track/2Ofd9fSj4ncDpTc9Lcn3xc?utm_source=generator" width="100%" height="100%" frameborder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    </div>
+    <div class="gallery" id="gallery">
+          <a><i id="slideRight" class="fa fa-chevron-right"></i></a>
+          <div class="main-photo" id="main-photoid">
+                <img id="slidePic1" class="carowheel" src="../days/23July24/Pics/IMG_0242.jpeg">
+                <img id="slidePic2" class="carowheel" src="../days/23July24/Pics/IMG_0251.jpeg">
+                <img id="slidePic3" class="carowheel" src="../days/23July24/Pics/IMG_0264.jpeg">
+                <img id="slidePic4" class="carowheel" src="../days/23July24/Pics/IMG_0274.jpeg">
+                <img id="slidePic5" class="carowheel" src="../days/23July24/Pics/IMG_0280.jpeg">
+                <em id="the-main-caption"></em>
+                <script>photo_up(`../days/23July24/Pics/IMG_0242.jpeg`, `Ain’t she pretty!! She’s posed up like a postercard`, `1`, `5`)</script>
+          </div>
+          <a><i id="slideLeft" class="fa fa-chevron-left"></i></a>
+          <div class="slideNumberDots">
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/23July24/Pics/IMG_0242.jpeg`, `Ain’t she pretty!! She’s posed up like a postercard`, `1`, `5`)" id="slideDot1" data-slide="1" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/23July24/Pics/IMG_0251.jpeg`, `Hotdog in a bag. One of the many products of convenience`, `2`, `5`)" id="slideDot2" data-slide="2" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/23July24/Pics/IMG_0264.jpeg`, `Pima point! I think my favourite!`, `3`, `5`)" id="slideDot3" data-slide="3" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/23July24/Pics/IMG_0274.jpeg`, `Radiator springs`, `4`, `5`)" id="slideDot4" data-slide="4" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/23July24/Pics/IMG_0280.jpeg`, `Look at the ground around this walmart`, `5`, `5`)" id="slideDot5" data-slide="5" class="slideDot"></a></div>
+          </div>
+        </div>
+    <div class="comments">
+            <div class="comment-box" autocomplete="off">
+              <form id="theForm" name="theForm" onsubmit="return false;">
+                <div class="top-submits">
+                  <input class="username" autocomplete="off" placeholder="Username *Optional*" type="text" id="uname" name="uname" disabled><br>
+                  <input class="submit-button" type="submit" value="Static Demo" disabled><div class="loading-div" id="loading-comment"></div>
+                </div>
+                <input class="comment-text" autocomplete="off" placeholder="Comments are read-only on the static GitHub Pages demo" type="text" id="comment" name="comment" disabled>
+              </form>
+            </div>
+            <div id="horizontal-bar"></div>
+            <div class="text-comments" id="comments-id">
+                <div class="the-comments"><em class="username-text">Stef (the 🐐)</em><p class="comment-text">Good day but not confetti good</p></div>
+                <div class="the-comments"><em class="username-text">Mum</em><p class="comment-text">Awesome to catch up with you and hear about your impressions of the Grand Canyon. Tomorrow go have a look at the big dam to - its pretty impressive in shape and size xx</p></div>
+                <div class="the-comments"><em class="username-text">Gran</em><p class="comment-text">Sounds like you had an interesting day trying all sorts of things. have another god day tomorrow around the grand canyon. love you xxx</p></div>
+                <div class="the-comments"><em class="username-text">Dad</em><p class="comment-text">Good to talk to you today, and good to see the photos. Lookin forward to tomorrows already 😁😍</p></div>
+            </div>
+        </div>
+</body>
+</html>

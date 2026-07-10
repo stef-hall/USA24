@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../styles.css">
+    <script src="../script.js"></script>
+    <link rel="icon" href="../icon.png" type="image/icon type">
+    <script src="https://code.jquery.com/jquery-3.5.1.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400..900&display=swap" rel="stylesheet">
+    <title>Blog - 3rd September '24</title>
+</head>
+<body id="body">
+    <iframe name="votar" id="votar" style="display:none;"></iframe>
+    <div class="nav">
+        <a id="home-button" href="../index.html"><img src="../home.png"/><p>Home</p></a>
+        <a id="blog-button" class="active-nav" href="../blog/17September24.html"><img src="../blog.png"/><p>Blog</p></a>
+        <a id="tracker-button" href="../tracker.html"><img src="../map.png"/><p>Tracker</p></a>
+        <a id="photos-button" href="../gallery.html"><img src="../gallery.png"/><p>Gallery</p></a>
+    </div>
+
+    <div class="banner">
+        <a class="arrow left" href="02September24.html">&lt;</a>
+        <p id="thtitle">3rd September '24</p>
+        <a class="arrow right" href="04September24.html">&gt;</a>
+    </div>
+
+    
+    <div class="image-container">
+        <picture><source media="(min-width:700px)" srcset="../travelling_1.webp"><img src="../travelling_2.webp" onload="this.style.opacity=1"></picture><div class="overlay-text">Type of Day: <div class="bold-overlay">Travelling</div></div>
+    </div>
+
+    
+    
+    
+
+    <div class="googlemaps" id="googlemaps">
+        <div id="map"></div>
+        <div id="capture"></div>
+        <script>
+          var r = 5280;
+          var src = new URL("../days/03September24/KML/ut4.kml?dummy=" + r, window.location.href).href;
+          function initMap() {
+            map = new google.maps.Map(document.getElementById("map"), {center: new google.maps.LatLng(0, 0), zoom: 1.2, mapTypeId: "satellite", gestureHandling: "greedy"});
+            var kmlLayer = new google.maps.KmlLayer(src, {preserveViewport: false, map: map});
+            kmlLayer.addListener("click", function(event) {
+              document.getElementById("capture").innerHTML = event.featureData.infoWindowHtml;
+            });
+          }
+        </script>
+        <script async src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDhUSS2wtUxN2lk8LuIAjSFVY9LRkQxGP8&callback=initMap"></script>
+    </div>
+    <div class="" style="display:flex;flex-direction:column;">
+      <div class="dropdown" id="dropdown">
+        <button class="dropbtn">Stats...</button>
+        <div class="dropdown-content">
+          <em>Distance Covered:</em>
+          <h1 id="distance">N/A</h1>
+          <script>GetDisNow(`<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+
+	<name>Untitled</name>
+	<gx:CascadingStyle kml:id="__managed_style_28C496A5E130FEADB848">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/rpc/cc/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>6</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_1CE200268630FEADB848">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/rpc/cc/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_012AE4302530FEADB848">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_1CE200268630FEADB848</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_28C496A5E130FEADB848</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Placemark id="0D39F2426430FEADB848">
+		<name>My Travels</name>
+		<LookAt>
+			<longitude>-115.301349747487</longitude>
+			<latitude>35.89454985298291</latitude>
+			<altitude>1206.445023566399</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>256237.9390188307</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_012AE4302530FEADB848</styleUrl>
+		<LineString>
+			<coordinates>-86.67969387964035,36.06674579906842,0 -86.67968055241431,36.06682764835289,0 -86.67964819826807,36.06681038163236,0 -86.67973193348075,36.06598991904041,0 -86.67967728347207,36.06682488232496,0 -86.68173638180521,36.06899395122758,0 -86.68162909344461,36.06892630926898,0 -86.68153694973165,36.0682347695484,0 -86.68155704717884,36.06829286801182,0 -86.68170562022057,36.06901926457515,0 -86.68156539098051,36.06894923377416,0 -86.68163680479553,36.06886067896715,0 -86.68153077372041,36.06899122710904,0 -86.68163739152875,36.06880841780087,0 -86.68165013202157,36.06891809500387,0 -86.68171634905663,36.06906947217515,0 -86.68160721667734,36.06894093569002,0 -86.68162791997817,36.06885988268635,0 -86.68164074429002,36.0689493595027,0 -86.68160771959153,36.0689385049381,0 -86.68157142595079,36.06889056045195,0 -86.68162724942592,36.06891201812407,0 -86.70653515535922,36.09430829242012,0 -86.74905889420633,36.15048239903645,0 -86.78546758078869,36.17626664895751,0 -86.79325232596453,36.17307819602822,0 -86.79316818309319,36.17320716748191,0 -86.78989893765845,36.17224679995428,0 -86.79028420945856,36.17258974830008,0 -86.79006327300911,36.17238356447967,0 -86.78993780124442,36.17209806283415,0 -86.78991033605206,36.17210165858567,0 -86.79262292579449,36.1729367589915,0 -86.79318401039279,36.17312392688931,0 -86.79317293706251,36.173176188924,0 -86.79314194583458,36.17316798359841,0 -86.8054515888894,36.16650313731968,0 -86.81653504376173,36.15105363170023,0 -86.81501057007053,36.14928516562669,0 -86.81497427642979,36.14927602935224,0 -86.81501501247921,36.14928768019776,0 -86.81371900261082,36.15091661926012,0 -86.81297712036111,36.15008425436556,0 -86.81325020276644,36.14945531826108,0 -86.81331910201051,36.14947577010481,0 -86.81330627769866,36.14947522528111,0 -86.81331206121185,36.14946051504104,0 -86.81332907647528,36.1494672624731,0 -86.81327316918113,36.14934228829681,0 -86.81331122302153,36.14950309510915,0 -86.8132503704045,36.14947090860097,0 -86.81345354773738,36.14957953806608,0 -86.81342815057077,36.14952304403882,0 -86.81359520190098,36.14966377619295,0 -86.81352403954305,36.14949165381132,0 -86.81342965931334,36.1494799610564,0 -86.81343460463621,36.14951608705907,0 -86.8134197686676,36.14950208928077,0 -86.81344281890132,36.14951575178294,0 -86.81347332902887,36.14969680089145,0 -86.81331122302153,36.14943721335023,0 -86.85761996148754,36.14256031988008,0 -86.85460635040752,36.13077637535577,0 -86.85419215679747,36.13050190957571,0 -86.85420351716556,36.13048617686398,0 -86.87430277137845,36.13494224960589,0 -86.89537092759784,36.13204132385272,0 -86.90807945103096,36.1312435381451,0 -86.90794735223697,36.13113671078918,0 -86.90795447685467,36.13111961170671,0 -86.90676617525455,36.13122032491167,0 -86.89632066495031,36.131543646422,0 -86.8236625617583,36.15560940742128,0 -86.76586979765243,36.12001187024927,0 -86.70246082269078,36.08891223093836,0 -86.68027156040694,36.06660510882369,0 -86.68025362313415,36.06665410104772,0 -86.68020978578056,36.0666986927726,0 -86.68026552543665,36.06665414295724,0 </coordinates>
+		</LineString>
+	</Placemark>
+
+    
+</Document>
+</kml>
+`)</script>
+        </div>
+      </div>
+    </div>
+
+    <div class="desc-box" id="desc-box"><div class="description" id="youseeabadmutha"><p>Hardly did anything today, just cruised around Nashville, oh I visited the Parthenon which is a 1:1 replica of the destroyed Parthenon if it didn’t get broken that exists here for some reason. Didn’t go to the grand ol opry again either, but the line up looks a little better tomorrow night (know nobody) and tickets are hella expensive so idk. Tried to find some bars tonight but they’re 21+ :) lameee</p></div></div>
+
+    
+    <div class="gallery" id="gallery">
+          <a><i id="slideRight" class="fa fa-chevron-right"></i></a>
+          <div class="main-photo" id="main-photoid">
+                <img id="slidePic1" class="carowheel" src="../days/03September24/Pics/IMG_1964.jpeg">
+                <img id="slidePic2" class="carowheel" src="../days/03September24/Pics/IMG_1968.jpeg">
+                <em id="the-main-caption"></em>
+                <script>photo_up(`../days/03September24/Pics/IMG_1964.jpeg`, `This museum I went to all about Tennessee which was actually excellent and I just realised this was the only photo I got. The museum was awdsome`, `1`, `2`)</script>
+          </div>
+          <a><i id="slideLeft" class="fa fa-chevron-left"></i></a>
+          <div class="slideNumberDots">
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/03September24/Pics/IMG_1964.jpeg`, `This museum I went to all about Tennessee which was actually excellent and I just realised this was the only photo I got. The museum was awdsome`, `1`, `2`)" id="slideDot1" data-slide="1" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/03September24/Pics/IMG_1968.jpeg`, `In downtown Nashville`, `2`, `2`)" id="slideDot2" data-slide="2" class="slideDot"></a></div>
+          </div>
+        </div>
+    <div class="comments">
+            <div class="comment-box" autocomplete="off">
+              <form id="theForm" name="theForm" onsubmit="return false;">
+                <div class="top-submits">
+                  <input class="username" autocomplete="off" placeholder="Username *Optional*" type="text" id="uname" name="uname" disabled><br>
+                  <input class="submit-button" type="submit" value="Static Demo" disabled><div class="loading-div" id="loading-comment"></div>
+                </div>
+                <input class="comment-text" autocomplete="off" placeholder="Comments are read-only on the static GitHub Pages demo" type="text" id="comment" name="comment" disabled>
+              </form>
+            </div>
+            <div id="horizontal-bar"></div>
+            <div class="text-comments" id="comments-id">
+                <div class="the-comments"><em class="username-text">Mum</em><p class="comment-text">After the Buzz of your birthday yesterday, a cruisey day was on order. Don&amp;#039;t forget to check out some of the other Museums eg Country Music &amp;amp; the Musicians Hall of Fame - you might get some good ideas, love ya xxx</p></div>
+                <div class="the-comments"><em class="username-text">Gran</em><p class="comment-text">Dear Stefan glad you found an awesome museum. The bars being 21for entrance rules out a place where you can chat to people. Hope you can get into the grand old opera.It should be an interesting place and I guess you would hear people singing? Love you Stefan, Take care xxx</p></div>
+            </div>
+        </div>
+</body>
+</html>

@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../styles.css">
+    <script src="../script.js"></script>
+    <link rel="icon" href="../icon.png" type="image/icon type">
+    <script src="https://code.jquery.com/jquery-3.5.1.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400..900&display=swap" rel="stylesheet">
+    <title>Blog - 16th July '24</title>
+</head>
+<body id="body">
+    <iframe name="votar" id="votar" style="display:none;"></iframe>
+    <div class="nav">
+        <a id="home-button" href="../index.html"><img src="../home.png"/><p>Home</p></a>
+        <a id="blog-button" class="active-nav" href="../blog/17September24.html"><img src="../blog.png"/><p>Blog</p></a>
+        <a id="tracker-button" href="../tracker.html"><img src="../map.png"/><p>Tracker</p></a>
+        <a id="photos-button" href="../gallery.html"><img src="../gallery.png"/><p>Gallery</p></a>
+    </div>
+
+    <div class="banner">
+        <a class="arrow left" href="15July24.html">&lt;</a>
+        <p id="thtitle">16th July '24</p>
+        <a class="arrow right" href="17July24.html">&gt;</a>
+    </div>
+
+    
+    <div class="image-container">
+        <picture><source media="(min-width:700px)" srcset="../travelling_1.webp"><img src="../travelling_2.webp" onload="this.style.opacity=1"></picture><div class="overlay-text">Type of Day: <div class="bold-overlay">Travelling</div></div>
+    </div>
+
+    
+    
+    
+
+    <div class="googlemaps" id="googlemaps">
+        <div id="map"></div>
+        <div id="capture"></div>
+        <script>
+          var r = 7375;
+          var src = new URL("../days/16July24/KML/ut4.kml?dummy=" + r, window.location.href).href;
+          function initMap() {
+            map = new google.maps.Map(document.getElementById("map"), {center: new google.maps.LatLng(0, 0), zoom: 1.2, mapTypeId: "satellite", gestureHandling: "greedy"});
+            var kmlLayer = new google.maps.KmlLayer(src, {preserveViewport: false, map: map});
+            kmlLayer.addListener("click", function(event) {
+              document.getElementById("capture").innerHTML = event.featureData.infoWindowHtml;
+            });
+          }
+        </script>
+        <script async src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDhUSS2wtUxN2lk8LuIAjSFVY9LRkQxGP8&callback=initMap"></script>
+    </div>
+    <div class="" style="display:flex;flex-direction:column;">
+      <div class="dropdown" id="dropdown">
+        <button class="dropbtn">Stats...</button>
+        <div class="dropdown-content">
+          <em>Distance Covered:</em>
+          <h1 id="distance">N/A</h1>
+          <script>GetDisNow(`<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+
+	<name>Untitled</name>
+	<gx:CascadingStyle kml:id="__managed_style_28C496A5E130FEADB848">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/rpc/cc/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>6</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_1CE200268630FEADB848">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/rpc/cc/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_012AE4302530FEADB848">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_1CE200268630FEADB848</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_28C496A5E130FEADB848</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Placemark id="0D39F2426430FEADB848">
+		<name>My Travels</name>
+		<LookAt>
+			<longitude>-115.301349747487</longitude>
+			<latitude>35.89454985298291</latitude>
+			<altitude>1206.445023566399</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>256237.9390188307</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_012AE4302530FEADB848</styleUrl>
+		<LineString>
+			<coordinates>-118.3618542900414,34.20103938363943,0 -118.3703014711884,34.19654215029891,0 -118.3700746537546,34.18417948194072,0 -118.369042229638,34.1653239353403,0 -118.3744981020479,34.16537460912912,0 -118.365375188352,34.15320534665773,0 -118.3767863391804,34.1525441535571,0 -118.3593529319302,34.13529017257707,0 -118.335819656055,34.10981996100627,0 -118.3165434760297,34.1037599466098,0 -118.3155052360065,34.0908943408671,0 -118.3444086936133,34.09114479370107,0 -118.3446170072728,34.06238370751244,0 -118.3457454389281,34.05710969547227,0 -118.3435874818531,34.05429779180263,0 -118.3443925287442,34.04813955916346,0 -118.3436685021312,34.04645968348038,0 -118.3649761581233,34.04275294132235,0 -118.3908005775543,34.02795277091851,0 -118.4192066380043,34.01256531679743,0 -118.4043587939793,33.99454486386717,0 -118.4193821888397,33.98514234626964,0 -118.4285172066008,33.98179579518347,0 -118.4334077546909,33.97542366601814,0 -118.4343485672399,33.9769418145819,0 -118.4343016303582,33.97736748162084,0 -118.4342043521702,33.97746833738909,0 -118.4340455124913,33.97750388557565,0 -118.4338423303001,33.97742525948514,0 -118.4337609663804,33.97729628529778,0 -118.4336359063561,33.97717047248709,0 -118.4335589967621,33.97706420722451,0 -118.4334306401813,33.97713251468888,0 -118.4333612799899,33.97722074992306,0 -118.4332084030544,33.97735137540345,0 -118.4330592900173,33.97739648509368,0 -118.432879013672,33.97740902241103,0 -118.4327123736156,33.97735861275308,0 -118.4326024510448,33.97726510471759,0 -118.4325102525441,33.97713580966463,0 -118.4325140030335,33.97696636779471,0 -118.4325130445584,33.97664356137292,0 -118.4325503885762,33.97654175835419,0 -118.4488081875968,33.95870324213911,0 -118.4334253351815,33.92598801007765,0 -118.3987517239529,33.85200639777045,0 -118.3882523633735,33.83440586655053,0 -118.3904629435953,33.80278534809717,0 -118.4055450490901,33.79832256687632,0 -118.4042387548965,33.79047379808014,0 -118.4234534150302,33.77544979933785,0 -118.4102022156988,33.74175110661458,0 -118.3940759797543,33.73908841305139,0 -118.3767273513426,33.74191206387468,0 -118.3525146551581,33.73328831205609,0 -118.2938680123707,33.71603352223948,0 -118.285381636454,33.71034736258752,0 -118.2873699066186,33.70735448051437,0 -118.2906309301494,33.7100703190656,0 -118.2941776968955,33.7080394995843,0 -118.2901766180796,33.70725870029379,0 -118.2882520572844,33.71026849112323,0 -118.2911949179056,33.71269353320441,0 -118.2869344370951,33.74236913258369,0 -118.2867089098987,33.74714101034362,0 -118.2790911114317,33.74717439979278,0 -118.2831893477786,33.75326729416976,0 -118.2861830272568,33.75149618074813,0 -118.2879195063111,33.75015447100002,0 -118.2791549409489,33.74326143411007,0 -118.2921391943269,33.74322037531677,0 -118.2919200211616,33.74823255065893,0 -118.2747757984197,33.75086161974656,0 -118.2636536099192,33.74893052176317,0 -118.2490060431157,33.75555640948317,0 -118.2096354041433,33.76757362506671,0 -118.1827728395809,33.76654961265214,0 -118.1503890988797,33.76068124254298,0 -118.1314789601628,33.7527120764277,0 -118.1217285825288,33.74836482429001,0 -118.1359785966273,33.75607208653067,0 -118.1327896739411,33.75901617185717,0 -118.1189076543605,33.75654392460542,0 -118.0929545468993,33.76014116793053,0 -118.0448567420818,33.75998789295178,0 -118.0432046385569,33.73067856436133,0 -118.0382916749902,33.70796681362943,0 -118.0192615713194,33.68833725959731,0 -118.0024438332708,33.68131073554174,0 -117.9870224460807,33.68010489884346,0 -117.941547527511,33.67906476114215,0 -117.9148356716377,33.64686421067323,0 -117.9357640024272,33.6237234511124,0 -117.9292166157509,33.61170739556716,0 -117.9259280248813,33.60795884443134,0 -117.90419650997,33.60353960119846,0 -117.8907875485136,33.59887393709354,0 -117.8850673804191,33.59926499390439,0 -117.8837262926936,33.5986873798058,0 -117.8830591804767,33.59742832087042,0 -117.8830217121645,33.5964906955982,0 -117.8854193843691,33.59676621254619,0 -117.8852776369165,33.59813354406376,0 -117.8866890461518,33.59801024497654,0 -117.8869256066612,33.59721464611502,0 -117.8840090708608,33.59775941793394,0 -117.8864479823633,33.59890607914321,0 -117.8887763411614,33.59804181541906,0 -117.8872599855411,33.59692385608556,0 -117.8900860331587,33.59819757503934,0 -117.9064611911685,33.60558641889387,0 -117.9274262163052,33.60780968682599,0 -117.9309741994636,33.61918419238803,0 -117.9238118930571,33.63135352308711,0 -117.9169992136446,33.61729280065521,0 -117.8979675492696,33.61568834179661,0 -117.8814278398962,33.6103243011549,0 -117.8693842711368,33.59489998001683,0 -117.8397857045506,33.5758062633965,0 -117.8262793242578,33.56400523337208,0 -117.7821426896141,33.54318324243346,0 -117.7703650386474,33.52856129620981,0 -117.746026067821,33.50469362351055,0 -117.7297033170166,33.48897839153259,0 -117.710289821371,33.4692085741986,0 -117.6864771300111,33.4646194991696,0 -117.6767141700737,33.46395453003921,0 -117.6698833412464,33.46724288209167,0 -117.6135027130107,33.431889610159,0 -117.5851209012766,33.38729997593607,0 -117.5207387522335,33.34975571306749,0 -117.4821902882407,33.32103149893304,0 -117.4818359868244,33.31360345426985,0 </coordinates>
+		</LineString>
+	</Placemark>
+
+    
+</Document>
+</kml>
+`)</script>
+        </div>
+      </div>
+    </div>
+
+    <div class="desc-box" id="desc-box"><div class="description" id="youseeabadmutha"><p>last night at 11pm after almost being kicked out by the useless six flags secruity a dozen times. i managed to wait till my ride was checked and everything found.<br><br>first and only good news of the situation. they found my phone... what is left of my phone...<br><br>it landed clean on the top of the phone and looks like a metal banana thats been peeled poorly. by some miracle however. the sim card was at the other end of the phone and is recoverable after i finally pryed it out. that is not to say it works i wouldnt have a clue but it looks fine.<br><br>my phone also. seems to be trying to stay alive, the backlight keeps coming on and after tunnrinng on my car the bluetooth radio thing connected to the phones bluetooth? strange. these alive functions clash with the fact it stopped sending pings but who the hell knows.<br><br>god i hope i can recover the storage from within the phone...<br><br>i also simply cannot stress how just teeth pulling the entire process of this recovoery was. extradionary utterly just beyond what youd think is possibile. however i was not leaving without what left of my phone. i was the last person out of six flags last night. and i got there at 10am when the gates opened.<br><br>well, this has been typed on a walmart laptop, i also used this to scribble a map down to the nearest public libary on a scrap piece of paper i found.<br><br>i apprecaite your guys comments, love you guys. uh. yea expect not the usual blog posting<br><br><br>oh god i didnt even tell you guys. i navigated 50 miles distance, in dense foreign LA, starting at 12am last night, and actually managed to get back to my planet fitness off nothing but sense of direction. it took me two hours.</p></div></div>
+
+    <div class="spotify-song" id="spotify-song">
+        <div class="sony-monkey"><img data-src="../monkey_bg.webp" class="lazy"></div>
+        <h1 id="SOTD">Song Of The Day</h1>
+        <iframe id="THESONG" style="border-radius:12px" src="https://open.spotify.com/embed/track/1B1Y52ftMyCmgjPsEMQDqq?utm_source=generator" width="100%" height="100%" frameborder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    </div>
+    <div class="gallery" id="gallery">
+          <a><i id="slideRight" class="fa fa-chevron-right"></i></a>
+          <div class="main-photo" id="main-photoid">
+                <img id="slidePic1" class="carowheel" src="../days/16July24/Pics/WIN_20240716_09_11_13_Pro.jpg">
+                <img id="slidePic2" class="carowheel" src="../days/16July24/Pics/x2-rollercoaster.jpg">
+                <em id="the-main-caption"></em>
+                <script>photo_up(`../days/16July24/Pics/WIN_20240716_09_11_13_Pro.jpg`, `heres me looking pissed off in a walmart this time. oh and my map i made to the burbank public libary`, `1`, `2`)</script>
+          </div>
+          <a><i id="slideLeft" class="fa fa-chevron-left"></i></a>
+          <div class="slideNumberDots">
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/16July24/Pics/WIN_20240716_09_11_13_Pro.jpg`, `heres me looking pissed off in a walmart this time. oh and my map i made to the burbank public libary`, `1`, `2`)" id="slideDot1" data-slide="1" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/16July24/Pics/x2-rollercoaster.jpg`, `This was the rollercoaster i lost my phone on. Mum; it was also the one i sent all those photos of :/`, `2`, `2`)" id="slideDot2" data-slide="2" class="slideDot"></a></div>
+          </div>
+        </div>
+    <div class="comments">
+            <div class="comment-box" autocomplete="off">
+              <form id="theForm" name="theForm" onsubmit="return false;">
+                <div class="top-submits">
+                  <input class="username" autocomplete="off" placeholder="Username *Optional*" type="text" id="uname" name="uname" disabled><br>
+                  <input class="submit-button" type="submit" value="Static Demo" disabled><div class="loading-div" id="loading-comment"></div>
+                </div>
+                <input class="comment-text" autocomplete="off" placeholder="Comments are read-only on the static GitHub Pages demo" type="text" id="comment" name="comment" disabled>
+              </form>
+            </div>
+            <div id="horizontal-bar"></div>
+            <div class="text-comments" id="comments-id">
+                <div class="the-comments"><em class="username-text">Dad</em><p class="comment-text">Thanks for the update. Well getting the physical phone &amp;amp; hopefully functioning Sim is a positive development. Here&amp;#039;s hoping you can get yourself back up and running soon. Take care (not sure there&amp;#039;s anything we can do to help but let us know if there is). Love you lots xx</p></div>
+                <div class="the-comments"><em class="username-text">B</em><p class="comment-text">Yo, I’m sure you’re already onto this, but I know the Apple stores can be super helpful recovering stuff out of the iPhones (speaking from experience when I nearly destroyed Alex’s by mistake). Hope you’re alright G, love ya</p></div>
+                <div class="the-comments"><em class="username-text">Mum</em><p class="comment-text">Thinking of you Stefan and fingers crossed that you can get all your info back and restart all the apps you had stored. Like Dadman said if there is anything we can do this end - Just ask. If you can check your gmail account there is a message from Nancy there for you re dates they would like you to come stay with them.  If you need contact details for anyone, I have them here. Deb Gabities in Michigan said you can stay with her too, love ya xx</p></div>
+                <div class="the-comments"><em class="username-text">Breather #2</em><p class="comment-text">Hell fricken yeah lil man good shit! Sounds like the most difficult bit is done, now just gotta hope you can get some storage off the beast and you&amp;#039;ll be away swinging. Good effort tho on the recovery mate hopefully this next bit goes a little smoother</p></div>
+            </div>
+        </div>
+</body>
+</html>

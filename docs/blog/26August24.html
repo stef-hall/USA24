@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../styles.css">
+    <script src="../script.js"></script>
+    <link rel="icon" href="../icon.png" type="image/icon type">
+    <script src="https://code.jquery.com/jquery-3.5.1.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400..900&display=swap" rel="stylesheet">
+    <title>Blog - 26th August '24</title>
+</head>
+<body id="body">
+    <iframe name="votar" id="votar" style="display:none;"></iframe>
+    <div class="nav">
+        <a id="home-button" href="../index.html"><img src="../home.png"/><p>Home</p></a>
+        <a id="blog-button" class="active-nav" href="../blog/17September24.html"><img src="../blog.png"/><p>Blog</p></a>
+        <a id="tracker-button" href="../tracker.html"><img src="../map.png"/><p>Tracker</p></a>
+        <a id="photos-button" href="../gallery.html"><img src="../gallery.png"/><p>Gallery</p></a>
+    </div>
+
+    <div class="banner">
+        <a class="arrow left" href="25August24.html">&lt;</a>
+        <p id="thtitle">26th August '24</p>
+        <a class="arrow right" href="27August24.html">&gt;</a>
+    </div>
+
+    
+    <div class="image-container">
+        <picture><source media="(min-width:700px)" srcset="../travelling_1.webp"><img src="../travelling_2.webp" onload="this.style.opacity=1"></picture><div class="overlay-text">Type of Day: <div class="bold-overlay">Travelling</div></div>
+    </div>
+
+    
+    
+    
+
+    <div class="googlemaps" id="googlemaps">
+        <div id="map"></div>
+        <div id="capture"></div>
+        <script>
+          var r = 5006;
+          var src = new URL("../days/26August24/KML/ut4.kml?dummy=" + r, window.location.href).href;
+          function initMap() {
+            map = new google.maps.Map(document.getElementById("map"), {center: new google.maps.LatLng(0, 0), zoom: 1.2, mapTypeId: "satellite", gestureHandling: "greedy"});
+            var kmlLayer = new google.maps.KmlLayer(src, {preserveViewport: false, map: map});
+            kmlLayer.addListener("click", function(event) {
+              document.getElementById("capture").innerHTML = event.featureData.infoWindowHtml;
+            });
+          }
+        </script>
+        <script async src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDhUSS2wtUxN2lk8LuIAjSFVY9LRkQxGP8&callback=initMap"></script>
+    </div>
+    <div class="" style="display:flex;flex-direction:column;">
+      <div class="dropdown" id="dropdown">
+        <button class="dropbtn">Stats...</button>
+        <div class="dropdown-content">
+          <em>Distance Covered:</em>
+          <h1 id="distance">N/A</h1>
+          <script>GetDisNow(`<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+
+	<name>Untitled</name>
+	<gx:CascadingStyle kml:id="__managed_style_28C496A5E130FEADB848">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/rpc/cc/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>6</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_1CE200268630FEADB848">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/rpc/cc/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_012AE4302530FEADB848">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_1CE200268630FEADB848</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_28C496A5E130FEADB848</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Placemark id="0D39F2426430FEADB848">
+		<name>My Travels</name>
+		<LookAt>
+			<longitude>-115.301349747487</longitude>
+			<latitude>35.89454985298291</latitude>
+			<altitude>1206.445023566399</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>256237.9390188307</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_012AE4302530FEADB848</styleUrl>
+		<LineString>
+			<coordinates>-73.88058332079514,41.19411097525958,0 -73.88058659346601,41.19407403613317,0 -73.87050252431244,41.1839852938179,0 -73.83698707898908,41.16123487545484,0 -73.80797312334161,41.12021337842588,0 -73.8457375722768,40.98313429947841,0 -73.85682906788577,40.93158033355067,0 -73.89735726244699,40.88546916133166,0 -73.9347531453694,40.84804642861988,0 -73.9387551938442,40.84924632224142,0 -73.98732628029695,40.84965084974929,0 -74.00270368107324,40.84131954779579,0 -74.00994557894208,40.82642062105315,0 -74.0185639356021,40.80470327757374,0 -74.02148759749564,40.80171673245526,0 -74.02148293235307,40.80168117522791,0 -74.02148191012135,40.80166053945766,0 -74.0217854897617,40.8018427132286,0 -74.02101832448879,40.80210052900091,0 -74.0210212581549,40.80209625423029,0 -74.02111504223132,40.80213825330724,0 -74.02087923217148,40.8032013711746,0 -74.03007043533984,40.78894797323632,0 -74.04447381608171,40.76937673725548,0 -74.05784703828492,40.75227143338881,0 -74.06062729554853,40.74929046052743,0 -74.05931488028712,40.73737947158548,0 -74.05433052646177,40.72773737735218,0 -74.0512168036163,40.72247890756833,0 -74.05888201325348,40.71391737559789,0 -74.04121507229213,40.70878078567551,0 -74.04650383635801,40.70483977444535,0 -74.04650215997738,40.70491403810745,0 -74.04648992239875,40.70493281357056,0 -74.04486064806025,40.70330312013692,0 -74.04651523574633,40.70480503145671,0 -74.04660617939574,40.70494266230678,0 -74.04639864347321,40.70486232176489,0 -74.04650735675735,40.70486915301597,0 -74.04652797623915,40.70482648912883,0 -74.0465080273096,40.70487363733417,0 -74.04654180637938,40.704863956236,0 -74.04652152217371,40.70480838421798,0 -74.04659268453163,40.70476345721698,0 -74.0465426445697,40.70483378138478,0 -74.04645949609024,40.70481462873584,0 -74.04654901481611,40.70484446831113,0 -74.04651553571937,40.70480912458208,0 -74.04428531422656,40.70305204022741,0 -74.04491613625925,40.70341472517764,0 -74.04938897021223,40.7096882229618,0 -74.06095615113927,40.71567132424942,0 -74.07497984114389,40.71833374688561,0 -74.08520259658695,40.72246370649783,0 -74.09988191160134,40.72769316778132,0 -74.16153506789396,40.70948359326758,0 -74.18063402381112,40.72050232415869,0 -74.18072195353501,40.72047065821713,0 -74.19476356997588,40.70185424996065,0 -74.23540693110016,40.69932393842472,0 -74.27366144169203,40.69228117884467,0 -74.2794450703415,40.67796801462645,0 -74.31829333793816,40.6001545419937,0 -74.33055489542247,40.54532406872924,0 -74.43330211967078,40.47016126602805,0 -74.50074157232142,40.44423100368815,0 -74.53362615096277,40.41732439335291,0 -74.57537859475771,40.38307691787658,0 -74.62280610501892,40.34410418346365,0 -74.67690656422705,40.30211115923121,0 -74.67978110355607,40.30056961519901,0 -74.67982291203566,40.30056244841209,0 </coordinates>
+		</LineString>
+	</Placemark>
+
+    
+</Document>
+</kml>
+`)</script>
+        </div>
+      </div>
+    </div>
+
+    <div class="desc-box" id="desc-box"><div class="description" id="youseeabadmutha"><p>Well the time has come to make a great decision that I haven’t mentioned much. I have to come to reality in regards to the future direction of the remainder of my trip. <br><br>The dilemma is, has the caddy got enough life in her to make it to Dallas. And Secondly if I decided she didn’t, what the hell else do I do.<br><br>So as mentioned on this blog the caddy has had few minor other issues. There was a point where I almost ran out of oil in Minnesota, there was when my water pump tensioner exploded in Cleveland, and recently, electrical issues.<br><br>However I have an interesting element in all of this, and that is I actually plan to sell my girl once I arrive to whatever resting place it ends up being. And that actually gives me an allowance of repair cost, that I could potentially recoup if I had a working car I could sell. So recently when I replaced that tensioner in Cleveland, I paid $600 USD, to have the opportunity to sell it for $3,000 USD once I got to wherever. As if it was broken down in the suburbs of Cleveland I wasn’t selling it for a penny. So a bit of a monkey and his handfuls of peas dilemma, however I’m $600/3,000 so I still have a good chunk of wiggle room. But all it takes is one expensive thing and a thousand other etc etc…<br><br>So, my first option is Plan A. Drive to Dallas. I originally had a much larger portion of the trip planned for that section, however I can shave a couple thousand kilometers off by changing the route.<br><br>The route would be then: Washington DC -&gt; Dallas, 19 Hours of driving. Similar to my Denver to Chicago, which I did in 3 days.<br><br>This new path would be split into half being an expedition through Virginia, a state I cannot name any landmark in. And secondly, the notable south, but mainly Tennessee. That means it would include Knoxville, Nashville, and Memphis. Before crossing the Mississippi once again and driving through the desert of Texas into Dallas. <br><br>This is what I have decided to do. In between my ability to fix and adapt to things in the caddy, and hopefully not go over the 3k in repairs budget, I believe that my hero’s journey cannot be complete with out it’s Beginning, Middle, and End.<br><br>So officially, we have begun the third and final leg of this story, the: 20 Hours, in 20 Days.<br><br><br><br><br>All I did today was drive from Croton, through New Jersey (worst state I’ve been in so far by a lot), into Pennsylvania which I crossed one bridge and went from the most torn down boarded up terrible bomb dropped buildings ever to McDonald’s mansions and some of the nicest house of the trip across one bridge. Which is this breathtakingly strange thing that keeps happening on this trip and I’ve never seen it anywhere else, sometimes it’s a block or a river or something and it’s night and day!<br><br></p></div></div>
+
+    
+    <div class="gallery" id="gallery">
+          <a><i id="slideRight" class="fa fa-chevron-right"></i></a>
+          <div class="main-photo" id="main-photoid">
+                <img id="slidePic1" class="carowheel" src="../days/26August24/Pics/IMG_1630.jpeg">
+                <img id="slidePic2" class="carowheel" src="../days/26August24/Pics/IMG_1633.jpeg">
+                <img id="slidePic3" class="carowheel" src="../days/26August24/Pics/IMG_1634.jpeg">
+                <img id="slidePic4" class="carowheel" src="../days/26August24/Pics/IMG_1646.jpeg">
+                <img id="slidePic5" class="carowheel" src="../days/26August24/Pics/IMG_1647.jpeg">
+                <em id="the-main-caption"></em>
+                <script>photo_up(`../days/26August24/Pics/IMG_1630.jpeg`, `Isn’t it beautiful, how the French could be so inspired by the Americans dedication to liberty, that they have to send a gift of, what a French man thinks is probably the best thing in the world - an enormous, beautiful lady, posing admirably.`, `1`, `5`)</script>
+          </div>
+          <a><i id="slideLeft" class="fa fa-chevron-left"></i></a>
+          <div class="slideNumberDots">
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/26August24/Pics/IMG_1630.jpeg`, `Isn’t it beautiful, how the French could be so inspired by the Americans dedication to liberty, that they have to send a gift of, what a French man thinks is probably the best thing in the world - an enormous, beautiful lady, posing admirably.`, `1`, `5`)" id="slideDot1" data-slide="1" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/26August24/Pics/IMG_1633.jpeg`, `New Jerseys giving me a headache`, `2`, `5`)" id="slideDot2" data-slide="2" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/26August24/Pics/IMG_1634.jpeg`, `This park was really cool tho. It was huge with no one in it, and had this masssive boardwalk full to the brim of empty park benches!`, `3`, `5`)" id="slideDot3" data-slide="3" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/26August24/Pics/IMG_1646.jpeg`, `Salad :)`, `4`, `5`)" id="slideDot4" data-slide="4" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/26August24/Pics/IMG_1647.jpeg`, `Texas burger`, `5`, `5`)" id="slideDot5" data-slide="5" class="slideDot"></a></div>
+          </div>
+        </div>
+    <div class="comments">
+            <div class="comment-box" autocomplete="off">
+              <form id="theForm" name="theForm" onsubmit="return false;">
+                <div class="top-submits">
+                  <input class="username" autocomplete="off" placeholder="Username *Optional*" type="text" id="uname" name="uname" disabled><br>
+                  <input class="submit-button" type="submit" value="Static Demo" disabled><div class="loading-div" id="loading-comment"></div>
+                </div>
+                <input class="comment-text" autocomplete="off" placeholder="Comments are read-only on the static GitHub Pages demo" type="text" id="comment" name="comment" disabled>
+              </form>
+            </div>
+            <div id="horizontal-bar"></div>
+            <div class="text-comments" id="comments-id">
+                <div class="the-comments"><em class="username-text">Gran</em><p class="comment-text">what a lovely photo of a beautiful statue. It made a great impression on you Stefan. It must be incredible to see in real life. Love you Stefan Take good care of yourself xxx</p></div>
+                <div class="the-comments"><em class="username-text">Mum</em><p class="comment-text">Really loved talking with you yesterday Stefan. All the Aunites think you are incredible for what you have undertaken, the distances travelled and the sights seen first hand. Am very proud of what you have done to date - missing you though xxx</p></div>
+                <div class="the-comments"><em class="username-text">Mum</em><p class="comment-text">You are making the right decision to keep the Caddy - don&amp;#039;t push her too hard distance wise in one go - you still have quite a bit of time up your sleeve. Awesome that your love story will have a Beginning, a Middle and an End - it is so strong that you cannot break it, even with a Hammer xxx</p></div>
+                <div class="the-comments"><em class="username-text">Dad</em><p class="comment-text">Another good blog, G - nice one. Really looking forward to talking tomorrow. Love ya xx</p></div>
+            </div>
+        </div>
+</body>
+</html>

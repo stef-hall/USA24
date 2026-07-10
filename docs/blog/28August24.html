@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../styles.css">
+    <script src="../script.js"></script>
+    <link rel="icon" href="../icon.png" type="image/icon type">
+    <script src="https://code.jquery.com/jquery-3.5.1.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400..900&display=swap" rel="stylesheet">
+    <title>Blog - 28th August '24</title>
+</head>
+<body id="body">
+    <iframe name="votar" id="votar" style="display:none;"></iframe>
+    <div class="nav">
+        <a id="home-button" href="../index.html"><img src="../home.png"/><p>Home</p></a>
+        <a id="blog-button" class="active-nav" href="../blog/17September24.html"><img src="../blog.png"/><p>Blog</p></a>
+        <a id="tracker-button" href="../tracker.html"><img src="../map.png"/><p>Tracker</p></a>
+        <a id="photos-button" href="../gallery.html"><img src="../gallery.png"/><p>Gallery</p></a>
+    </div>
+
+    <div class="banner">
+        <a class="arrow left" href="27August24.html">&lt;</a>
+        <p id="thtitle">28th August '24</p>
+        <a class="arrow right" href="29August24.html">&gt;</a>
+    </div>
+
+    
+    <div class="image-container">
+        <picture><source media="(min-width:700px)" srcset="../exploring_3.webp"><img src="../exploring_2.webp" onload="this.style.opacity=1"></picture><div class="overlay-text">Type of Day: <div class="bold-overlay">Exploring</div></div>
+    </div>
+
+    
+    
+    
+
+    <div class="googlemaps" id="googlemaps">
+        <div id="map"></div>
+        <div id="capture"></div>
+        <script>
+          var r = 5693;
+          var src = new URL("../days/28August24/KML/ut4.kml?dummy=" + r, window.location.href).href;
+          function initMap() {
+            map = new google.maps.Map(document.getElementById("map"), {center: new google.maps.LatLng(0, 0), zoom: 1.2, mapTypeId: "satellite", gestureHandling: "greedy"});
+            var kmlLayer = new google.maps.KmlLayer(src, {preserveViewport: false, map: map});
+            kmlLayer.addListener("click", function(event) {
+              document.getElementById("capture").innerHTML = event.featureData.infoWindowHtml;
+            });
+          }
+        </script>
+        <script async src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDhUSS2wtUxN2lk8LuIAjSFVY9LRkQxGP8&callback=initMap"></script>
+    </div>
+    <div class="" style="display:flex;flex-direction:column;">
+      <div class="dropdown" id="dropdown">
+        <button class="dropbtn">Stats...</button>
+        <div class="dropdown-content">
+          <em>Distance Covered:</em>
+          <h1 id="distance">N/A</h1>
+          <script>GetDisNow(`<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+
+	<name>Untitled</name>
+	<gx:CascadingStyle kml:id="__managed_style_28C496A5E130FEADB848">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/rpc/cc/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>6</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_1CE200268630FEADB848">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/rpc/cc/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_012AE4302530FEADB848">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_1CE200268630FEADB848</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_28C496A5E130FEADB848</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Placemark id="0D39F2426430FEADB848">
+		<name>My Travels</name>
+		<LookAt>
+			<longitude>-115.301349747487</longitude>
+			<latitude>35.89454985298291</latitude>
+			<altitude>1206.445023566399</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>256237.9390188307</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_012AE4302530FEADB848</styleUrl>
+		<LineString>
+			<coordinates>-75.50980350009679,39.15837809447137,0 -75.51496719914552,39.16315974717212,0 -75.54373221609899,39.15892643741608,0 -75.54366127411188,39.15903917946569,0 -75.54364101529396,39.15904452300822,0 -75.58175857692947,39.15666529360669,0 -75.64120703548905,39.15518447088261,0 -75.70322926718774,39.14716988008449,0 -75.76779666733337,39.13616374320291,0 -76.02277379849436,39.03153887447019,0 -76.11818173480876,39.00386633088918,0 -76.98223273277002,38.91537104736913,0 -76.98214270977434,38.91533913805122,0 -76.98219970807152,38.91546362548966,0 -76.98226165033596,38.91552695076812,0 -76.98213968101426,38.91533651481731,0 -76.98532048470709,38.9108837180143,0 -76.99499570277767,38.90080000386849,0 -77.00081507682521,38.89895081523717,0 -77.00205783565765,38.89487844451406,0 -76.99698095623425,38.88752558358566,0 -76.99685398075383,38.88753477697091,0 -76.98478720113326,38.88761623007998,0 -76.9751194884996,38.8924543630047,0 -76.97383142038447,38.88906394832607,0 -76.97067453542091,38.88564103918176,0 -76.97064706409888,38.88564660164054,0 -76.97282228626028,38.88754635587232,0 -76.97713393725174,38.88737335339085,0 -76.97709246709324,38.88814438245986,0 -76.94601226605191,38.89965724203633,0 -76.9463563431771,38.8994452217956,0 -76.94627059630766,38.8994409889345,0 -76.95630448877527,38.89663443438606,0 -76.97707216801717,38.88688521902061,0 -76.99581146,38.88425827,0 -77.00397631160635,38.88728354129837,0 -77.00351413346547,38.89038635421441,0 -77.0079552010419,38.88890246398643,0 -77.01063027070278,38.88892269359949,0 -77.0105592069002,38.88978654522345,0 -77.01292600489874,38.88908933851764,0 -77.01533018618544,38.88909290082649,0 -77.01615194797238,38.88927994299576,0 -77.01608153998573,38.88929549142615,0 -77.01885402209778,38.89021741695598,0 -77.02219873673937,38.89036263342843,0 -77.02592766317545,38.89086210256139,0 -77.02756240039787,38.89052147049353,0 -77.02984638519308,38.89068403750555,0 -77.03096578836164,38.88995988298104,0 -77.02942413747273,38.89005374630713,0 -77.02850297768363,38.88905281841399,0 -77.02792137158387,38.89862961562567,0 -77.03572581975766,38.89885889502879,0 -77.03932379669097,38.89667697254466,0 -77.03374379133183,38.89537039962637,0 -77.0331351925405,38.89542769178645,0 -77.03309598554436,38.89540469304933,0 -77.03204540475129,38.89705055309076,0 -77.03040730215332,38.89753871600972,0 -77.02842025253869,38.89819093434956,0 -77.02794247226772,38.89851617310001,0 -76.96999261004267,38.88791617977044,0 -76.96991611279265,38.88794361617312,0 -76.970035974008,38.88801008466528,0 -76.96998467676059,38.8879300793995,0 -76.97151764303163,38.88747925873742,0 -76.97144765414015,38.88748860455946,0 -76.9692929973195,38.88918751460672,0 -76.97040791899238,38.8866240946904,0 -76.97088003831642,38.87349360924628,0 -76.97536502638684,38.8931947859195,0 -76.97167811745216,38.89310860936274,0 -76.97323786101953,38.89520016502486,0 -76.97320933276752,38.89516494423715,0 -76.97509795166984,38.8938789018467,0 -76.9887233987975,38.87091465749818,0 -77.04640874689217,38.87480515952262,0 -77.0928069402546,38.89875128788063,0 -77.11486671889443,38.91282593380321,0 -77.10870391696422,38.91089490152794,0 -77.10878513760595,38.91096564479071,0 -77.10886233493416,38.91089942775565,0 -77.10745073862104,38.91103735197234,0 -77.10739005364208,38.91108001585948,0 -77.10725862540035,38.91104946382242,0 -77.10733716383307,38.9109859709059,0 -77.10731763399868,38.91109015796232,0 -77.10741234950451,38.9110359270488,0 </coordinates>
+		</LineString>
+	</Placemark>
+
+    
+</Document>
+</kml>
+`)</script>
+        </div>
+      </div>
+    </div>
+
+    <div class="desc-box" id="desc-box"><div class="description" id="youseeabadmutha"><p>Well, I started off the day by getting up very early, heading to the beach, and watching the sun rise over the Atlantic Ocean.. I have very cool photos as the sun was a very spectacular colour, oh and the beach was littered in horseshoe crabs I hadn’t seen those before!<br><br>Then I drove to Washington DC which was a very very pleasant drive, the open road what a beautiful thing, I really cherish every second I get to spend with my girl.. and I like the easy cruising fat tubers driving it’s like therapy like I’ve said before. Peaceful, and you can’t be  in your head because you’re driving yk it’s beautiful anyway.<br><br>Drove over a very cool bridge into Maryland! Once I was officially in the state of Maryland I just made my way to Washington DC, and since I was awake so early I managed to do all of this and arrive before midday!! I’m too good!!<br><br>Then I caught the metro line into the National mall which was also odd, these  hugeeee tube rooms very deep underground it was so unsettling and odd, they must be some kind of underground bunked system or plan, they were really far underground aswell you took this just oddly long escalator down into the depths it was just so weird the photos don’t show how out of place everything is, anyway.<br><br>Then I headed to the mall! I just tackled it straight on!! Also as I mentioned I had an early start so it was still a bit cool, but very quickly it became a major issue of how to stay out of the sun. And I mean really stay out of the sun, I couldn’t walk more then a hundred meters or so on the sidewalk. It was deathly hot by the end of my trip and my shirt and arms were just slick from the heat. <br><br>Anyway I saw all the very special building so n the mall, and all of the museums are free how incredible!! There’s really something unlike anywhere I’ve been before about that place it’s so weird. It feels like I’ve shrunk down to half the size, or I’m an ant walking around a Lego set or something, it’s just surreal how massive the buildings are, how perfectly laid out they are and the pools and the lawn thing it’s just so strange!! But the builds are fantastic so enjoy the photos of the big ones.<br><br>Oh and because it was so hot outside, the museums were packed to all hell, supppsr interesting so I really want to go back tomorrow and get more then a skim of some, there’s like 8 of them and all of them are some of the best museums around and they’re just sitting there all for free it’s just so weird!<br><br>Anyway finally I went to the White House aswell boom!! I’ve been thinking about that for a long time, the security was packed out and there’s a lot of trees in the way but I got a blinding photo… and then back on the line and back “home” again, pasta was for dinner too.<br><br>Oh and this is what I wrote in the writhing heat :<br><br><br>I’m currently sat at a park bench in Washington DC. And it is the most outrageous thing I’ve ever bore witness too. It feels like the us capitol buildings summer house, or front lawn, or pool of toys laid out on pedestals.  It is simply, a front lawn. It is 8 of these 425x250 feet patches of perfect grass stacked end to end - with the Capitol at one end, and the Washington Monument at the other, like someone staring at a picket fence.<br><br><br><br>But anyway so here I am in 37 degree heat, a few degrees off the hottest DC had ever gotten - in this enourmous perfectly manicured “national mall” walking building to building of these staggeringly huge Greek looking pillars and statues, it just felt like I was on some museum of earth on mars or something?? And the heat meant there was NOBODY outside!! It was just me walking down a sidewalk like 5 meters wide that stretches from the capitol down to the Washington memorial… it is so weird!!! Back at it tomorrow tho :)) <br><br>Oh and like it was a weird day, some guy drove off this tiny hill thing right in front of me in tis park and got his car stuck and towed out and I saw what I assume was the Finnish diplomat in a massive police escort, so - yes weird day let’s do it again</p></div></div>
+
+    <div class="spotify-song" id="spotify-song">
+        <div class="sony-monkey"><img data-src="../monkey_bg.webp" class="lazy"></div>
+        <h1 id="SOTD">Song Of The Day</h1>
+        <iframe id="THESONG" style="border-radius:12px" src="https://open.spotify.com/embed/track/77UZNWGdvEchg0gcTRTcBz?utm_source=generator" width="100%" height="100%" frameborder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    </div>
+    <div class="gallery" id="gallery">
+          <a><i id="slideRight" class="fa fa-chevron-right"></i></a>
+          <div class="main-photo" id="main-photoid">
+                <img id="slidePic1" class="carowheel" src="../days/28August24/Pics/IMG_1702.jpeg">
+                <img id="slidePic2" class="carowheel" src="../days/28August24/Pics/IMG_1715.jpeg">
+                <img id="slidePic3" class="carowheel" src="../days/28August24/Pics/IMG_1718.jpeg">
+                <img id="slidePic4" class="carowheel" src="../days/28August24/Pics/IMG_1722.jpeg">
+                <img id="slidePic5" class="carowheel" src="../days/28August24/Pics/IMG_1733.jpeg">
+                <img id="slidePic6" class="carowheel" src="../days/28August24/Pics/IMG_1735.jpeg">
+                <img id="slidePic7" class="carowheel" src="../days/28August24/Pics/IMG_1737.jpeg">
+                <img id="slidePic8" class="carowheel" src="../days/28August24/Pics/IMG_1744.jpeg">
+                <em id="the-main-caption"></em>
+                <script>photo_up(`../days/28August24/Pics/IMG_1702.jpeg`, `I watched the sun set in the west, and now rise in the east`, `1`, `8`)</script>
+          </div>
+          <a><i id="slideLeft" class="fa fa-chevron-left"></i></a>
+          <div class="slideNumberDots">
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/28August24/Pics/IMG_1702.jpeg`, `I watched the sun set in the west, and now rise in the east`, `1`, `8`)" id="slideDot1" data-slide="1" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/28August24/Pics/IMG_1715.jpeg`, `Slice of home!`, `2`, `8`)" id="slideDot2" data-slide="2" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/28August24/Pics/IMG_1718.jpeg`, `This freakishly huge underground room for a very very small metro line.. uncanny feelimg`, `3`, `8`)" id="slideDot3" data-slide="3" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/28August24/Pics/IMG_1722.jpeg`, `The Supreme Court!`, `4`, `8`)" id="slideDot4" data-slide="4" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/28August24/Pics/IMG_1733.jpeg`, `The mighty Capitol Building!! Wayyyy bigger in person then in photos, the statue on top is 20 feet which is exactly 6 meters (I guessed 6 meters to mum and dad and was right on)`, `5`, `8`)" id="slideDot5" data-slide="5" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/28August24/Pics/IMG_1735.jpeg`, `The Washington memorial at the end of the biggest front lawn in the world`, `6`, `8`)" id="slideDot6" data-slide="6" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/28August24/Pics/IMG_1737.jpeg`, `The Smithsonian, that building is physically terrifyingly big, the constitution or something is actually written on the walls and I’m about the height of a letter it’s ridiculous.`, `7`, `8`)" id="slideDot7" data-slide="7" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/28August24/Pics/IMG_1744.jpeg`, `Perfect photo of the White House. So cool`, `8`, `8`)" id="slideDot8" data-slide="8" class="slideDot"></a></div>
+          </div>
+        </div>
+    <div class="comments">
+            <div class="comment-box" autocomplete="off">
+              <form id="theForm" name="theForm" onsubmit="return false;">
+                <div class="top-submits">
+                  <input class="username" autocomplete="off" placeholder="Username *Optional*" type="text" id="uname" name="uname" disabled><br>
+                  <input class="submit-button" type="submit" value="Static Demo" disabled><div class="loading-div" id="loading-comment"></div>
+                </div>
+                <input class="comment-text" autocomplete="off" placeholder="Comments are read-only on the static GitHub Pages demo" type="text" id="comment" name="comment" disabled>
+              </form>
+            </div>
+            <div id="horizontal-bar"></div>
+            <div class="text-comments" id="comments-id">
+                <div class="the-comments"><em class="username-text">Gran</em><p class="comment-text">So you are in Washington. How interesting the vista you have in front of you. Does it feel very historical? Enjoy your day. Is caddy parked nearby or a train ride away? Love you very much. Thanks so much for your blogs xxx</p></div>
+                <div class="the-comments"><em class="username-text">Mum</em><p class="comment-text">Love the Metro tunnels - looks straight out of a Star Wars movie. Would have been a bit weird walking around all these iconic buildings and no one in sight! The heat was bad but it gave you some awesome photos of these Monuments. Hopefully the accident that occurred in front of you was not the Finnish Ambassador Ha!!! Love you heaps, drink plenty and rehydrate for another big day tomorrow xxx </p></div>
+                <div class="the-comments"><em class="username-text">Dad</em><p class="comment-text">A most excellent blog, G - nice one. So great that you are getting to see &amp;amp; enjoy these famous &amp;amp; historic places. I hope the heat is not too bad tomorrow. Love ya xx</p></div>
+            </div>
+        </div>
+</body>
+</html>

@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../styles.css">
+    <script src="../script.js"></script>
+    <link rel="icon" href="../icon.png" type="image/icon type">
+    <script src="https://code.jquery.com/jquery-3.5.1.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400..900&display=swap" rel="stylesheet">
+    <title>Blog - 4th September '24</title>
+</head>
+<body id="body">
+    <iframe name="votar" id="votar" style="display:none;"></iframe>
+    <div class="nav">
+        <a id="home-button" href="../index.html"><img src="../home.png"/><p>Home</p></a>
+        <a id="blog-button" class="active-nav" href="../blog/17September24.html"><img src="../blog.png"/><p>Blog</p></a>
+        <a id="tracker-button" href="../tracker.html"><img src="../map.png"/><p>Tracker</p></a>
+        <a id="photos-button" href="../gallery.html"><img src="../gallery.png"/><p>Gallery</p></a>
+    </div>
+
+    <div class="banner">
+        <a class="arrow left" href="03September24.html">&lt;</a>
+        <p id="thtitle">4th September '24</p>
+        <a class="arrow right" href="05September24.html">&gt;</a>
+    </div>
+
+    
+    <div class="image-container">
+        <picture><source media="(min-width:700px)" srcset="../not_walked_1.webp"><img src="../not_walked_1.webp" onload="this.style.opacity=1"></picture><div class="overlay-text">Haven't Walked This Path Just yet.</div>
+    </div>
+
+    
+    
+    
+
+    <div class="googlemaps" id="googlemaps">
+        <div id="map"></div>
+        <div id="capture"></div>
+        <script>
+          var r = 5636;
+          var src = new URL("../days/04September24/KML/ut4.kml?dummy=" + r, window.location.href).href;
+          function initMap() {
+            map = new google.maps.Map(document.getElementById("map"), {center: new google.maps.LatLng(0, 0), zoom: 1.2, mapTypeId: "satellite", gestureHandling: "greedy"});
+            var kmlLayer = new google.maps.KmlLayer(src, {preserveViewport: false, map: map});
+            kmlLayer.addListener("click", function(event) {
+              document.getElementById("capture").innerHTML = event.featureData.infoWindowHtml;
+            });
+          }
+        </script>
+        <script async src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDhUSS2wtUxN2lk8LuIAjSFVY9LRkQxGP8&callback=initMap"></script>
+    </div>
+    <div class="" style="display:flex;flex-direction:column;">
+      <div class="dropdown" id="dropdown">
+        <button class="dropbtn">Stats...</button>
+        <div class="dropdown-content">
+          <em>Distance Covered:</em>
+          <h1 id="distance">N/A</h1>
+          <script>GetDisNow(`<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+
+	<name>Untitled</name>
+	<gx:CascadingStyle kml:id="__managed_style_28C496A5E130FEADB848">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/rpc/cc/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>6</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_1CE200268630FEADB848">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/rpc/cc/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_012AE4302530FEADB848">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_1CE200268630FEADB848</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_28C496A5E130FEADB848</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Placemark id="0D39F2426430FEADB848">
+		<name>My Travels</name>
+		<LookAt>
+			<longitude>-115.301349747487</longitude>
+			<latitude>35.89454985298291</latitude>
+			<altitude>1206.445023566399</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>256237.9390188307</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_012AE4302530FEADB848</styleUrl>
+		<LineString>
+			<coordinates>-86.67969044306005,36.06673163365206,0 -86.67976261124636,36.06685828420898,0 -86.67974668563033,36.06676989704004,0 -86.67969656184937,36.06678678657493,0 -86.67973956101264,36.06683862864605,0 -86.67966194458927,36.06683318040898,0 -86.68427576319006,36.07056614480547,0 -86.71422271066039,36.12643069125351,0 -86.71367936064217,36.12655615778768,0 -86.71395440593987,36.12664313058939,0 -86.7137348256157,36.12656369564178,0 -86.71366730993752,36.12655520334403,0 -86.71369808838996,36.12655836410087,0 -86.71380110197104,36.12657214690138,0 -86.71412707314521,36.1264441442081,0 -86.71187977589706,36.12743206579123,0 -86.75691225986252,36.15376437854718,0 -86.78028561553624,36.15705968229485,0 -86.78735848659878,36.15666634914748,0 -86.77942844171186,36.16002798993747,0 -86.77055428368662,36.15478297012714,0 -86.76874565538749,36.15661706954098,0 -86.77402830766866,36.15575842207078,0 -86.77401125357639,36.1557168955087,0 -86.77419614986216,36.1560165044257,0 -86.77429044627284,36.15623908586442,0 -86.77291374473519,36.15477099272974,0 -86.76991030811894,36.16357418004519,0 -86.76588884832196,36.16146711146661,0 -86.76736315246595,36.16464972674457,0 -86.76737726933452,36.16464661842386,0 -86.7673476143427,36.16467290552094,0 -86.76734696150456,36.16463498681426,0 -86.76733011387918,36.16463968068004,0 -86.76726263955865,36.16454718637854,0 -86.76734710492305,36.16464985479497,0 -86.76732617438469,36.16465254690141,0 -86.76736234426818,36.16463669470743,0 -86.76734330286116,36.16463063966867,0 -86.76734595567618,36.16464688911689,0 -86.76737779877784,36.16463261305475,0 -86.76734094616357,36.16463864332171,0 -86.76735343081521,36.16463653103449,0 -86.76725652076934,36.16456533319891,0 -86.76733061679337,36.16459806453079,0 -86.76736665897701,36.16458972453714,0 -86.76736162983511,36.16460217166335,0 -86.76629101795235,36.16575730562452,0 -86.76650864195148,36.16655011892328,0 -86.76617030993734,36.16574563089401,0 -86.76580594860647,36.16529820490271,0 -86.76585112706456,36.16531547162325,0 -86.76580402076874,36.1653306847775,0 -86.76583109431598,36.16534329954177,0 -86.76573763609562,36.16528039335847,0 -86.76572623670731,36.1655569123441,0 -86.76580402076874,36.16532360206944,0 -86.76580691438511,36.1653093578124,0 -86.75991873461173,36.16355052157019,0 -86.76310063448162,36.17868106736391,0 -86.74999776537167,36.20504283208759,0 -86.69464658225257,36.20733827472406,0 -86.69332813479629,36.20667697865162,0 -86.69461199090507,36.20743457696979,0 -86.69452104725566,36.20750423058514,0 -86.69468809858587,36.20732955172305,0 -86.69465205640223,36.20735876265572,0 -86.69004576120355,36.20395851375088,0 -86.68995961554971,36.19871362581495,0 -86.68982927695539,36.19867854755017,0 -86.6898858548018,36.19883151728305,0 -86.68988753118244,36.19878164495918,0 -86.68984369382885,36.19879509791377,0 -86.68989784092334,36.19875955864433,0 -86.68985740994754,36.19879963404686,0 -86.68986800134805,36.19872456419859,0 -86.68998794638243,36.19883893526736,0 -86.6898617698353,36.19877064778397,0 -86.68980186813202,36.19877414315584,0 -86.69325827531887,36.20652508650004,0 -86.69218312661235,36.20677745107839,0 -86.69226029979662,36.20673616031017,0 -86.69235441536226,36.20674319692493,0 -86.69224769528461,36.20674794412147,0 -86.6921909694091,36.20673432714531,0 -86.69226241038082,36.20673931836977,0 -86.69224625872292,36.20674629157101,0 -86.69215314901858,36.20675438372135,0 </coordinates>
+		</LineString>
+	</Placemark>
+
+    
+</Document>
+</kml>
+`)</script>
+        </div>
+      </div>
+    </div>
+
+    <div class="desc-box" id="desc-box"><div class="description" id="youseeabadmutha"><p>This section of the trip is particularly boring, I am regularly painfully bored and it sucks. These city’s have this image of historic excitement and importantce… but to actually be in them is so boring! Sure elvis, Hank, Waylon and you name it we’re playing here and in the Opry like in the 60s!! But now the lineup is full of utterly no body’s! Sun records doesn’t make any music nowadays it’s just a museum!!!<br><br>And that’s all these places are, they’re just propped up on twisting as much money out of tourists while throwing this fantastic historical blanket over everything . Oh yea elvis ate a pancake at this place 60 years ago cause that has any relevance to you at all here’s a seat for 40 dollars! <br><br>Or the opry! Even trying to buy a ticket I get bombarded with how fantastic the place is and this list of stars and stories of things that happened once again back in like the 60s or 70s, before I get to a page where I actually buy a ticket to a show full of just random “up and coming” country artists? They’re a dime a dozen!!<br><br>That is truely, every aspect of Nashville so far. I’m not 21 so I can’t get into any bars. Let alone if I could ever find a park downtown (spent two hours searching for one before giving up this morning), but yea sure I can look at this image of Nashville as this glorious thing but physically standing on the dirty streets of Nashville it’s just any old city. Sure I guess they got lucky 60 years ago, good on them they sure as hell have run with it. But in 2024, she’s just any old lump of concrete and steel that trys to wring you dry at ever chance.<br><br>Oh and I just got back from visiting the national mall in DC. Which is litteraly a collection of the best museums in the entire country - all for free. So I’m a bit sick to death of wandering about museum…  <br><br>grass is always greener folk, wish I was back in New York now THAT city never fell into the nostalgia money bait. That city’s the real deal it’s still inspiring.<br><br><br>In saying all that, in my frustrated bored mind. I am still going to go to the Grand Ol Opry tonight and leave with ONLY the ability to say I’ve been there. even tho I’ve never heard of the place before now but dad has so it has to be famous. So I’ll admire the historic performances of  “Greg Warren” or “Jackson Crabb” at the opry.<br><br>Ok that’s a little to cynical bwhaha but you get the point. americas dragging on by now, she’s manifested her destiny to me, and shown me the beautiful west and east. But the south feels a little bit left behind, like the whole place is missing its glory days. Looking forward to my bed and my family back home!!!<br><br>Oh I totally forgot, it would be all good too if it wasn’t super humid and 31c outside. The weather describes the humidity as “oppressive” over here bwhah I agree with that<br><br><br><br><br>Ok so there are some things which are timelessly awesome. And one of which is the lady at the box office giving me almost front row seats to the grand ole Opry…. I was going to be in section 30 the nosebleeds, now I’m on the floor closest to the stage right  in the middle lol<br><br><br><br><br><br>********************<br><br>Totally learnt my lesson, think the heat was getting to me, just had the most moving musical experience of my entire life sitting in my glorious seats. That is truly as fine as music can ever be. I couldn’t imagine watching someone special play there I couldn’t imagine. I’ll write all about it later but I had to put down how simply moving and special that truly was. That was not, any old preformance<br><br><br>Ok I’m finally settled to write about my show at the Grand Ol Opry. It was life changing.<br><br>That is the best experience I have ever had with music as an entirety, by leagues and leagues ahead. I have no idea why on earth, it isn’t mentioned hardly anywhere. But the entire thing is Televised!! This is a live televised production airing. And so it feels not like you’re on a dinky concrete stage or dinky bar stage. You are in a vast production suited for the highest quality in everything, at every step. When you see images of elvis flash in front of enourmous letters full of people posing and you wonder where on earth in the world that goes down. This. Nashville. Is exactly where stuff like that goes down. <br><br>The audio was unlike anything, sitting from my seat it felt like I had the best headphones in the world on. The first man who sung, you could hear if he LOOKED at the guitar string. The bass moved you out of your seat, and the room filled every minute detail of these guys playing their mastered Instruments. It was exceptional.<br><br>But truly, the X factor. The part that I couldn’t help but shed a tear too. Was the un believably human and raw emotion into their performances. Straight from the soul. The real soul that we’re all apart of. The first man singing, his new born son sat at home, about to listen to his dad play live at the Opry on the radio. He sung a lullaby to his son because it was his bed time, through the radio.. There was people weaping in the audience…<br><br>Or the middle man, well he started out with singing a song honouring all the military. Now this was fantastic because it wasn’t coming from anywhere, people truly in themselves had respect for these guys. It’s not like when you say the anthem because you got taught the words. This was natural to them to show this much respect. apart of this man’s performance was to get active and everything military to stand up and it was a staggering % of the audience, easily a quarter. Cherry on the cake? Tennessee is known as the one and only: “Volunteer state”, so I guess it all makes sense <br><br>Well his next song was one about his faith, of which by the end of it… he had begun to cry while singing, just from his connection to what he was saying I guess.<br><br>And that brings me onto the last of the man’s songs, and one of the most memorable experiences of the night and of the trip really.<br>A family the singer was close too had passed away in a plane accident. It was a tragic story he told, but he said at the end of it all, he was happy to of found the most beautiful voice he had heard. The voice, was a sister in the family. The one remaining person who was alive, and he brought her out on stage to sing a song.<br><br>And, out of everything, she sung a song about God. About how great he is, or how great she thinks he is. That is the song I got the pleasure of listening to. The song of hope and faith in this lady. ladies and gentleman that song was….</p></div></div>
+
+    <div class="spotify-song" id="spotify-song">
+        <div class="sony-monkey"><img data-src="../monkey_bg.webp" class="lazy"></div>
+        <h1 id="SOTD">Song Of The Day</h1>
+        <iframe id="THESONG" style="border-radius:12px" src="https://open.spotify.com/embed/track/0INrsW3dVLg8LpkQWLrxFx?utm_source=generator" width="100%" height="100%" frameborder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    </div>
+    <div class="gallery" id="gallery">
+          <a><i id="slideRight" class="fa fa-chevron-right"></i></a>
+          <div class="main-photo" id="main-photoid">
+                <img id="slidePic1" class="carowheel" src="../days/04September24/Pics/6F485F0D-791C-45C5-A43E-CDF20F6045F7.jpeg">
+                <img id="slidePic2" class="carowheel" src="../days/04September24/Pics/IMG_1988.png">
+                <img id="slidePic3" class="carowheel" src="../days/04September24/Pics/IMG_1992.jpeg">
+                <img id="slidePic4" class="carowheel" src="../days/04September24/Pics/IMG_2003.jpeg">
+                <img id="slidePic5" class="carowheel" src="../days/04September24/Pics/IMG_2007.jpeg">
+                <img id="slidePic6" class="carowheel" src="../days/04September24/Pics/IMG_2012.jpeg">
+                <img id="slidePic7" class="carowheel" src="../days/04September24/Pics/IMG_2013.jpeg">
+                <img id="slidePic8" class="carowheel" src="../days/04September24/Pics/IMG_2015.jpeg">
+                <em id="the-main-caption"></em>
+                <script>photo_up(`../days/04September24/Pics/6F485F0D-791C-45C5-A43E-CDF20F6045F7.jpeg`, `I look forward to seeing the view`, `1`, `8`)</script>
+          </div>
+          <a><i id="slideLeft" class="fa fa-chevron-left"></i></a>
+          <div class="slideNumberDots">
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/04September24/Pics/6F485F0D-791C-45C5-A43E-CDF20F6045F7.jpeg`, `I look forward to seeing the view`, `1`, `8`)" id="slideDot1" data-slide="1" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/04September24/Pics/IMG_1988.png`, `Lineup for tonight’s opry show I mean it’s only reality what can you expect on a Wednesday night. But I just get ruthlessly bombarded with this and that about Hank Williams and Elvis and Johnny cash and etc etc even trying to just buy the tickets, it’s not like this Wednesday night show with hundreds of seats available is going to be anything like that so just lay off it a bit yk`, `2`, `8`)" id="slideDot2" data-slide="2" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/04September24/Pics/IMG_1992.jpeg`, `Look at this stunning building! This is the grand ole Opry! Ok that is a pretty impressive building`, `3`, `8`)" id="slideDot3" data-slide="3" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/04September24/Pics/IMG_2003.jpeg`, `It’s a massive TV set look at it whattt this is the real deal!!`, `4`, `8`)" id="slideDot4" data-slide="4" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/04September24/Pics/IMG_2007.jpeg`, `The stunning singing tragic woman`, `5`, `8`)" id="slideDot5" data-slide="5" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/04September24/Pics/IMG_2012.jpeg`, `Military service song`, `6`, `8`)" id="slideDot6" data-slide="6" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/04September24/Pics/IMG_2013.jpeg`, `Long story short - people who buy a backstage vip ticket, get to watch the first half from backstage, and the second from seats. Well, the seats have to be reserved so they’re free for the second half. All reserved in a row… except…. One ;)`, `7`, `8`)" id="slideDot7" data-slide="7" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/04September24/Pics/IMG_2015.jpeg`, `Hes in tears singing this`, `8`, `8`)" id="slideDot8" data-slide="8" class="slideDot"></a></div>
+          </div>
+        </div>
+    <div class="comments">
+            <div class="comment-box" autocomplete="off">
+              <form id="theForm" name="theForm" onsubmit="return false;">
+                <div class="top-submits">
+                  <input class="username" autocomplete="off" placeholder="Username *Optional*" type="text" id="uname" name="uname" disabled><br>
+                  <input class="submit-button" type="submit" value="Static Demo" disabled><div class="loading-div" id="loading-comment"></div>
+                </div>
+                <input class="comment-text" autocomplete="off" placeholder="Comments are read-only on the static GitHub Pages demo" type="text" id="comment" name="comment" disabled>
+              </form>
+            </div>
+            <div id="horizontal-bar"></div>
+            <div class="text-comments" id="comments-id">
+                <div class="the-comments"><em class="username-text">Gran</em><p class="comment-text"> od.Christopher is in Houston. Had a good flight. Love you very much. Take good care of yourself. You are doing such an amazing thing xxx</p></div>
+                <div class="the-comments"><em class="username-text">Gran</em><p class="comment-text">Completely muck up my message, I was thinking how hard it must be for you on a day like you are having,, in an old, grey, dirty city where they won&amp;#039;t let you into a pub to socialise : so where do you go in the evening?. You had such a great time in the North and east it must be quite sad to be in Nashville. Where are you going to move to tomorrow? Do you have more special places to visit? It must be hard trying to find a place to park caddy where she will be safe. I hope you hear some good music tonight. Tomorrow will be a better day. Are you quite tired? you&amp;#039;ve been driving some long distances. Now you can read the first part message that came up from me. Love you. You are very special and adventurous xxx</p></div>
+                <div class="the-comments"><em class="username-text">Mum</em><p class="comment-text">Really does sound like the heat, humidity and car living around the South is not as exciting or interesting as other places you have visited. But as I texted you, keep an open mind to what might turn out to be a brilliant experience - a hidden gem right in front of you. Take a deep breath and enjoy the Show especially with fantastic tickets like that - almost front row seats - you a quite jammy at times Stefan. Love ya xxx</p></div>
+                <div class="the-comments"><em class="username-text">Dad</em><p class="comment-text">Excellent blog, G - probably your best. The Opry is very famous in music circles, &amp;amp; for many it will be one of the honours/achievements of their life to play there, so really glad you had a great experience there (&amp;amp; looking forward to hearing about your second night). Love you lots xx</p></div>
+            </div>
+        </div>
+</body>
+</html>

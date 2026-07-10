@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../styles.css">
+    <script src="../script.js"></script>
+    <link rel="icon" href="../icon.png" type="image/icon type">
+    <script src="https://code.jquery.com/jquery-3.5.1.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400..900&display=swap" rel="stylesheet">
+    <title>Blog - 12th July '24</title>
+</head>
+<body id="body">
+    <iframe name="votar" id="votar" style="display:none;"></iframe>
+    <div class="nav">
+        <a id="home-button" href="../index.html"><img src="../home.png"/><p>Home</p></a>
+        <a id="blog-button" class="active-nav" href="../blog/17September24.html"><img src="../blog.png"/><p>Blog</p></a>
+        <a id="tracker-button" href="../tracker.html"><img src="../map.png"/><p>Tracker</p></a>
+        <a id="photos-button" href="../gallery.html"><img src="../gallery.png"/><p>Gallery</p></a>
+    </div>
+
+    <div class="banner">
+        <a class="arrow left" href="11July24.html">&lt;</a>
+        <p id="thtitle">12th July '24</p>
+        <a class="arrow right" href="13July24.html">&gt;</a>
+    </div>
+
+    
+    <div class="image-container">
+        <picture><source media="(min-width:700px)" srcset="../exploring_3.webp"><img src="../exploring_2.webp" onload="this.style.opacity=1"></picture><div class="overlay-text">Type of Day: <div class="bold-overlay">Exploring</div></div>
+    </div>
+
+    
+    
+    
+
+    <div class="googlemaps" id="googlemaps">
+        <div id="map"></div>
+        <div id="capture"></div>
+        <script>
+          var r = 4396;
+          var src = new URL("../days/12July24/KML/ut4.kml?dummy=" + r, window.location.href).href;
+          function initMap() {
+            map = new google.maps.Map(document.getElementById("map"), {center: new google.maps.LatLng(0, 0), zoom: 1.2, mapTypeId: "satellite", gestureHandling: "greedy"});
+            var kmlLayer = new google.maps.KmlLayer(src, {preserveViewport: false, map: map});
+            kmlLayer.addListener("click", function(event) {
+              document.getElementById("capture").innerHTML = event.featureData.infoWindowHtml;
+            });
+          }
+        </script>
+        <script async src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDhUSS2wtUxN2lk8LuIAjSFVY9LRkQxGP8&callback=initMap"></script>
+    </div>
+    <div class="" style="display:flex;flex-direction:column;">
+      <div class="dropdown" id="dropdown">
+        <button class="dropbtn">Stats...</button>
+        <div class="dropdown-content">
+          <em>Distance Covered:</em>
+          <h1 id="distance">N/A</h1>
+          <script>GetDisNow(`<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+
+	<name>Untitled</name>
+	<gx:CascadingStyle kml:id="__managed_style_28C496A5E130FEADB848">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/rpc/cc/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>6</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_1CE200268630FEADB848">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/rpc/cc/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_012AE4302530FEADB848">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_1CE200268630FEADB848</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_28C496A5E130FEADB848</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Placemark id="0D39F2426430FEADB848">
+		<name>My Travels</name>
+		<LookAt>
+			<longitude>-115.301349747487</longitude>
+			<latitude>35.89454985298291</latitude>
+			<altitude>1206.445023566399</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>256237.9390188307</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_012AE4302530FEADB848</styleUrl>
+		<LineString>
+			<coordinates>-118.4602974717136,34.04675247242153,0 -118.4596942037052,34.04292359625544,0 -118.4613637546575,34.04431281557763,0 -118.4594864160167,34.04269103708849,0 -118.4505391423894,34.04342426105672,0 -118.4975949980788,34.01843142067699,0 -118.4975103534549,34.01837385045106,0 -118.4974343125118,34.01841579208722,0 -118.4975029203248,34.01830454353208,0 -118.4973401612291,34.0182950021882,0 -118.4980106378544,34.01873742070159,0 -118.497632438444,34.01847462570998,0 -118.4976018815937,34.01844576789408,0 -118.4976632021156,34.01849950426001,0 -118.4976071915917,34.01835387481596,0 -118.4975795280883,34.01842253911106,0 -118.4977271186215,34.0184078937959,0 -118.4973305818356,34.0182868060682,0 -118.4976834413573,34.01850187467181,0 -118.4976360440556,34.01846396393319,0 -118.4977047783698,34.01849672889927,0 -118.4976476641426,34.01834943408787,0 -118.4977495846038,34.01839330864377,0 -118.4459187254863,33.99405886893753,0 -118.4426690521172,33.98972851235226,0 -118.4411729397913,33.98259947393818,0 -118.4275146766614,33.97317662602963,0 -118.4229736825437,33.97562907624024,0 </coordinates>
+		</LineString>
+	</Placemark>
+
+    <name>Untitled</name><Style id="icon-1899-0288D1-normal"><IconStyle><color>ffd18802</color><scale>1</scale><Icon><href>https://cdn-icons-png.freepik.com/512/3687/3687416.png</href> </Icon><hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/></IconStyle><LabelStyle><scale>0</scale></LabelStyle></Style>
+<StyleMap id="icon-1899-0288D1"><Pair><key>normal</key><styleUrl>#icon-1899-0288D1-normal</styleUrl> </Pair><Pair><key>highlight</key><styleUrl>#icon-1899-0288D1-highlight</styleUrl></Pair></StyleMap><Placemark>
+	  <name></name>
+	  <description ><![CDATA[<img name="zoomspective_x1"  style="border-radius:8px;background-color:black;margin:0px;" src="https://stefusa24.replit.app/days/12July24/Pics/IMG_1781.png" height="200" width="auto" /><br><br>]]></description>
+	  <styleUrl>#icon-1899-0288D1</styleUrl>
+	  <ExtendedData>
+		<Data name="gx_media_links">
+		  <value><![CDATA[https://stefusa24.replit.app/days/12July24/Pics/IMG_1781.png]]></value>
+		</Data>
+	  </ExtendedData>
+	  <Point><coordinates>
+		  -118.49570990436555,34.01867215200414,0
+		</coordinates></Point></Placemark>
+</Document>
+</kml>
+`)</script>
+        </div>
+      </div>
+    </div>
+
+    <div class="desc-box" id="desc-box"><div class="description" id="youseeabadmutha"><p>Well yesterday was quite actually boring lol.  Of the bat my reasoning for not having the blog is I thought I&#039;d take a quick nap at 7pm and wake up in time to do my blog and such as I was quite exhausted, but ended up waking up at 12:30! Lol. Anyway I was too tired so I just made dinner and went to bed at like 1am it was pretty peculiar. <br><br>Anyway yea I really didn&#039;t accomplish that much just kinda drove around LA, it&#039;s the weekend now so things might be a bit busier but I did plan out some stuff. I want to check out six flags Magic mountain. As number one on my bucket list is to go on a roller coaster, and they have the single most roller coasters out of any theme park in the world!! Cool right!! But yea. The weathers pretty trashy on the coast which is a real shame because like I&#039;m in LA!!! I&#039;m going to visit the Hollywood sign and griffins observatory today and all my photos are just going to have foggy grey backgrounds yk :/ and so yesterday I&#039;d planned it closer to Santa Monica and do all the kinds beach stuff but the beach just isn&#039;t too fun when it&#039;s windy and cloudy... all of this raises if I wasted a day in LA why didn&#039;t I just waste it in San Luis Obispo and watch the rocket launch which is ultimately very  crushing and a depressing thought. But what if the rocket launch got delayed again like I thought  it was going to or who knows... but, yea I defnitley stuffed it up there. So very uh.. disheartening boring day sadly. I did go to the movies again cause I saw an ad last time at the movies for another movie I wanted to watch that was coming out on July 12th which was the day so that was cool but that&#039;s really all I felt I did all day.<br><br>Anyway a bit of a shame. It sucks when your pre kinda dreams and image in your head of all your cool experiences and ideas have to deal with just totally crappy weather but it isn&#039;t raining yet or anything so I can still walk around but.. sunny LA cmon!<br><br>Well hopefully the 13th is better</p></div></div>
+
+    <div class="spotify-song" id="spotify-song">
+        <div class="sony-monkey"><img data-src="../monkey_bg.webp" class="lazy"></div>
+        <h1 id="SOTD">Song Of The Day</h1>
+        <iframe id="THESONG" style="border-radius:12px" src="https://open.spotify.com/embed/track/1YAaQWEJKr9sZ5ZAQAHSPI?utm_source=generator" width="100%" height="100%" frameborder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    </div>
+    <div class="gallery" id="gallery">
+          <a><i id="slideRight" class="fa fa-chevron-right"></i></a>
+          <div class="main-photo" id="main-photoid">
+                <img id="slidePic1" class="carowheel" src="../days/12July24/Pics/IMG_1781.png">
+                <em id="the-main-caption"></em>
+                <script>photo_up(`../days/12July24/Pics/IMG_1781.png`, `This is probally the only interesting photo I had at all from yesterday. My already used movie ticket lol.`, `1`, `1`)</script>
+          </div>
+          <a><i id="slideLeft" class="fa fa-chevron-left"></i></a>
+          <div class="slideNumberDots">
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/12July24/Pics/IMG_1781.png`, `This is probally the only interesting photo I had at all from yesterday. My already used movie ticket lol.`, `1`, `1`)" id="slideDot1" data-slide="1" class="slideDot"></a></div>
+          </div>
+        </div>
+    <div class="comments">
+            <div class="comment-box" autocomplete="off">
+              <form id="theForm" name="theForm" onsubmit="return false;">
+                <div class="top-submits">
+                  <input class="username" autocomplete="off" placeholder="Username *Optional*" type="text" id="uname" name="uname" disabled><br>
+                  <input class="submit-button" type="submit" value="Static Demo" disabled><div class="loading-div" id="loading-comment"></div>
+                </div>
+                <input class="comment-text" autocomplete="off" placeholder="Comments are read-only on the static GitHub Pages demo" type="text" id="comment" name="comment" disabled>
+              </form>
+            </div>
+            <div id="horizontal-bar"></div>
+            <div class="text-comments" id="comments-id">
+                <div class="the-comments"><em class="username-text">Gran</em><p class="comment-text">Thinking about you Stefan in LA with caddy, Hope you are having a good day. hope the rain has stopped love you xxx</p></div>
+                <div class="the-comments"><em class="username-text">mumma</em><p class="comment-text">Love ya heaps. Hope you went on the roller coaster for me xx</p></div>
+                <div class="the-comments"><em class="username-text">Dad</em><p class="comment-text">Yo - where&amp;#039;s my blog?? Hope you&amp;#039;re all good, luv ya xx</p></div>
+            </div>
+        </div>
+</body>
+</html>

@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+
+	<name>Untitled</name>
+	<gx:CascadingStyle kml:id="__managed_style_28C496A5E130FEADB848">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/rpc/cc/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>6</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_1CE200268630FEADB848">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/rpc/cc/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_012AE4302530FEADB848">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_1CE200268630FEADB848</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_28C496A5E130FEADB848</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Placemark id="0D39F2426430FEADB848">
+		<name>My Travels</name>
+		<LookAt>
+			<longitude>-115.301349747487</longitude>
+			<latitude>35.89454985298291</latitude>
+			<altitude>1206.445023566399</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>256237.9390188307</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_012AE4302530FEADB848</styleUrl>
+		<LineString>
+			<coordinates>-122.4643304373509,37.67780187960567,0 -122.4644580500053,37.67773105592673,0 -122.4643505779209,37.67781519414143,0 -122.4643760812102,37.67780228878849,0 -122.4643813617384,37.67780332175947,0 -122.4643864794341,37.67781333772046,0 -122.464386564576,37.67781168030393,0 -122.4643852383789,37.6778324447297,0 -122.4644809411663,37.67776647579374,0 -122.4644809411663,37.67776647579388,0 -122.4643532537674,37.67781897230491,0 -122.4643532537674,37.67781897230505,0 -122.4643466985447,37.67781447162805,0 -122.464386253399,37.67782667462539,0 -122.464391171254,37.67783688798034,0 -122.4643798378838,37.67782265163128,0 -122.4643302323814,37.67784702165563,0 -122.4643252225811,37.67783098789079,0 -122.4644340798613,37.67781669275085,0 -122.4644501857022,37.67783150753758,0 -122.4643458467462,37.67780088352146,0 -122.4642972191648,37.67780806491177,0 -122.4649117623763,37.67759621112621,0 -122.470649790162,37.68247455982545,0 -122.0825710813492,37.42234015563569,0 -122.0826548504453,37.42226465014149,0 -122.0849831064707,37.42222439277474,0 -122.0864559803882,37.42202533092428,0 -122.0847293274056,37.4222821859174,0 -122.0849888631301,37.42211155025799,0 -122.0847293274056,37.4222821859174,0 -122.08465589352,37.42217241800738,0 -122.0849469306254,37.42263327960892,0 -122.0811911476447,37.42227226896481,0 -122.0811825144473,37.42218160226649,0 -122.0812532847311,37.42214798141782,0 -122.0811836618314,37.42217911202259,0 -122.0847293274056,37.4222821859174,0 -122.08465589352,37.42217241800738,0 -122.0812555305466,37.42226053387976,0 -122.0806087138618,37.42460811307208,0 -122.0780779281382,37.41708304851723,0 -122.0775676412899,37.41523420716558,0 -122.077619488969,37.41439708095157,0 -122.0774316149758,37.41393507489269,0 -122.0771578713977,37.41421191218883,0 -122.0772339291654,37.41428378242775,0 -121.943799910173,36.97914141523409,0 </coordinates>
+		</LineString>
+	</Placemark>
+
+    <name>Untitled</name><Style id="icon-1899-0288D1-normal"><IconStyle><color>ffd18802</color><scale>1</scale><Icon><href>https://cdn-icons-png.freepik.com/512/3687/3687416.png</href> </Icon><hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/></IconStyle><LabelStyle><scale>0</scale></LabelStyle></Style>
+<StyleMap id="icon-1899-0288D1"><Pair><key>normal</key><styleUrl>#icon-1899-0288D1-normal</styleUrl> </Pair><Pair><key>highlight</key><styleUrl>#icon-1899-0288D1-highlight</styleUrl></Pair></StyleMap><Placemark>
+	  <name></name>
+	  <description ><![CDATA[<img name="zoomspective_x1"  style="border-radius:8px;background-color:black;margin:0px;" src="https://stefusa24.replit.app/days/07July24/Pics/IMG_1664.jpeg" height="200" width="auto" /><br><br>]]></description>
+	  <styleUrl>#icon-1899-0288D1</styleUrl>
+	  <ExtendedData>
+		<Data name="gx_media_links">
+		  <value><![CDATA[https://stefusa24.replit.app/days/07July24/Pics/IMG_1664.jpeg]]></value>
+		</Data>
+	  </ExtendedData>
+	  <Point><coordinates>
+		  -121.94426028274565,36.98139729044132,0
+		</coordinates></Point></Placemark>
+</Document>
+</kml>

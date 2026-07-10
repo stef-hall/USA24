@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../styles.css">
+    <script src="../script.js"></script>
+    <link rel="icon" href="../icon.png" type="image/icon type">
+    <script src="https://code.jquery.com/jquery-3.5.1.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400..900&display=swap" rel="stylesheet">
+    <title>Blog - 25th July '24</title>
+</head>
+<body id="body">
+    <iframe name="votar" id="votar" style="display:none;"></iframe>
+    <div class="nav">
+        <a id="home-button" href="../index.html"><img src="../home.png"/><p>Home</p></a>
+        <a id="blog-button" class="active-nav" href="../blog/17September24.html"><img src="../blog.png"/><p>Blog</p></a>
+        <a id="tracker-button" href="../tracker.html"><img src="../map.png"/><p>Tracker</p></a>
+        <a id="photos-button" href="../gallery.html"><img src="../gallery.png"/><p>Gallery</p></a>
+    </div>
+
+    <div class="banner">
+        <a class="arrow left" href="24July24.html">&lt;</a>
+        <p id="thtitle">25th July '24</p>
+        <a class="arrow right" href="26July24.html">&gt;</a>
+    </div>
+
+    
+    <div class="image-container">
+        <picture><source media="(min-width:700px)" srcset="../travelling_1.webp"><img src="../travelling_2.webp" onload="this.style.opacity=1"></picture><div class="overlay-text">Type of Day: <div class="bold-overlay">Travelling</div></div>
+    </div>
+
+    
+    
+    
+
+    <div class="googlemaps" id="googlemaps">
+        <div id="map"></div>
+        <div id="capture"></div>
+        <script>
+          var r = 6220;
+          var src = new URL("../days/25July24/KML/ut4.kml?dummy=" + r, window.location.href).href;
+          function initMap() {
+            map = new google.maps.Map(document.getElementById("map"), {center: new google.maps.LatLng(0, 0), zoom: 1.2, mapTypeId: "satellite", gestureHandling: "greedy"});
+            var kmlLayer = new google.maps.KmlLayer(src, {preserveViewport: false, map: map});
+            kmlLayer.addListener("click", function(event) {
+              document.getElementById("capture").innerHTML = event.featureData.infoWindowHtml;
+            });
+          }
+        </script>
+        <script async src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDhUSS2wtUxN2lk8LuIAjSFVY9LRkQxGP8&callback=initMap"></script>
+    </div>
+    <div class="" style="display:flex;flex-direction:column;">
+      <div class="dropdown" id="dropdown">
+        <button class="dropbtn">Stats...</button>
+        <div class="dropdown-content">
+          <em>Distance Covered:</em>
+          <h1 id="distance">N/A</h1>
+          <script>GetDisNow(`<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+
+	<name>Untitled</name>
+	<gx:CascadingStyle kml:id="__managed_style_28C496A5E130FEADB848">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/rpc/cc/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>6</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_1CE200268630FEADB848">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/rpc/cc/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_012AE4302530FEADB848">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_1CE200268630FEADB848</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_28C496A5E130FEADB848</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Placemark id="0D39F2426430FEADB848">
+		<name>My Travels</name>
+		<LookAt>
+			<longitude>-115.301349747487</longitude>
+			<latitude>35.89454985298291</latitude>
+			<altitude>1206.445023566399</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>256237.9390188307</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_012AE4302530FEADB848</styleUrl>
+		<LineString>
+			<coordinates>-112.9871252832124,37.19987202904858,0 -112.9878107552537,37.20007000960149,0 -112.9876928218761,37.19929812013842,0 -112.9887876660684,37.199567891692,0 -112.9932003879356,37.19428008212091,0 -112.9959647544781,37.1897766972307,0 -112.9997767602215,37.18875393740571,0 -112.9879003577987,37.19833918850608,0 -112.9879744538227,37.19839874192811,0 -112.9879288562694,37.1983178565625,0 -112.9950832297215,37.19029993753618,0 -112.9887834432586,37.19926663248621,0 -112.9866540526161,37.20092379025854,0 -113.0005894026978,37.18803643663584,0 -112.8785790504076,37.23000191155563,0 -112.8182992751845,37.24156084806496,0 -112.8287441316244,37.23979033496828,0 -112.8054675510528,37.24615572200059,0 -112.7463409738887,37.23781875989009,0 -112.6769786952084,37.22909047319649,0 -112.6382226023816,37.27596126365276,0 -112.5380217887237,37.43953359864836,0 -112.4992086030427,37.5053640740345,0 -112.4357874318003,37.64285855959965,0 -112.4001872633948,37.69764013028054,0 -112.358033812998,37.74809876902284,0 -112.2214062191044,37.71295539991053,0 -112.2054727780979,37.70848800207734,0 -112.2054700647594,37.70845921713645,0 -112.2054617666753,37.70848792515481,0 -112.2054928635361,37.70852845165665,0 -112.2054764350058,37.70855007696683,0 -112.2055413109364,37.7084429562443,0 -112.205495378107,37.70842753354246,0 -112.2054400575461,37.70856088962192,0 -112.2055413109364,37.70846751522059,0 -112.2054088768663,37.70848415329839,0 -112.2055803706052,37.70845858849371,0 -112.2052512132676,37.70843168258453,0 -112.2054354474993,37.70849178083027,0 -112.2054826376142,37.70839266482527,0 -112.2053982318493,37.70854881968135,0 -112.2055124771895,37.70839555658186,0 -112.2055128124656,37.70830654077018,0 -112.205463526875,37.7083977777862,0 -112.2055268102439,37.70844811111475,0 -112.2054643650653,37.70850418604697,0 -112.2054760159107,37.70849207419688,0 -112.2054780275675,37.708439519664,0 -112.2055125610085,37.70845578055615,0 -112.2054921929838,37.70844995513345,0 -112.2054789495768,37.70843985494012,0 -112.2054693103882,37.70850473087067,0 -112.2054931988122,37.70843889102126,0 -112.2054540553244,37.70845959432209,0 -112.2053595074566,37.70834350496317,0 -112.2056201008262,37.70850808363194,0 -112.2054805421384,37.70847790878052,0 -112.2054615152182,37.70849769007201,0 -112.2054369562419,37.70848792515481,0 </coordinates>
+		</LineString>
+	</Placemark>
+
+    <name>Untitled</name><Style id="icon-1899-0288D1-normal"><IconStyle><color>ffd18802</color><scale>1</scale><Icon><href>https://cdn-icons-png.freepik.com/512/3687/3687416.png</href> </Icon><hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/></IconStyle><LabelStyle><scale>0</scale></LabelStyle></Style>
+<StyleMap id="icon-1899-0288D1"><Pair><key>normal</key><styleUrl>#icon-1899-0288D1-normal</styleUrl> </Pair><Pair><key>highlight</key><styleUrl>#icon-1899-0288D1-highlight</styleUrl></Pair></StyleMap><Placemark>
+	  <name></name>
+	  <description ><![CDATA[<img name="zoomspective_x1"  style="border-radius:8px;background-color:black;margin:0px;" src="https://stefusa24.replit.app/days/25July24/Pics/IMG_0362.jpeg" height="200" width="auto" /><br><br>]]></description>
+	  <styleUrl>#icon-1899-0288D1</styleUrl>
+	  <ExtendedData>
+		<Data name="gx_media_links">
+		  <value><![CDATA[https://stefusa24.replit.app/days/25July24/Pics/IMG_0362.jpeg]]></value>
+		</Data>
+	  </ExtendedData>
+	  <Point><coordinates>
+		  -112.9752235385394,37.19775185173513,0
+		</coordinates></Point></Placemark><Placemark>
+	  <name></name>
+	  <description ><![CDATA[<img name="zoomspective_x1"  style="border-radius:8px;background-color:black;margin:0px;" src="https://stefusa24.replit.app/days/25July24/Pics/IMG_0358.jpeg" height="200" width="auto" /><br><br>]]></description>
+	  <styleUrl>#icon-1899-0288D1</styleUrl>
+	  <ExtendedData>
+		<Data name="gx_media_links">
+		  <value><![CDATA[https://stefusa24.replit.app/days/25July24/Pics/IMG_0358.jpeg]]></value>
+		</Data>
+	  </ExtendedData>
+	  <Point><coordinates>
+		  -112.9752235385394,37.19775185173513,0
+		</coordinates></Point></Placemark>
+</Document>
+</kml>
+`)</script>
+        </div>
+      </div>
+    </div>
+
+    <div class="desc-box" id="desc-box"><div class="description" id="youseeabadmutha"><p>Just the mode incredible dinner like of the trip so far. For starters. Fresh Croissants with turkey bacon baisted with butter. Then Mac and cheese with the same turkey bacon and jalapeños.<br><br>So good, I’m too damn resourceful. No tire issues at all yet, kept checking it along the drive lol. Rock solid and the pen gauge agrees. Weird, well I am just five minutes out of Bryce Canyon typing this, I planned on getting to a famous spot for sunset, but by some miracle getting down from my hike this evening took 40 minutes to do like a 5km road in the shuttle… but that’s alright.<br><br>I went back to the narrows today again, mostly because I thought it was awesome and adventurous, but laid because someone told me it doesn’t have a finish and I thought that was ridiculous. So anyway I headed up there at 12:30 hot as hell after messing around with a tire thing all morning, and returned back at 6:00pm for a 5.5 hour hike just bumming around in some canyons haha. There’s a big split in the path, and I took the right one because it looked like it was pretty thin and going to finish, but like 2 straight hours of following this tiny creek through canyons. Oh! And not easily mind you, having to climb up logs that had been lodged between a boulder half way up a waterfall thats pouring down on your back lmao, or rock scrambles on polish level rocks from the stream above a massive pond, but after all this I never found an end ! I walked for that long and ended up coming to another split which is where I called it. Very far from civilisation haha. <br><br>Well that was about it, did my hike all day, came back, drove to Bryce Canyon and had the best dinner ever.<br><br>Love yall<br><br><br>Ps can’t think of a good song of the day ?</p></div></div>
+
+    <div class="spotify-song" id="spotify-song">
+        <div class="sony-monkey"><img data-src="../monkey_bg.webp" class="lazy"></div>
+        <h1 id="SOTD">Song Of The Day</h1>
+        <iframe id="THESONG" style="border-radius:12px" src="https://open.spotify.com/embed/track/1BinHpdg6S3m4x21BXGv7F?utm_source=generator" width="100%" height="100%" frameborder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    </div>
+    <div class="gallery" id="gallery">
+          <a><i id="slideRight" class="fa fa-chevron-right"></i></a>
+          <div class="main-photo" id="main-photoid">
+                <img id="slidePic1" class="carowheel" src="../days/25July24/Pics/IMG_0331.jpeg">
+                <img id="slidePic2" class="carowheel" src="../days/25July24/Pics/IMG_0351.jpeg">
+                <img id="slidePic3" class="carowheel" src="../days/25July24/Pics/IMG_0358.jpeg">
+                <img id="slidePic4" class="carowheel" src="../days/25July24/Pics/IMG_0362.jpeg">
+                <img id="slidePic5" class="carowheel" src="../days/25July24/Pics/IMG_0381.jpeg">
+                <em id="the-main-caption"></em>
+                <script>photo_up(`../days/25July24/Pics/IMG_0331.jpeg`, `Anytime I turned around I’d see smth like this`, `1`, `5`)</script>
+          </div>
+          <a><i id="slideLeft" class="fa fa-chevron-left"></i></a>
+          <div class="slideNumberDots">
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/25July24/Pics/IMG_0331.jpeg`, `Anytime I turned around I’d see smth like this`, `1`, `5`)" id="slideDot1" data-slide="1" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/25July24/Pics/IMG_0351.jpeg`, `Oh and sometimes you’d walk through the canyon and could touch both walls. Then emerge into these oasises!!`, `2`, `5`)" id="slideDot2" data-slide="2" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/25July24/Pics/IMG_0358.jpeg`, `Had to scale that boulder in the bottom we’re looking at. Was probably the second hardest ond`, `3`, `5`)" id="slideDot3" data-slide="3" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/25July24/Pics/IMG_0362.jpeg`, `Ooh here’s another one`, `4`, `5`)" id="slideDot4" data-slide="4" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/25July24/Pics/IMG_0381.jpeg`, `I totally forgot! I saw bison today on a real bison ranch not a petting zoo or anything. So awesome! They look so powerful`, `5`, `5`)" id="slideDot5" data-slide="5" class="slideDot"></a></div>
+          </div>
+        </div>
+    <div class="comments">
+            <div class="comment-box" autocomplete="off">
+              <form id="theForm" name="theForm" onsubmit="return false;">
+                <div class="top-submits">
+                  <input class="username" autocomplete="off" placeholder="Username *Optional*" type="text" id="uname" name="uname" disabled><br>
+                  <input class="submit-button" type="submit" value="Static Demo" disabled><div class="loading-div" id="loading-comment"></div>
+                </div>
+                <input class="comment-text" autocomplete="off" placeholder="Comments are read-only on the static GitHub Pages demo" type="text" id="comment" name="comment" disabled>
+              </form>
+            </div>
+            <div id="horizontal-bar"></div>
+            <div class="text-comments" id="comments-id">
+                <div class="the-comments"><em class="username-text">Mum</em><p class="comment-text">How was the drive through to Bryce Canyon. No more issues with tyre pressures I hope xx</p></div>
+                <div class="the-comments"><em class="username-text">Mum</em><p class="comment-text">Excellent day&amp;#039;s adventure exploring the Narrows. Photos are awesome and loved that you found real live Bison. Such incredible beasts, love ya heaps and sleep well xxx</p></div>
+                <div class="the-comments"><em class="username-text">Dad</em><p class="comment-text">Great blog :). Sounds like an awesome day adventuring, good for you. Keep up the good blogs &amp;amp; photos - great stuff, luv ya xx</p></div>
+            </div>
+        </div>
+</body>
+</html>

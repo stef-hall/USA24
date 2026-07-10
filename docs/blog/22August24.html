@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../styles.css">
+    <script src="../script.js"></script>
+    <link rel="icon" href="../icon.png" type="image/icon type">
+    <script src="https://code.jquery.com/jquery-3.5.1.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400..900&display=swap" rel="stylesheet">
+    <title>Blog - 22nd August '24</title>
+</head>
+<body id="body">
+    <iframe name="votar" id="votar" style="display:none;"></iframe>
+    <div class="nav">
+        <a id="home-button" href="../index.html"><img src="../home.png"/><p>Home</p></a>
+        <a id="blog-button" class="active-nav" href="../blog/17September24.html"><img src="../blog.png"/><p>Blog</p></a>
+        <a id="tracker-button" href="../tracker.html"><img src="../map.png"/><p>Tracker</p></a>
+        <a id="photos-button" href="../gallery.html"><img src="../gallery.png"/><p>Gallery</p></a>
+    </div>
+
+    <div class="banner">
+        <a class="arrow left" href="21August24.html">&lt;</a>
+        <p id="thtitle">22nd August '24</p>
+        <a class="arrow right" href="23August24.html">&gt;</a>
+    </div>
+
+    
+    <div class="image-container">
+        <picture><source media="(min-width:700px)" srcset="../travelling_1.webp"><img src="../travelling_2.webp" onload="this.style.opacity=1"></picture><div class="overlay-text">Type of Day: <div class="bold-overlay">Travelling</div></div>
+    </div>
+
+    
+    
+    
+
+    <div class="googlemaps" id="googlemaps">
+        <div id="map"></div>
+        <div id="capture"></div>
+        <script>
+          var r = 5356;
+          var src = new URL("../days/22August24/KML/ut4.kml?dummy=" + r, window.location.href).href;
+          function initMap() {
+            map = new google.maps.Map(document.getElementById("map"), {center: new google.maps.LatLng(0, 0), zoom: 1.2, mapTypeId: "satellite", gestureHandling: "greedy"});
+            var kmlLayer = new google.maps.KmlLayer(src, {preserveViewport: false, map: map});
+            kmlLayer.addListener("click", function(event) {
+              document.getElementById("capture").innerHTML = event.featureData.infoWindowHtml;
+            });
+          }
+        </script>
+        <script async src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDhUSS2wtUxN2lk8LuIAjSFVY9LRkQxGP8&callback=initMap"></script>
+    </div>
+    <div class="" style="display:flex;flex-direction:column;">
+      <div class="dropdown" id="dropdown">
+        <button class="dropbtn">Stats...</button>
+        <div class="dropdown-content">
+          <em>Distance Covered:</em>
+          <h1 id="distance">N/A</h1>
+          <script>GetDisNow(`<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+
+	<name>Untitled</name>
+	<gx:CascadingStyle kml:id="__managed_style_28C496A5E130FEADB848">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/rpc/cc/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>6</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_1CE200268630FEADB848">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/rpc/cc/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_012AE4302530FEADB848">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_1CE200268630FEADB848</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_28C496A5E130FEADB848</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Placemark id="0D39F2426430FEADB848">
+		<name>My Travels</name>
+		<LookAt>
+			<longitude>-115.301349747487</longitude>
+			<latitude>35.89454985298291</latitude>
+			<altitude>1206.445023566399</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>256237.9390188307</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_012AE4302530FEADB848</styleUrl>
+		<LineString>
+			<coordinates>-73.87915885744668,41.19215950545802,0 -73.88097256428924,41.19340783454589,0 -73.88199054642942,41.19045698553435,0 -73.88292772702303,41.19022618983052,0 -73.88304708532419,41.19026663251332,0 -73.87470541528786,41.1741552735131,0 -73.87328087007253,41.0390971830723,0 -73.89880715876249,40.95164097383707,0 -73.93233468762965,40.82879634577858,0 -73.93879478804202,40.8054643124722,0 -73.95428875945284,40.78408959930239,0 -73.97509890128848,40.75602204767331,0 -73.97744868592083,40.75270243911477,0 -73.97645468522026,40.75253118208039,0 -73.97667812336068,40.75248989058289,0 -73.97577838787085,40.75210428227186,0 -73.97495781754419,40.75040452615096,0 -73.97680889821982,40.75305826500128,0 -73.98184265016948,40.75329559858958,0 -73.98487824022209,40.75355983808706,0 -73.98745064695869,40.75453888424227,0 -73.98701336241699,40.75406694322894,0 -73.98701036086138,40.75420722210557,0 -73.98672460585273,40.75386799875717,0 -73.98695686838961,40.75399217665265,0 -73.98680708377994,40.75417083691876,0 -73.98541660986281,40.7580646500371,0 -73.98479844450389,40.75916062578629,0 -73.98494060158168,40.75881642293255,0 -73.98525240837968,40.75866902716528,0 -73.9844699577186,40.75898393526744,0 -73.98529767065681,40.76045785103064,0 -73.98223215720986,40.76347437225353,0 -73.98151349283194,40.76701208021563,0 -73.97911956805571,40.76827206752748,0 -73.97717747285556,40.76836667136732,0 -73.97717895473806,40.76836547878929,0 -73.97542588419651,40.7680472033478,0 -73.97547123029267,40.768165346273,0 -73.97546955391203,40.768136261069,0 -73.97534399300253,40.76813676398337,0 -73.97532186477815,40.76814489442944,0 -73.97442407912945,40.76840150639486,0 -73.9740536828283,40.76895890295577,0 -73.97548765882289,40.77694367155505,0 -73.97347097291981,40.77995424162688,0 -73.97349586717223,40.77986333988679,0 -73.97416767671143,40.77741930265052,0 -73.97556946619784,40.77606357172203,0 -73.97487150512075,40.77699371151699,0 -73.97465826950406,40.77745999679042,0 -73.97422224290108,40.77754042115135,0 -73.97419542081093,40.77746762432231,0 -73.97489128641223,40.77685218308193,0 -73.9750606008563,40.77707392633034,0 -73.9814996230478,40.75203577677502,0 -73.98146600094502,40.75210179473544,0 -73.9814542988054,40.75210079844689,0 -73.98149119889217,40.75211822377072,0 -73.9814945105218,40.75211824139064,0 -73.98149593987431,40.75211964130408,0 -73.98150545898386,40.75208295830745,0 -73.98151424067484,40.75211415112884,0 -73.97915745738861,40.75593723405262,0 -73.98052476353382,40.75694139119308,0 -73.98183728575145,40.75708803258907,0 -73.98150268017685,40.75599520005356,0 -73.98440666160597,40.75802483467196,0 -73.98407708758626,40.7613645195604,0 -73.98516641005313,40.76352252628745,0 -73.9840156585667,40.76378789734166,0 -73.98312998988624,40.76365926195033,0 -73.98312596279931,40.7636818687454,0 -73.98313183286807,40.76366690510693,0 -73.98312874667937,40.76369957860517,0 -73.98314962132787,40.76370035058171,0 -73.98315553553329,40.76370173829979,0 -73.98318589425392,40.76373344718505,0 -73.98318576849056,40.76373386544824,0 -73.98244692335297,40.76391668246106,0 -73.98461370735799,40.76071140360158,0 </coordinates>
+		</LineString>
+	</Placemark>
+
+    
+</Document>
+</kml>
+`)</script>
+        </div>
+      </div>
+    </div>
+
+    <div class="desc-box" id="desc-box"><div class="description" id="youseeabadmutha"><p>I bought tickets to the great Gatsby isn’t that incredible!!!  I’m going to the great Gatsby in THE! actual Broadway theatre on main broadway not like some random theatre litteraly the main famous one…. Damn I know how to pick em<br><br><br>Phew…. I’m writing this now after coming back from an absurd stroll. I’m currently in the New York public library writing this, but I just had the most exceptionally amazing walk of my life. I decided today I was going to spend the day around Central Park. Well, once I got there I realised it’s actually huge, and because of this hugeness I wasn’t going to get to cover all the bases, and so I just said you know what I’ll just find myself in Central Park, and Central Park will come find me. So that’s what I did… unfortunately, my phone died for the entire thing so I forgot a chunk of it and got photos off nothing.. :/ lol<br><br>Well to start out, I just began walking north and hoped to see where it took me. The first stop on the stroll, was the Dakota hotel! Of which I had a very straight to it New York conversation with the door keeper which went like: “hey my man is this the Dakota”, “yea what’s up”, “so where’d it happen?”, “about where your standing”…<br><br>That thing I’m wondering where it happened was of course, John Lennon’s assassination, in the main entrance to the Dakota in 1980.<br><br><br>Anyway, after that my phone died but I kept heading north where I heard half a dozen outrageousss phone calls I couldn’t repeat back onto this website.<br><br>And then I eventually turned around to head back south through the park, and this, is where I found my very special park bench. It kills me, truly, that I do not have any photos of this, but I was at a small park bench near a very small gazebo, overlooking a lake filled with rowboats, and the most spectacular view in front of me.. the view is of all those sky scrapers in manhatten that overlook the Central Park all the famous penthouses and billion dollar apartments, however the thing that made it so outrageous, was this line of trees on the far side of the lake hiding the enormous bases of these towers, so they’re all just these fingers clawing into the sky. I’ll find a photo on line but wow it is seriously remarkable to sit there in that view oh and the water is this opaque green haha I would never want to swim it in ever but people row boat haha anyway.<br><br>As I sat on my bench and watched the world go by, I thought to myself.. New York… the city of immigrants.. the city really.. of second chances. And there’s a certain way I feel people live their life, when they know they’ve been given a second chance. When they know the ball got put in their hands, and they’re not just a side part in some show that’s already written. Sure, some might slip back into the ensemble of life, and if it suits them just fine, why not! But I feel that New York if anything at all, gives everybody the opportunity. Gives everybody a second chance. because when I look around at people roller blading and walking dogs and rowing and goofing n laughing and being themselves? I saw a city whose number one priority was taking command of the opportunity that is being alive. <br><br>Not even considering, in a city as big and cramped as New York, there’s not enough room for more than one of anybody yk 🤷‍♂️<br><br><br>And so, in my teary eyed gaze over the sun setting Manhatten, lifted high above the trees… I take my hat, I take my jacket, I stand up, and I curiously read the plaque on my park bench, of who it’s dedicated too:<br><br><br>“He was a voice for Forests and Mankind<br>1943-1997<br>John Denver”<br><br>How.<br><br>Un.<br><br>Real…<br><br><br><br>So yea :) … that was my walk, I saw super random other stuff which was hilarious and I wish I could of written more of it down sadly. but anyway I’m just charging my phone and chilling, enjoying the wonders of life, heading to my broadway show at 8:00pm in an hour and a half. Shout out gran for having such good musical AND music taste!❤️<br>But yea.. I think the shows two hours and I have to walk back to grand central, then get on the train for like an hour back to Croton Harmon which is a bit of a drag because it will already be 10:00pm haha but I’m loving the life that’s for sure :)<br><br>See you after the show!<br><br><br>Hey I’m in the train back to croton Harmon , that show was insane!! The set pieces are design and look of everything was perfect litteraly the best in the world perfect!!! Set pieces the size of buildings just fell down from the ceiling in a heart beat, or walls as tall as the theatre slid in from off stage on tracks in a few seconds, breathtaking! One scene they had a billboard a full real size billboard like in the side of the road, fall from the sky in like a couple of seconds - insane!!!! The lighting also what!!!  There was one scene where the background is a big window looking out to a villa, and the villa litteraly my brain felt like it was miles away like two kilometers away it truly looked like I was looking at a window through to some summery villa!!! I only could have dreamt of such quality and production in my life haha! Now all of this is only a tool, to the unbelievable talent that was obviously on stage aswell. I mean everyone there could sing like an angel, everyone could act like an angel… it was perfect! Totally perfect! What a production man phew!!<br><br>It’s worth noting like my mouth was jaw dropped at least 80% of this musical like it was snappy, tight, sounded excellent, acting, singing, production just staggering even pyrotechnics. In multiple scenes they had a real sized old fashion car drive on and exit the stage I mean the area back there must be nuts haha!!!<br><br><br>Well I knew there would be some history in that very theatre I was in - and I’m sure there’s a lot more - but here’s a good one:  that very same theatre I was sitting, they aired Steam boat Willie to the public for the first ever time in. What a treasure to see such history</p></div></div>
+
+    <div class="spotify-song" id="spotify-song">
+        <div class="sony-monkey"><img data-src="../monkey_bg.webp" class="lazy"></div>
+        <h1 id="SOTD">Song Of The Day</h1>
+        <iframe id="THESONG" style="border-radius:12px" src="https://open.spotify.com/embed/track/5esVkhazOeanQVdlJUkNpY?utm_source=generator" width="100%" height="100%" frameborder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    </div>
+    <div class="gallery" id="gallery">
+          <a><i id="slideRight" class="fa fa-chevron-right"></i></a>
+          <div class="main-photo" id="main-photoid">
+                <img id="slidePic1" class="carowheel" src="../days/22August24/Pics/IMG_1477.jpeg">
+                <img id="slidePic2" class="carowheel" src="../days/22August24/Pics/IMG_1483.jpeg">
+                <img id="slidePic3" class="carowheel" src="../days/22August24/Pics/IMG_1484.jpeg">
+                <img id="slidePic4" class="carowheel" src="../days/22August24/Pics/IMG_1486.jpeg">
+                <img id="slidePic5" class="carowheel" src="../days/22August24/Pics/IMG_1487.jpeg">
+                <img id="slidePic6" class="carowheel" src="../days/22August24/Pics/IMG_1488.jpeg">
+                <img id="slidePic7" class="carowheel" src="../days/22August24/Pics/IMG_1489.jpeg">
+                <img id="slidePic8" class="carowheel" src="../days/22August24/Pics/IMG_1494.jpeg">
+                <em id="the-main-caption"></em>
+                <script>photo_up(`../days/22August24/Pics/IMG_1477.jpeg`, `The Dakota and the guy I talked too`, `1`, `8`)</script>
+          </div>
+          <a><i id="slideLeft" class="fa fa-chevron-left"></i></a>
+          <div class="slideNumberDots">
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/22August24/Pics/IMG_1477.jpeg`, `The Dakota and the guy I talked too`, `1`, `8`)" id="slideDot1" data-slide="1" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/22August24/Pics/IMG_1483.jpeg`, `This spot I sat at for must of been an hour and a half. A thousand times more stunning and huge in real life`, `2`, `8`)" id="slideDot2" data-slide="2" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/22August24/Pics/IMG_1484.jpeg`, `Oh look how many brochures I was handed in my 20 minute wait for the broadway tickets there’s like 15!`, `3`, `8`)" id="slideDot3" data-slide="3" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/22August24/Pics/IMG_1486.jpeg`, `Before the show started ooh I remember those afternoons waiting for a show to start!`, `4`, `8`)" id="slideDot4" data-slide="4" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/22August24/Pics/IMG_1487.jpeg`, `Look how stunning these chandeliers are! This place was built in 1924.. think of the history that’s happened in this exact theatre!`, `5`, `8`)" id="slideDot5" data-slide="5" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/22August24/Pics/IMG_1488.jpeg`, `This entire theatre was totally packed to the brim, and after looking to my left I realised that the only two empty seats in the entire theatre were too my left!! So I just sat in the middle and had two arm rests haha`, `6`, `8`)" id="slideDot6" data-slide="6" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/22August24/Pics/IMG_1489.jpeg`, `Standing applause for the incredible cast :)`, `7`, `8`)" id="slideDot7" data-slide="7" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/22August24/Pics/IMG_1494.jpeg`, `My broadway tickets :)🎟️`, `8`, `8`)" id="slideDot8" data-slide="8" class="slideDot"></a></div>
+          </div>
+        </div>
+    <div class="comments">
+            <div class="comment-box" autocomplete="off">
+              <form id="theForm" name="theForm" onsubmit="return false;">
+                <div class="top-submits">
+                  <input class="username" autocomplete="off" placeholder="Username *Optional*" type="text" id="uname" name="uname" disabled><br>
+                  <input class="submit-button" type="submit" value="Static Demo" disabled><div class="loading-div" id="loading-comment"></div>
+                </div>
+                <input class="comment-text" autocomplete="off" placeholder="Comments are read-only on the static GitHub Pages demo" type="text" id="comment" name="comment" disabled>
+              </form>
+            </div>
+            <div id="horizontal-bar"></div>
+            <div class="text-comments" id="comments-id">
+                <div class="the-comments"><em class="username-text">Gran</em><p class="comment-text">Oh my goodness you are going to the Great Gatsby my favourite film.Fancy seeing it in the real theatre on Broadway, Hope you enjoy, By the way your song yesterday My Way is my very favourite song. Enjoy NYC Love you Take good care of yourself xxx</p></div>
+                <div class="the-comments"><em class="username-text">Gran</em><p class="comment-text">Oh Stefan - you constantly have me going WOW - your writing is out of this world! You have such talent. Beautifully written blog Stefan. You were the perfect person to go to Great Gatsby with having been in the school productions, and singing so well, you would really appreciate all the nuances in the show.It sounds amazing. Hope you are safely asleep in caddy.Love you.Take care xxx</p></div>
+                <div class="the-comments"><em class="username-text">Mum</em><p class="comment-text">What a memorable day on so many levels Stefan. Love the way you are open and optimistic towards opportunities that present themselves - a fantastic attribute to have - love ya and very proud of you xxx</p></div>
+                <div class="the-comments"><em class="username-text">Dad</em><p class="comment-text">What a great blog &amp;amp; great NY day, G - awesome! So glad you enjoyed Central Park, it is really lovely &amp;amp; on the John Denver seat!! Broadway - super cool, &amp;amp; great it exceeded expectations. Keep that phone charged. Love ya xx</p></div>
+            </div>
+        </div>
+</body>
+</html>

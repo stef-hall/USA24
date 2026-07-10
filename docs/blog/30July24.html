@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../styles.css">
+    <script src="../script.js"></script>
+    <link rel="icon" href="../icon.png" type="image/icon type">
+    <script src="https://code.jquery.com/jquery-3.5.1.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400..900&display=swap" rel="stylesheet">
+    <title>Blog - 30th July '24</title>
+</head>
+<body id="body">
+    <iframe name="votar" id="votar" style="display:none;"></iframe>
+    <div class="nav">
+        <a id="home-button" href="../index.html"><img src="../home.png"/><p>Home</p></a>
+        <a id="blog-button" class="active-nav" href="../blog/17September24.html"><img src="../blog.png"/><p>Blog</p></a>
+        <a id="tracker-button" href="../tracker.html"><img src="../map.png"/><p>Tracker</p></a>
+        <a id="photos-button" href="../gallery.html"><img src="../gallery.png"/><p>Gallery</p></a>
+    </div>
+
+    <div class="banner">
+        <a class="arrow left" href="29July24.html">&lt;</a>
+        <p id="thtitle">30th July '24</p>
+        <a class="arrow right" href="31July24.html">&gt;</a>
+    </div>
+
+    
+    <div class="image-container">
+        <picture><source media="(min-width:700px)" srcset="../exploring_3.webp"><img src="../exploring_2.webp" onload="this.style.opacity=1"></picture><div class="overlay-text">Type of Day: <div class="bold-overlay">Exploring</div></div>
+    </div>
+
+    
+    
+    
+
+    <div class="googlemaps" id="googlemaps">
+        <div id="map"></div>
+        <div id="capture"></div>
+        <script>
+          var r = 2995;
+          var src = new URL("../days/30July24/KML/ut4.kml?dummy=" + r, window.location.href).href;
+          function initMap() {
+            map = new google.maps.Map(document.getElementById("map"), {center: new google.maps.LatLng(0, 0), zoom: 1.2, mapTypeId: "satellite", gestureHandling: "greedy"});
+            var kmlLayer = new google.maps.KmlLayer(src, {preserveViewport: false, map: map});
+            kmlLayer.addListener("click", function(event) {
+              document.getElementById("capture").innerHTML = event.featureData.infoWindowHtml;
+            });
+          }
+        </script>
+        <script async src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDhUSS2wtUxN2lk8LuIAjSFVY9LRkQxGP8&callback=initMap"></script>
+    </div>
+    <div class="" style="display:flex;flex-direction:column;">
+      <div class="dropdown" id="dropdown">
+        <button class="dropbtn">Stats...</button>
+        <div class="dropdown-content">
+          <em>Distance Covered:</em>
+          <h1 id="distance">N/A</h1>
+          <script>GetDisNow(`<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+
+	<name>Untitled</name>
+	<gx:CascadingStyle kml:id="__managed_style_28C496A5E130FEADB848">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/rpc/cc/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>6</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_1CE200268630FEADB848">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/rpc/cc/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_012AE4302530FEADB848">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_1CE200268630FEADB848</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_28C496A5E130FEADB848</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Placemark id="0D39F2426430FEADB848">
+		<name>My Travels</name>
+		<LookAt>
+			<longitude>-115.301349747487</longitude>
+			<latitude>35.89454985298291</latitude>
+			<altitude>1206.445023566399</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>256237.9390188307</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_012AE4302530FEADB848</styleUrl>
+		<LineString>
+			<coordinates>-107.2131048516437,39.37837803274335,0 -107.2132081166908,39.37841663140764,0 -107.2131805402294,39.37844927892031,0 -107.2131539695963,39.37841637995054,0 -107.2131798696771,39.37834722924919,0 -107.2131565235171,39.37838520063875,0 -107.2131682269218,39.37837843178377,0 -107.2131195199743,39.37843331139477,0 -107.2131482699022,39.37839911322983,0 -107.2131989804164,39.37833406966121,0 -107.2130778619155,39.37836281958909,0 -107.2130258941159,39.37846038494201,0 -107.2131288305409,39.37837515023148,0 -107.2131256387636,39.37839249152632,0 -107.2130550631389,39.37838193032832,0 -107.2130806279436,39.37832686122449,0 -107.0486813318981,39.36572806447685,0 -106.8616928068054,39.21530739407913,0 -107.0840357803806,39.38738535162004,0 -107.2131184882279,39.37836697508089,0 </coordinates>
+		</LineString>
+	</Placemark>
+
+    
+</Document>
+</kml>
+`)</script>
+        </div>
+      </div>
+    </div>
+
+    <div class="desc-box" id="desc-box"><div class="description" id="youseeabadmutha"><p>Well me and Scot started at 7am this morning! Got right to driving through to independence pass to head on this fishing trip which was cool, slot of traffic actually.<br><br>Made it through the stunning drive to independence pass and its summit (which is the continental divide boom!!!) and then started missing out up this river to this random lake miles away which we never actually saw, but that’s what was feeding the stream we were fishing on :)<br><br>Well we didn’t have much luck for the first like 20 minutes which was scary and I thought my luck wasn’t going to change, but then suddenly, me and Scot were nailing these fish! And I finally caught my first ever legit fish haha!! In my life! Boom!!<br><br>Anyway we kept making it upstream and I kept getting better and better at fly fishing, until I was at the point I could drop a fly on a dime! And so I was just sniping these fish left right and center which was just awesome.<br><br>Overall probably caught ~15 ish cutthroat trouts but just weeny little 5-7 inch ones haha but was so much fun anyway. Such an awesome day littersly will not forget that one ever :)<br><br>Made our way back into town for a lovely Mexican dinner too! Which I had a shrimp taco, a pork tostada, and a chilli rellono or smth. Was super good :))<br><br>Awesome day, awesome fishing, Scots an awesome guy! Loving Colorado!!<br><br><br><br>Oh and I’m writing this doing song of the day, the whole way up there and back me and Scot were talking all about music n stuff. And about the Rolling Stones and the grateful dead and stuff it was super cool and Scot showed me a total banger which is the song of the day hell yea. Enjoy all the photos haha love u guys</p></div></div>
+
+    <div class="spotify-song" id="spotify-song">
+        <div class="sony-monkey"><img data-src="../monkey_bg.webp" class="lazy"></div>
+        <h1 id="SOTD">Song Of The Day</h1>
+        <iframe id="THESONG" style="border-radius:12px" src="https://open.spotify.com/embed/track/3UqHlIBI771FNCiLY5MKrp?utm_source=generator" width="100%" height="100%" frameborder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    </div>
+    <div class="gallery" id="gallery">
+          <a><i id="slideRight" class="fa fa-chevron-right"></i></a>
+          <div class="main-photo" id="main-photoid">
+                <img id="slidePic1" class="carowheel" src="../days/30July24/Pics/IMG_0553.jpeg">
+                <img id="slidePic2" class="carowheel" src="../days/30July24/Pics/IMG_0557.jpeg">
+                <img id="slidePic3" class="carowheel" src="../days/30July24/Pics/IMG_0561.jpeg">
+                <img id="slidePic4" class="carowheel" src="../days/30July24/Pics/IMG_0562.jpeg">
+                <img id="slidePic5" class="carowheel" src="../days/30July24/Pics/IMG_0563.jpeg">
+                <img id="slidePic6" class="carowheel" src="../days/30July24/Pics/IMG_0569.jpeg">
+                <img id="slidePic7" class="carowheel" src="../days/30July24/Pics/IMG_0576.jpeg">
+                <img id="slidePic8" class="carowheel" src="../days/30July24/Pics/IMG_0579.jpeg">
+                <em id="the-main-caption"></em>
+                <script>photo_up(`../days/30July24/Pics/IMG_0553.jpeg`, `Beautiful drive up there so pretty`, `1`, `8`)</script>
+          </div>
+          <a><i id="slideLeft" class="fa fa-chevron-left"></i></a>
+          <div class="slideNumberDots">
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/30July24/Pics/IMG_0553.jpeg`, `Beautiful drive up there so pretty`, `1`, `8`)" id="slideDot1" data-slide="1" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/30July24/Pics/IMG_0557.jpeg`, `Look how stunning this is! This is the type of stuff John Denver wrote songs about! Also we saw so many Rocky Mountain columbines which is colorados cherished state flower. Very unique and pretty looking!`, `2`, `8`)" id="slideDot2" data-slide="2" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/30July24/Pics/IMG_0561.jpeg`, `My first fish bwhaha legendary photo`, `3`, `8`)" id="slideDot3" data-slide="3" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/30July24/Pics/IMG_0562.jpeg`, `My biggest fish of the day also such a legendary photo ahahah`, `4`, `8`)" id="slideDot4" data-slide="4" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/30July24/Pics/IMG_0563.jpeg`, `That pond you’re seeing, is the result of an actual legit beaver dam you can see if you zoom in! An actual beaver pond!`, `5`, `8`)" id="slideDot5" data-slide="5" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/30July24/Pics/IMG_0569.jpeg`, `About to totally drop a dime on some trout`, `6`, `8`)" id="slideDot6" data-slide="6" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/30July24/Pics/IMG_0576.jpeg`, `Scot with a beautifully coloured fish hell yea`, `7`, `8`)" id="slideDot7" data-slide="7" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/30July24/Pics/IMG_0579.jpeg`, `Hell yea the continental divide!! Also notice how it says 12,100 feet? That is almost 3,700 Metres.. taller than Mt Cook! And we were fishing there!`, `8`, `8`)" id="slideDot8" data-slide="8" class="slideDot"></a></div>
+          </div>
+        </div>
+    <div class="comments">
+            <div class="comment-box" autocomplete="off">
+              <form id="theForm" name="theForm" onsubmit="return false;">
+                <div class="top-submits">
+                  <input class="username" autocomplete="off" placeholder="Username *Optional*" type="text" id="uname" name="uname" disabled><br>
+                  <input class="submit-button" type="submit" value="Static Demo" disabled><div class="loading-div" id="loading-comment"></div>
+                </div>
+                <input class="comment-text" autocomplete="off" placeholder="Comments are read-only on the static GitHub Pages demo" type="text" id="comment" name="comment" disabled>
+              </form>
+            </div>
+            <div id="horizontal-bar"></div>
+            <div class="text-comments" id="comments-id">
+                <div class="the-comments"><em class="username-text">Dad</em><p class="comment-text">Great blog &amp;amp; what an awesome day for you - congrats on your first fish!! (so glad you caught one! :). Sounds like you &amp;amp; Scot had a super day out - very special. Song of the Day is very famous (I assume he told you the story behind it). Big thanks to Scot &amp;amp; Nancy :).  Love ya xx</p></div>
+                <div class="the-comments"><em class="username-text">Dad</em><p class="comment-text">PS great photos too :)</p></div>
+                <div class="the-comments"><em class="username-text">Gran</em><p class="comment-text">Well done on catching your first  fish.I bet it felt very exciting. What a great day you had with Scot. I love your song of the day.Very special. The photos are awesome. Love you lots.xxx</p></div>
+                <div class="the-comments"><em class="username-text">Mum</em><p class="comment-text">Well you are definitely living your best life! Congrats on first fish - I know how much you have been looking forward to fly fishing and to do it with Scot is a huge bonus. Love ya heaps - the photos and your excitement are awesome xxx</p></div>
+            </div>
+        </div>
+</body>
+</html>

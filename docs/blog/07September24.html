@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../styles.css">
+    <script src="../script.js"></script>
+    <link rel="icon" href="../icon.png" type="image/icon type">
+    <script src="https://code.jquery.com/jquery-3.5.1.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400..900&display=swap" rel="stylesheet">
+    <title>Blog - 7th September '24</title>
+</head>
+<body id="body">
+    <iframe name="votar" id="votar" style="display:none;"></iframe>
+    <div class="nav">
+        <a id="home-button" href="../index.html"><img src="../home.png"/><p>Home</p></a>
+        <a id="blog-button" class="active-nav" href="../blog/17September24.html"><img src="../blog.png"/><p>Blog</p></a>
+        <a id="tracker-button" href="../tracker.html"><img src="../map.png"/><p>Tracker</p></a>
+        <a id="photos-button" href="../gallery.html"><img src="../gallery.png"/><p>Gallery</p></a>
+    </div>
+
+    <div class="banner">
+        <a class="arrow left" href="06September24.html">&lt;</a>
+        <p id="thtitle">7th September '24</p>
+        <a class="arrow right" href="08September24.html">&gt;</a>
+    </div>
+
+    
+    <div class="image-container">
+        <picture><source media="(min-width:700px)" srcset="../exploring_3.webp"><img src="../exploring_2.webp" onload="this.style.opacity=1"></picture><div class="overlay-text">Type of Day: <div class="bold-overlay">Exploring</div></div>
+    </div>
+
+    
+    
+    
+
+    <div class="googlemaps" id="googlemaps">
+        <div id="map"></div>
+        <div id="capture"></div>
+        <script>
+          var r = 5698;
+          var src = new URL("../days/07September24/KML/ut4.kml?dummy=" + r, window.location.href).href;
+          function initMap() {
+            map = new google.maps.Map(document.getElementById("map"), {center: new google.maps.LatLng(0, 0), zoom: 1.2, mapTypeId: "satellite", gestureHandling: "greedy"});
+            var kmlLayer = new google.maps.KmlLayer(src, {preserveViewport: false, map: map});
+            kmlLayer.addListener("click", function(event) {
+              document.getElementById("capture").innerHTML = event.featureData.infoWindowHtml;
+            });
+          }
+        </script>
+        <script async src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDhUSS2wtUxN2lk8LuIAjSFVY9LRkQxGP8&callback=initMap"></script>
+    </div>
+    <div class="" style="display:flex;flex-direction:column;">
+      <div class="dropdown" id="dropdown">
+        <button class="dropbtn">Stats...</button>
+        <div class="dropdown-content">
+          <em>Distance Covered:</em>
+          <h1 id="distance">N/A</h1>
+          <script>GetDisNow(`<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+
+	<name>Untitled</name>
+	<gx:CascadingStyle kml:id="__managed_style_28C496A5E130FEADB848">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/rpc/cc/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>6</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_1CE200268630FEADB848">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/rpc/cc/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_012AE4302530FEADB848">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_1CE200268630FEADB848</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_28C496A5E130FEADB848</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Placemark id="0D39F2426430FEADB848">
+		<name>My Travels</name>
+		<LookAt>
+			<longitude>-115.301349747487</longitude>
+			<latitude>35.89454985298291</latitude>
+			<altitude>1206.445023566399</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>256237.9390188307</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_012AE4302530FEADB848</styleUrl>
+		<LineString>
+			<coordinates>-90.12604873635817,35.06392920393037,0 -90.1259298809712,35.06383197385358,0 -90.12625694283295,35.06388524084824,0 -90.12619885624397,35.06398381202953,0 -90.1261941623782,35.06395694802998,0 -90.12609098115016,35.06394894331234,0 -90.12625794866133,35.06392090584623,0 -90.12626457036484,35.0639501586883,0 -90.12587254875351,35.06395937878179,0 -90.12615761728037,35.06376667882788,0 -90.12621218347002,35.06397957916843,0 -90.12616935194481,35.06406872070866,0 -90.12639222675014,35.06386235825258,0 -90.12375120935783,35.06302487083181,0 -90.11401953184055,35.05979545883374,0 -90.11388483465659,35.05959672390954,0 -90.09880749929692,35.05628730512309,0 -90.09617990822539,35.05686057734774,0 -90.09582007312224,35.05668975416111,0 -90.08958848465687,35.06641253012182,0 -90.05860530901251,35.0664380097246,0 -90.05522847818638,35.11056285813039,0 -90.05883878105325,35.13274752072537,0 -90.05784577698452,35.13363558336639,0 -90.05781518303795,35.13359581123584,0 -90.05784770482225,35.13361194639945,0 -90.05783286885364,35.13360670770997,0 -90.02628556461076,35.04428835123316,0 -90.0260520447884,35.0443354994385,0 -90.02735514103564,35.04583743833747,0 -90.02318509862761,35.0459328387259,0 -90.02293275360228,35.04598999511238,0 -90.02288054998624,35.04570102246071,0 -90.02293466892807,35.04542079319908,0 -90.02321116634647,35.04581494725779,0 -90.02655990430156,35.04537569362208,0 -90.02723615624944,35.04533537666783,0 -90.02821608454923,35.04488748967186,0 -90.02803989694456,35.04522670529321,0 -90.02815512857177,35.04538674557215,0 -90.02824139789681,35.04534413575664,0 -90.02815316624704,35.04536320167249,0 -90.02533463769595,35.04657904155091,0 -90.02612731427888,35.04438763487622,0 -90.0261141546909,35.04424405287489,0 -90.02620677472095,35.04430163654968,0 -90.02618280247788,35.04431337121412,0 -90.0262195990328,35.04427569455937,0 -90.02614382662813,35.044307755339,0 -90.0261485204939,35.0442662649184,0 -90.02502775842044,35.04974957278791,0 -90.02476816098007,35.0537259470107,0 -90.02470376115222,35.06563629120572,0 -90.02579430454118,35.13817989483405,0 -90.04788296305578,35.13908625117982,0 -90.05419282836667,35.1452099408833,0 -90.05332325265418,35.154492080947,0 -90.05204287899032,35.15623055792587,0 -90.05263720103225,35.15637959231787,0 -90.05269853943791,35.15636782989324,0 -90.05204935566526,35.15498227908756,0 -90.05297781907957,35.15442467297908,0 -90.0531042181794,35.15434198550429,0 -90.05303607330661,35.15432207848426,0 -90.05310966641646,35.15427048787024,0 -90.05320211880844,35.15436482619043,0 -90.05313950599175,35.1543079130679,0 -90.05291654736739,35.15435124750729,0 -90.0530888792966,35.15427472073134,0 -90.05315501251262,35.15419530219879,0 -90.05309441135269,35.15435543845888,0 -90.05326213323515,35.15438951089527,0 -90.05312802278441,35.1543147862285,0 -90.05327512518507,35.1543999044552,0 -90.05314864226621,35.15436097051497,0 -90.05297346048992,35.15425452034469,0 -90.0531766378228,35.15426474626656,0 -90.05310363144618,35.15440329912599,0 -90.05293817267757,35.15455559830662,0 -90.0531132869145,35.15436645163563,0 -90.05305383425095,35.15433031732394,0 -90.05072104797115,35.15715243034383,0 -90.05530137855902,35.142523719705,0 -90.0547198585469,35.13168226962321,0 -90.05621108191876,35.09218219758306,0 -90.06535693435283,35.05551350819771,0 -90.11432236866813,35.05941269530005,0 -90.12837756433535,35.05847924857871,0 -90.12841343888093,35.05850632212596,0 -90.12834479109395,35.05862333349423,0 </coordinates>
+		</LineString>
+	</Placemark>
+
+    
+</Document>
+</kml>
+`)</script>
+        </div>
+      </div>
+    </div>
+
+    <div class="desc-box" id="desc-box"><div class="description" id="youseeabadmutha"><p>Off the bat shoutout to dad man for the legendary song of the day which leads me excellently into my main excursion today…<br><br>Graceland!!<br><br>I started out the day in a fine state park thank you Tennessee taxpayers, before making my way to the legendary Arcade Resturant. Elvis’s very own favourite Resturant here in Memphis, his favourite food of course being a peanut butter and banana sandwich. <br><br>Let me just tell you now, it is not for the faint of heart, or the noticers of texture. It takes a strong southern boy to ever enjoy something like that I had to push through to the last bite of a small sandwich, but hey what great fun the milkshake was good.<br><br>This wraps back to a question I’ve had ever since Arizona, when I got an “elvis shake” and it appeared to be Peanut Buttef and Banana flavour!! I was totally stumped and had no idea I would later go on to eat the exact inspiring sandwich, in the exact Resturant, as the king himself once did.<br><br><br>Afterwards I headed over to the iconic, second most visited house in the US (behind only the White House). Graceland. Now it’s expensive as hell, and confusing in its layout and “Graceland” to you and me means the actual house of elvis presley, but to whoever took control of squeezing money out of Elvis’s legacy “Graceland” refers to some enourmous cafe/resturant/musem/exhibition building on a huge parking lot across the street from the actual house itself. Which runs an entire shuttle service across the road to the house lol. So eventually I had everything figured out, I paid my 80 usd (do NOT tell me what that is in NZD) and I was finally shuttled across the street to the actual mansion itself. The house isn’t actually huge, like any mansions standards of nowadays. But what it lacked in size made up in character, like the best of us!!!<br><br>It’ll show in the photos but each room had its EXTREMELY potent vibe to its own, and you’d walk through a doorway, or mirrored staircase into a totally different planet. My house will litteraly look exactly like that one day, I’m burningly sure of it.<br><br>Then I made my way out the back door and explored all the other eclectic features of the property, which include a shooting range, an entire “racquetball” court, a museum with a bunch of his cool stuff, a pool, horses, and finally the meditation garden. Which I could not find originally because a garden to me means flowers and grass and trees, but a garden to elvis just means some trees next to the pool seriously lol.<br><br>This section of the “meditation garden” was where all the graves of the immediate family are which was very impressive to see and I spent awhile there just kinda soaking it in. Shockingly, the grandmother, born in 1890, outlived both her son, and Elvis her grandson. Getting all the way to 1980. Jeez what a life that woman must of had. So that was a bit sad <br><br><br>The property was very beautiful though, as the photos do a better job showing. Then I went to the actual museum which was fantastic. Had incredible memorabilia.<br><br>My favourites were the outfits exhibition which had easily 50 different jumpsuits he all wore! To see them up close those things are staggeringly intricate and beautiful! <br><br>And of COURSE. The automobile collection, namely all the Caddilacs :))) now I’m not getting any ideas of painting my girl pink but it would be legendary<br><br>And yea! Drove around me Memphis a bit. It’s a bit dodgy and funnily enough Graceland is in a neighbourhood hood called Whitehaven which is just not a good neighbourhood hood AT ALL lol with this shining beacon of an attraction in the middle of it.. weird.<br><br>Good day!! I now begin the drive to Houston to see Fi :)<br><br>Love you guys<br><br><br></p></div></div>
+
+    <div class="spotify-song" id="spotify-song">
+        <div class="sony-monkey"><img data-src="../monkey_bg.webp" class="lazy"></div>
+        <h1 id="SOTD">Song Of The Day</h1>
+        <iframe id="THESONG" style="border-radius:12px" src="https://open.spotify.com/embed/track/51KKQAgYFoJHgVIuJWHdHb?utm_source=generator" width="100%" height="100%" frameborder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    </div>
+    <div class="gallery" id="gallery">
+          <a><i id="slideRight" class="fa fa-chevron-right"></i></a>
+          <div class="main-photo" id="main-photoid">
+                <img id="slidePic1" class="carowheel" src="../days/07September24/Pics/IMG_2086.jpeg">
+                <img id="slidePic2" class="carowheel" src="../days/07September24/Pics/IMG_2093.jpeg">
+                <img id="slidePic3" class="carowheel" src="../days/07September24/Pics/IMG_2112.jpeg">
+                <img id="slidePic4" class="carowheel" src="../days/07September24/Pics/IMG_2125.jpeg">
+                <img id="slidePic5" class="carowheel" src="../days/07September24/Pics/IMG_2129.jpeg">
+                <img id="slidePic6" class="carowheel" src="../days/07September24/Pics/IMG_2132.jpeg">
+                <img id="slidePic7" class="carowheel" src="../days/07September24/Pics/IMG_2148.jpeg">
+                <img id="slidePic8" class="carowheel" src="../days/07September24/Pics/IMG_2155.jpeg">
+                <img id="slidePic9" class="carowheel" src="../days/07September24/Pics/IMG_2157.jpeg">
+                <img id="slidePic10" class="carowheel" src="../days/07September24/Pics/IMG_2172.jpeg">
+                <img id="slidePic11" class="carowheel" src="../days/07September24/Pics/IMG_2178.jpeg">
+                <img id="slidePic12" class="carowheel" src="../days/07September24/Pics/IMG_2179.jpeg">
+                <img id="slidePic13" class="carowheel" src="../days/07September24/Pics/IMG_2188.jpeg">
+                <img id="slidePic14" class="carowheel" src="../days/07September24/Pics/IMG_2201.jpeg">
+                <em id="the-main-caption"></em>
+                <script>photo_up(`../days/07September24/Pics/IMG_2086.jpeg`, `The exact sandwich which was Elvis favourite`, `1`, `14`)</script>
+          </div>
+          <a><i id="slideLeft" class="fa fa-chevron-left"></i></a>
+          <div class="slideNumberDots">
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/07September24/Pics/IMG_2086.jpeg`, `The exact sandwich which was Elvis favourite`, `1`, `14`)" id="slideDot1" data-slide="1" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/07September24/Pics/IMG_2093.jpeg`, `Me at Graceland`, `2`, `14`)" id="slideDot2" data-slide="2" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/07September24/Pics/IMG_2112.jpeg`, `This iconic room might of seen it in the movie they made about him`, `3`, `14`)" id="slideDot3" data-slide="3" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/07September24/Pics/IMG_2125.jpeg`, `This is downstairs. This is his football watching room, where he has three tvs to watch three different games seriously`, `4`, `14`)" id="slideDot4" data-slide="4" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/07September24/Pics/IMG_2129.jpeg`, `Ah the pool room. Easily the weirdest of the bunch. The walls and roof are lined with this kind of pleated folded fabric that makes you feel like you’re on the inside of a pin cushion. A great addition to this fabric lined room is the wood burning stove in the corner haha`, `5`, `14`)" id="slideDot5" data-slide="5" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/07September24/Pics/IMG_2132.jpeg`, `The Jungle room as it’s known as`, `6`, `14`)" id="slideDot6" data-slide="6" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/07September24/Pics/IMG_2148.jpeg`, `The gravesite of Elvis Aaron Presley`, `7`, `14`)" id="slideDot7" data-slide="7" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/07September24/Pics/IMG_2155.jpeg`, `The legendary pink caddilac he gave to his mother who never had a drivers license. Mum, one of these is coming your way`, `8`, `14`)" id="slideDot8" data-slide="8" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/07September24/Pics/IMG_2157.jpeg`, `Spoken like a man who drives a Caddy`, `9`, `14`)" id="slideDot9" data-slide="9" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/07September24/Pics/IMG_2172.jpeg`, `Had to bust a move in front of THE ORGINAL ACTUAL elvis lights… so cool`, `10`, `14`)" id="slideDot10" data-slide="10" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/07September24/Pics/IMG_2178.jpeg`, `The original writings of “If I can dream”. My favourite Elvis song`, `11`, `14`)" id="slideDot11" data-slide="11" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/07September24/Pics/IMG_2179.jpeg`, `This isn’t even a 10th of the displays, and all of them are the most impressive works of art`, `12`, `14`)" id="slideDot12" data-slide="12" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/07September24/Pics/IMG_2188.jpeg`, `All of Elvis’s golden records… jeez he really is the King huh`, `13`, `14`)" id="slideDot13" data-slide="13" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/07September24/Pics/IMG_2201.jpeg`, `10th largest pyramid in the world is in Memphis`, `14`, `14`)" id="slideDot14" data-slide="14" class="slideDot"></a></div>
+          </div>
+        </div>
+    <div class="comments">
+            <div class="comment-box" autocomplete="off">
+              <form id="theForm" name="theForm" onsubmit="return false;">
+                <div class="top-submits">
+                  <input class="username" autocomplete="off" placeholder="Username *Optional*" type="text" id="uname" name="uname" disabled><br>
+                  <input class="submit-button" type="submit" value="Static Demo" disabled><div class="loading-div" id="loading-comment"></div>
+                </div>
+                <input class="comment-text" autocomplete="off" placeholder="Comments are read-only on the static GitHub Pages demo" type="text" id="comment" name="comment" disabled>
+              </form>
+            </div>
+            <div id="horizontal-bar"></div>
+            <div class="text-comments" id="comments-id">
+                <div class="the-comments"><em class="username-text">Gran</em><p class="comment-text">What an amazing time you had a Graceland. It sounds as though it is spread over quite some area. It       must be out of this world to see the actual clothes he wore, and to see all the Cadillacs. How long is your drive to see Christopher? &amp;gt;Hope it&amp;#039;s not too long sounds like you&amp;#039;ve had a big day. Love you very much. Thanks for your blog and pictures, Take good care of yourself xxx</p></div>
+                <div class="the-comments"><em class="username-text">Mum</em><p class="comment-text">Graceland turned out to be worth the hassle - well done. Elvis&amp;#039;s jumpsuits don&amp;#039;t look nearly as spangley and colourful as the one you wore for Rock Apocalypses!!! they need some pointers. Sounds like it is time to head down to Houston and enjoy the 2 day drive to get there. You will have to make the time to visit the Nasa Space Centre in Houston too. Enjoy cruising in Caddy &amp;#039;southbound again&amp;#039; - (good name for a song), love ya heaps xxx </p></div>
+                <div class="the-comments"><em class="username-text">Dad</em><p class="comment-text">Very cool - one of the ultimate musical landmarks for sure. Great photos too. Luv ya xx</p></div>
+            </div>
+        </div>
+</body>
+</html>

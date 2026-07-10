@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../styles.css">
+    <script src="../script.js"></script>
+    <link rel="icon" href="../icon.png" type="image/icon type">
+    <script src="https://code.jquery.com/jquery-3.5.1.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400..900&display=swap" rel="stylesheet">
+    <title>Blog - 24th August '24</title>
+</head>
+<body id="body">
+    <iframe name="votar" id="votar" style="display:none;"></iframe>
+    <div class="nav">
+        <a id="home-button" href="../index.html"><img src="../home.png"/><p>Home</p></a>
+        <a id="blog-button" class="active-nav" href="../blog/17September24.html"><img src="../blog.png"/><p>Blog</p></a>
+        <a id="tracker-button" href="../tracker.html"><img src="../map.png"/><p>Tracker</p></a>
+        <a id="photos-button" href="../gallery.html"><img src="../gallery.png"/><p>Gallery</p></a>
+    </div>
+
+    <div class="banner">
+        <a class="arrow left" href="23August24.html">&lt;</a>
+        <p id="thtitle">24th August '24</p>
+        <a class="arrow right" href="25August24.html">&gt;</a>
+    </div>
+
+    
+    <div class="image-container">
+        <picture><source media="(min-width:700px)" srcset="../exploring_3.webp"><img src="../exploring_2.webp" onload="this.style.opacity=1"></picture><div class="overlay-text">Type of Day: <div class="bold-overlay">Exploring</div></div>
+    </div>
+
+    
+    
+    
+
+    <div class="googlemaps" id="googlemaps">
+        <div id="map"></div>
+        <div id="capture"></div>
+        <script>
+          var r = 6132;
+          var src = new URL("../days/24August24/KML/ut4.kml?dummy=" + r, window.location.href).href;
+          function initMap() {
+            map = new google.maps.Map(document.getElementById("map"), {center: new google.maps.LatLng(0, 0), zoom: 1.2, mapTypeId: "satellite", gestureHandling: "greedy"});
+            var kmlLayer = new google.maps.KmlLayer(src, {preserveViewport: false, map: map});
+            kmlLayer.addListener("click", function(event) {
+              document.getElementById("capture").innerHTML = event.featureData.infoWindowHtml;
+            });
+          }
+        </script>
+        <script async src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDhUSS2wtUxN2lk8LuIAjSFVY9LRkQxGP8&callback=initMap"></script>
+    </div>
+    <div class="" style="display:flex;flex-direction:column;">
+      <div class="dropdown" id="dropdown">
+        <button class="dropbtn">Stats...</button>
+        <div class="dropdown-content">
+          <em>Distance Covered:</em>
+          <h1 id="distance">N/A</h1>
+          <script>GetDisNow(`<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+
+	<name>Untitled</name>
+	<gx:CascadingStyle kml:id="__managed_style_28C496A5E130FEADB848">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/rpc/cc/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>6</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_1CE200268630FEADB848">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/rpc/cc/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_012AE4302530FEADB848">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_1CE200268630FEADB848</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_28C496A5E130FEADB848</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Placemark id="0D39F2426430FEADB848">
+		<name>My Travels</name>
+		<LookAt>
+			<longitude>-115.301349747487</longitude>
+			<latitude>35.89454985298291</latitude>
+			<altitude>1206.445023566399</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>256237.9390188307</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_012AE4302530FEADB848</styleUrl>
+		<LineString>
+			<coordinates>-73.91866510695063,41.24356289176113,0 -73.92345149895434,41.2912923231741,0 -73.89548039661302,41.2957775906443,0 -73.89458017695161,41.29528409286934,0 -73.89421247569594,41.29489108659102,0 -73.90379916883437,41.29479240164281,0 -73.92581348314316,41.29052995242299,0 -73.9268942331793,41.29007109158461,0 -73.91381048444742,41.23741510672843,0 -73.88232041101642,41.1928045813048,0 -73.87939793995943,41.19297692090384,0 -73.8787120488229,41.19325972631685,0 -73.87863577350404,41.19325968440733,0 -73.8786123879942,41.19329601995758,0 -73.87855748652842,41.19333105631284,0 -73.8785983902159,41.19331810627244,0 -73.87860828086164,41.19322037328146,0 -73.87860308408167,41.19327535856626,0 -73.87867759920087,41.19324602190516,0 -73.87921714252995,41.19228026652447,0 -73.88255858800736,41.19177822493128,0 -73.88282974257496,41.19032086342684,0 -73.88242305263307,41.19002992756776,0 -73.87709844864334,41.17883941628148,0 -73.86864580220903,41.14789556715744,0 -73.864914011279,41.07704862024735,0 -73.86611419335598,41.07279264492868,0 -73.89048828750279,40.96914108846427,0 -73.91246454797118,40.90862596877004,0 -73.91034083440047,40.87386231706654,0 -73.93078452615464,40.82630101885526,0 -73.9371619933042,40.80768593590782,0 -73.95091266031427,40.78891155806065,0 -73.95091266031427,40.78891155806065,0 -73.97678915962884,40.7529613726083,0 -73.9766356266628,40.75247008011201,0 -73.97933324571572,40.752534914333,0 -73.98176726573423,40.75201527685481,0 -73.98174552144394,40.75205091791135,0 -73.98203739166462,40.7521815897388,0 -73.98104796192979,40.75331353586237,0 -73.98275889549755,40.75415133362103,0 -73.98418245843982,40.75496732726764,0 -73.98633157841302,40.75444073420088,0 -73.98697341219211,40.75429820877874,0 -73.98697303224597,40.75422800017339,0 -73.98658370606042,40.75413735121559,0 -73.98658798083103,40.75415118135582,0 -73.98678327917493,40.75515889566462,0 -73.98867326443637,40.75659594196882,0 -73.98544946692324,40.75765075165849,0 -73.98518267094528,40.75900195635926,0 -73.98205747834777,40.75792312160205,0 -73.98170318730223,40.75635553303724,0 -73.97965765565073,40.75516312852572,0 -73.97773417651092,40.75769840277802,0 -73.97401101894116,40.76250337068063,0 -73.97348287522232,40.76377431865853,0 -73.97513318813776,40.76881154909801,0 -73.97503688007032,40.7689095754556,0 -73.97494627169704,40.76914678331536,0 -73.97505448206698,40.76901648663056,0 -73.97505045875346,40.76892847664725,0 -73.97516059696113,40.76896971561086,0 -73.9750257321391,40.76888107698482,0 -73.97507074295913,40.76885815247964,0 -73.97497518926298,40.76882177501988,0 -73.97497334524428,40.76892872810435,0 -73.97504618398284,40.76889964290034,0 -73.97498214624261,40.7687768899284,0 -73.97480855702793,40.76871436093074,0 -73.97509446374511,40.76879239644926,0 -73.97497183650171,40.76882240366262,0 -73.97498759447967,40.7688302826516,0 -73.97508432164227,40.76899067036879,0 -73.97504274740254,40.76885819438916,0 -73.97498717538451,40.76913961678815,0 -73.97494845099186,40.76880371201855,0 -73.97485423840021,40.76890840198916,0 -73.97507007240688,40.76888245999884,0 -73.97500569939052,40.76900902673673,0 -73.97504283122157,40.76900986492705,0 -73.97500997416114,40.76883962847364,0 -73.97493353120421,40.76895311944258,0 -73.97499253980254,40.7688863156743,0 -73.97505121312474,40.76877647083324,0 -73.9750569128189,40.76879474338215,0 -73.9749792125765,40.76892508197647,0 -73.97497041157817,40.76880375392806,0 -73.97501919425463,40.76876783747297,0 -73.97528557113742,40.76896598566395,0 -73.97512472241556,40.76891523324024,0 -73.97520124919151,40.76890676751804,0 -73.97543284117614,40.76897340364825,0 -73.97540434270536,40.76902667064291,0 -73.97612099542653,40.76785743705999,0 -73.97504953674411,40.76515154916864,0 -73.97428703501259,40.76230124108582,0 -73.97720552987789,40.75897417035024,0 -73.97704903974568,40.75911896772753,0 -73.97686372788138,40.75899302298689,0 </coordinates>
+		</LineString>
+	</Placemark>
+
+    
+</Document>
+</kml>
+`)</script>
+        </div>
+      </div>
+    </div>
+
+    <div class="desc-box" id="desc-box"><div class="description" id="youseeabadmutha"><p>I’m writing this just starting the day out properly, I’ve been very productive getting up early and driving to the nearest planet fitness and laundromat where I met a very nice woman who was very kind as most New York people deep down really are :)<br><br>But I already have interesting stories to divulge, first off I saw like a billion helicopters this morning in this massive pack which was gnarly, a random guy who I was just walking past who immediately started talking to me about how good some sandwich in some bar in Fishkill was (it was a fried SPAM sandwich he said it was good tho) before just leaving, and now as I’m writing this there’s two people next to me playing a drinking game on the 12:09 train to grand central lmao so I’m sure they have good plans for the day<br><br>Side note I realise I’m in a cabin of people all drinking at 12:30. So there may be bigger things at play! It is a Saturday after all..<br><br>I HAVE FIGURED IT OUT. The train has litteraly cleared out like 90% of the train has just gotten off at Yankee stadium, and after looking it up there is in fact a Yankees game in two hours. So would you look at that little detective work :) <br><br>Oh here’s another good tidbit, 9 times out of 10 I walk anywhere in New York, it’s almost constantly so busy. That if I stop for any reason I’m more than likely getting smacked into by the person behind me. Like litteraly walking ANYWHERE in the city, maybe except some parts of Central Park but that’s like it<br><br>Ok Saturday in the city is.. well I don’t know what words to describe it with. In two hours, I first became an honorary member of New Yorks own “topless march for equality” which is of course a march of topless women, in the name of Liberty. Godbless this country. I was just going about my day when I heard a crowd and they were giving a speech to like 100 people, so me and some random dudes just got up on stage shirtless and started helping them out with the clapping and cheering bwhaha I can NOT put the photos of that rally on this website bwhaha<br><br>Immediately after getting off stage I realised they are an actual godamn cult bwhaha 😭😭😭 like some guy handed me a flyer and their straight up a cult read the pamphlet photo below its lead by some mystical spiritual leader they only refer to as Rael bwhaha this city is so hilarious. So I dipped after realising they believe ailen scientists created the human race 😭😭😭 <br><br>Well I decided to go about my day and get lunch at my favourite pizza place, and as I sit down to have my pizza, an lgbt in the military march just stormed past with like 200 dudes just chilling so I was just walking and talking with some random guy holding a flag at the back and checked what was happening haha. <br><br>God there is never a dull moment in New York City!!!<br><br><br><br>[PLEASE BE AWARE THERES ALOT OF PHOTOS AND YOU MUGHT HAVE TO ZOOM OUT TO SEE THEM. JUST PINCH , AND ZOOM OUT]<br><br><br>Well, once again I’m back on the Hudson River line. Heading home to my sweet girl.. today was such an incredible day. I explained mostly all of it above as it happened, which was absurd, but entertaining experience at least. I finally made my way to Central Park which is also where I managed to give my dear sweet mother a call! ❤️❤️ who’s Pokémon woes were cured! Hallelujah dad! Haha.<br><br>Anyway I had a lovely call and Bryan making my way back to my sweetheart. When I passed on the sidewalk, trump towers. Now, normally I wouldn’t of noticed a skyscraper from all the rest, but this one had a simmered tired man in a trump mask and a very tidy suit taking photo ops with a constant crowd of tourists enveloping him.<br><br>Now, this wasn’t the first time I saw this man, although the first time I saw him he had a wholeee lot more energy. In fact, four hours earlier, I had seen this very same trump masked, tidy suited man, in the same spot dancing around in the middle of traffic. Doing some kind of artistic enthusiast impression. I’m sure I’ll put videos and photos up <br><br>Well, I crossed the street, and from then on this is what I wrote immediately after the interaction: <br><br>Found trump guy hanging outside trump tower, came back four hours later and he hasn’t moved a muscle. As I come closer I realise what I’m really watching. I’m watching a genius actor ride the flow of society, into a tourist money making machine, in the biggest tourist city in the world.  I was watching a completely sane, man play a poor fool and whilst charging 10 dollars a photo for four hours, making a killing. After approaching him and getting not the fool spiel but actuall being tempered with a “ehhh kid”, I said, you have been out here for four hours, I am not asking for a photo, I have come to admirate your genius. The second I say this he takes his mask completely off his head. It was like me calling his bluff sliced through this plastic trump mask into this living, breathing, real human.This authentic New Yorker then says “I’m here every hour, every day, every week kid”. And as I talk with him I notice he is drenched in sweat by then, all over his tie and everything this guy is working hard and he says: “well, the first thing I’ll say is, it ain’t easy… Where you from?” New Zealand I say, “ooh is that where that’s accents from”, I reply “yea most people confuse it with Australia”. And this guy said.. hey wait a minute your accent changed a little bit in there, are you an actor? and I chuckled as I was a bit stunned. But I said yes and told him he must be on aswell. Which he said yes aswell. We then talked and yarned, we talked about work, I told him how I was working in retail and he said he used to for 30 years aswell. And he gave me advice “get out before your 30, it’s fine, but it’s not really viable once you have a wife and kids thing”, “but you got it kid, you got the people skills.. hey how about we get a photo no charge” and we photoed, and we wished each other best of luck, high fived, and back he went to scamming tourists.<br><br>It was honestly flooring, I kinda feel like I’m still comprehending the interaction I had with this just dude. But yea, what a city… I might have to stay here for the weekend<br><br>[PLEASE BE AWARE THERES ALOT OF PHOTOS AND YOU MUGHT HAVE TO ZOOM OUT TO SEE THEM. JUST PINCH , AND ZOOM OUT]</p></div></div>
+
+    <div class="spotify-song" id="spotify-song">
+        <div class="sony-monkey"><img data-src="../monkey_bg.webp" class="lazy"></div>
+        <h1 id="SOTD">Song Of The Day</h1>
+        <iframe id="THESONG" style="border-radius:12px" src="https://open.spotify.com/embed/track/4U45aEWtQhrm8A5mxPaFZ7?utm_source=generator" width="100%" height="100%" frameborder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    </div>
+    <div class="gallery" id="gallery">
+          <a><i id="slideRight" class="fa fa-chevron-right"></i></a>
+          <div class="main-photo" id="main-photoid">
+                <img id="slidePic1" class="carowheel" src="../days/24August24/Pics/image.jpg">
+                <img id="slidePic2" class="carowheel" src="../days/24August24/Pics/IMG_1556.jpeg">
+                <img id="slidePic3" class="carowheel" src="../days/24August24/Pics/IMG_1561.jpeg">
+                <img id="slidePic4" class="carowheel" src="../days/24August24/Pics/IMG_1564.jpeg">
+                <img id="slidePic5" class="carowheel" src="../days/24August24/Pics/IMG_1568.jpeg">
+                <img id="slidePic6" class="carowheel" src="../days/24August24/Pics/IMG_1569.mov">
+                <img id="slidePic7" class="carowheel" src="../days/24August24/Pics/IMG_1571.jpeg">
+                <img id="slidePic8" class="carowheel" src="../days/24August24/Pics/IMG_1580.jpeg">
+                <img id="slidePic9" class="carowheel" src="../days/24August24/Pics/IMG_1588.jpeg">
+                <em id="the-main-caption"></em>
+                <script>photo_up(`../days/24August24/Pics/image.jpg`, `GOD BLESS NEW YORK !!! 🗽🗽🗽🗽`, `1`, `9`)</script>
+          </div>
+          <a><i id="slideLeft" class="fa fa-chevron-left"></i></a>
+          <div class="slideNumberDots">
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/24August24/Pics/image.jpg`, `GOD BLESS NEW YORK !!! 🗽🗽🗽🗽`, `1`, `9`)" id="slideDot1" data-slide="1" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/24August24/Pics/IMG_1556.jpeg`, `This cool photo of Chrysler and grand central`, `2`, `9`)" id="slideDot2" data-slide="2" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/24August24/Pics/IMG_1561.jpeg`, `The only photo I can show from my social justice piece`, `3`, `9`)" id="slideDot3" data-slide="3" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/24August24/Pics/IMG_1564.jpeg`, `Solid lunch`, `4`, `9`)" id="slideDot4" data-slide="4" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/24August24/Pics/IMG_1568.jpeg`, `Finally got a photo of St Patrick’s Cathedral`, `5`, `9`)" id="slideDot5" data-slide="5" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/24August24/Pics/IMG_1569.mov`, `[VIDEO] him dancing enthusiastically in moving traffic. Everybody loves it`, `6`, `9`)" id="slideDot6" data-slide="6" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/24August24/Pics/IMG_1571.jpeg`, `This guy when I saw him at like 3 o clock just laughed and goofed thought he was some weird guy which New York is full of and went about my day`, `7`, `9`)" id="slideDot7" data-slide="7" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/24August24/Pics/IMG_1580.jpeg`, `The photo, free of charge`, `8`, `9`)" id="slideDot8" data-slide="8" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/24August24/Pics/IMG_1588.jpeg`, `Rockefeller castle or all seeing eye more like`, `9`, `9`)" id="slideDot9" data-slide="9" class="slideDot"></a></div>
+          </div>
+        </div>
+    <div class="comments">
+            <div class="comment-box" autocomplete="off">
+              <form id="theForm" name="theForm" onsubmit="return false;">
+                <div class="top-submits">
+                  <input class="username" autocomplete="off" placeholder="Username *Optional*" type="text" id="uname" name="uname" disabled><br>
+                  <input class="submit-button" type="submit" value="Static Demo" disabled><div class="loading-div" id="loading-comment"></div>
+                </div>
+                <input class="comment-text" autocomplete="off" placeholder="Comments are read-only on the static GitHub Pages demo" type="text" id="comment" name="comment" disabled>
+              </form>
+            </div>
+            <div id="horizontal-bar"></div>
+            <div class="text-comments" id="comments-id">
+                <div class="the-comments"><em class="username-text">Gran</em><p class="comment-text">Oh Stefan I can hardly believe that you took your shirt off and got up on the stage to support topless woman! You really make the most of every adventure that comes your way. Good on you.  The helicopters all together must have been an amazing, noisy sight. love you. Take care xxx</p></div>
+                <div class="the-comments"><em class="username-text">Mum</em><p class="comment-text">New York City is putting on her best show to leave some very memorable moments ha! As you say, the Weekends will bring out another sector of the Community to March, Preach and generally get bystanders attention for there particular cause or belief. Wouldn&amp;#039;t expect anything less ha! Maybe its a city you will come back to in times to come. Love ya heaps xxx</p></div>
+                <div class="the-comments"><em class="username-text">Dad</em><p class="comment-text">Great blog, G - you are certainly making the most of your time in NYC. Sounds like you had a good chat with Mum :). Look forward to hearing of your next plans xx</p></div>
+            </div>
+        </div>
+</body>
+</html>

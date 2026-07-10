@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../styles.css">
+    <script src="../script.js"></script>
+    <link rel="icon" href="../icon.png" type="image/icon type">
+    <script src="https://code.jquery.com/jquery-3.5.1.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400..900&display=swap" rel="stylesheet">
+    <title>Blog - 8th August '24</title>
+</head>
+<body id="body">
+    <iframe name="votar" id="votar" style="display:none;"></iframe>
+    <div class="nav">
+        <a id="home-button" href="../index.html"><img src="../home.png"/><p>Home</p></a>
+        <a id="blog-button" class="active-nav" href="../blog/17September24.html"><img src="../blog.png"/><p>Blog</p></a>
+        <a id="tracker-button" href="../tracker.html"><img src="../map.png"/><p>Tracker</p></a>
+        <a id="photos-button" href="../gallery.html"><img src="../gallery.png"/><p>Gallery</p></a>
+    </div>
+
+    <div class="banner">
+        <a class="arrow left" href="07August24.html">&lt;</a>
+        <p id="thtitle">8th August '24</p>
+        <a class="arrow right" href="09August24.html">&gt;</a>
+    </div>
+
+    
+    <div class="image-container">
+        <picture><source media="(min-width:700px)" srcset="../travelling_1.webp"><img src="../travelling_2.webp" onload="this.style.opacity=1"></picture><div class="overlay-text">Type of Day: <div class="bold-overlay">Travelling</div></div>
+    </div>
+
+    
+    
+    
+
+    <div class="googlemaps" id="googlemaps">
+        <div id="map"></div>
+        <div id="capture"></div>
+        <script>
+          var r = 3807;
+          var src = new URL("../days/08August24/KML/ut4.kml?dummy=" + r, window.location.href).href;
+          function initMap() {
+            map = new google.maps.Map(document.getElementById("map"), {center: new google.maps.LatLng(0, 0), zoom: 1.2, mapTypeId: "satellite", gestureHandling: "greedy"});
+            var kmlLayer = new google.maps.KmlLayer(src, {preserveViewport: false, map: map});
+            kmlLayer.addListener("click", function(event) {
+              document.getElementById("capture").innerHTML = event.featureData.infoWindowHtml;
+            });
+          }
+        </script>
+        <script async src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDhUSS2wtUxN2lk8LuIAjSFVY9LRkQxGP8&callback=initMap"></script>
+    </div>
+    <div class="" style="display:flex;flex-direction:column;">
+      <div class="dropdown" id="dropdown">
+        <button class="dropbtn">Stats...</button>
+        <div class="dropdown-content">
+          <em>Distance Covered:</em>
+          <h1 id="distance">N/A</h1>
+          <script>GetDisNow(`<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+
+	<name>Untitled</name>
+	<gx:CascadingStyle kml:id="__managed_style_28C496A5E130FEADB848">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/rpc/cc/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>6</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_1CE200268630FEADB848">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/rpc/cc/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_012AE4302530FEADB848">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_1CE200268630FEADB848</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_28C496A5E130FEADB848</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Placemark id="0D39F2426430FEADB848">
+		<name>My Travels</name>
+		<LookAt>
+			<longitude>-115.301349747487</longitude>
+			<latitude>35.89454985298291</latitude>
+			<altitude>1206.445023566399</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>256237.9390188307</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_012AE4302530FEADB848</styleUrl>
+		<LineString>
+			<coordinates>-102.1854359005598,43.83954436522335,0 -102.1751098149476,43.82204877682386,0 -102.1752020158825,43.82200502328931,0 -102.1751047858057,43.82205619480842,0 -102.1752057877389,43.82194517650066,0 -102.1749834996668,43.82192652676611,0 -102.1748725232688,43.82195821036009,0 -101.5329227239732,43.83801078384153,0 -101.4178894049133,43.85169058359068,0 -97.06184201882878,43.62771384887735,0 -96.96604650476665,43.60906377904453,0 -96.85779958972414,43.60845382795074,0 -96.77145374947858,43.59509504404254,0 -96.78106698292039,43.51654964167582,0 -96.77497624428642,43.5157591570574,0 -96.77498212625675,43.51578335189416,0 -96.77480634310913,43.51539010186075,0 -96.77485445523334,43.51573568772852,0 -96.7710009132108,43.57750814672379,0 -96.71282302537665,43.60555215097115,0 -96.60521720925274,43.60918621300875,0 -96.49940184529262,43.60854695668654,0 -96.46259419556985,43.60798109874,0 -95.68496195608348,43.63778742965649,0 -95.5899506865223,43.63783403487089,0 -95.44563719291271,43.63784179212125,0 -95.32441279859778,43.63679601814936,0 -95.19984313295707,43.63812232859772,0 -95.07752499516441,43.63741914254869,0 -94.95695934051888,43.64629797126019,0 -94.83624732390679,43.65283959875723,0 -94.71862554862926,43.66678910319863,0 -94.27104277970015,43.6661044445263,0 -94.14915865842192,43.66609789442406,0 -94.04555157366451,43.65167809202098,0 -93.93724801048472,43.65232994682619,0 -93.83631069938221,43.65208012694506,0 -93.73574901944599,43.65584556422068,0 -93.62974225230244,43.66537069950136,0 -93.52178905229438,43.66584432446183,0 -93.43081372990896,43.68062055338193,0 </coordinates>
+		</LineString>
+	</Placemark>
+
+    
+</Document>
+</kml>
+`)</script>
+        </div>
+      </div>
+    </div>
+
+    <div class="desc-box" id="desc-box"><div class="description" id="youseeabadmutha"><p>Well that’s the most distance I’ve ever driven in a day, in my life that’s for sure!!!<br><br>“Wall” South Dakota through to “Albert Lea” Minnesota. <br><br>I have driven the entirety of South Dakota longways, and will get close to driving from one side of Minnesota to the other aswell. I am a machine!<br><br><br>The day started out by me visiting that national park I really wanted to see which was called Badlands national park. Funnily enough the native Indians and French fur trappers both decided that place would be called the badlands in there native languages lol. I thought the place was anything but! I thought it was awesome!!!<br><br>So to describe it, normally you get to see places that look otherworldly and go ooh ahhh nice.  This one?? And I cannot express how American this is. You can just walk all over it!!! And it is the most incredible thing it is like the most exhilarating thing climbing over these rocks it’s just you’ll have to look at the photos it’s phenomenal. I’ve seen a million places say they look like the moon. But this one really does and REALLY FEELS like it because you can clamber into canyons as tall as your shoulders but like they’re just little things it’s just unreal I really hope the photos do it justice lol<br><br>Well anyway I started my way out driving across the bread basket of America, rolling amber waves of grain! Beautiful.  That came to a close near Sioux falls as I drove into Minnesota everything became more green and now I’m just in like. Featureless plain Minnesota big yea.<br><br>It’s super weird I never once in my planning or on this trip thought I’d be in Minnesota. Like if I looked at a map I’d be like oh yes the drive takes me through Minnesota. But I just hadn’t clocked it and the thought of me being in Minnesota had littersky never crossed my mind. And then bam I’m driving and suddenly welcome to Minnesota lmao like so weird it’s a strange feeling.<br><br>The driving today was alright I really like the cool radio characters I find in rural SD, sturgis timing was crazy tho. A motorbike rally i had even heard about it attracts 700,000 people and it was happening the past couple days lol. So I’ve been driving with soooooooo many motorbikes on the road unlike anything amount of motorbikes so just being careful n stuff yk.<br><br>Half way to Chicago, I drove like legit 7 or 8 hours today I think. Crushed it out cause I’m a beast, easilyyy a travel day haha that’s for sure, I bet my trackers looking good tho!</p></div></div>
+
+    <div class="spotify-song" id="spotify-song">
+        <div class="sony-monkey"><img data-src="../monkey_bg.webp" class="lazy"></div>
+        <h1 id="SOTD">Song Of The Day</h1>
+        <iframe id="THESONG" style="border-radius:12px" src="https://open.spotify.com/embed/track/6ye1gCJRZprvDu0Faga0W0?utm_source=generator" width="100%" height="100%" frameborder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    </div>
+    <div class="gallery" id="gallery">
+          <a><i id="slideRight" class="fa fa-chevron-right"></i></a>
+          <div class="main-photo" id="main-photoid">
+                <img id="slidePic1" class="carowheel" src="../days/08August24/Pics/IMG_0881.jpeg">
+                <img id="slidePic2" class="carowheel" src="../days/08August24/Pics/IMG_0882.jpeg">
+                <img id="slidePic3" class="carowheel" src="../days/08August24/Pics/IMG_0885.jpeg">
+                <img id="slidePic4" class="carowheel" src="../days/08August24/Pics/IMG_0888.jpeg">
+                <img id="slidePic5" class="carowheel" src="../days/08August24/Pics/IMG_0889.png">
+                <img id="slidePic6" class="carowheel" src="../days/08August24/Pics/IMG_0895.jpeg">
+                <img id="slidePic7" class="carowheel" src="../days/08August24/Pics/IMG_0897.jpeg">
+                <img id="slidePic8" class="carowheel" src="../days/08August24/Pics/IMG_0900.jpeg">
+                <img id="slidePic9" class="carowheel" src="../days/08August24/Pics/IMG_0910.jpeg">
+                <em id="the-main-caption"></em>
+                <script>photo_up(`../days/08August24/Pics/IMG_0881.jpeg`, `Starts out with this cool boardwalk and you think oh yea this is pretty standard.`, `1`, `9`)</script>
+          </div>
+          <a><i id="slideLeft" class="fa fa-chevron-left"></i></a>
+          <div class="slideNumberDots">
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/08August24/Pics/IMG_0881.jpeg`, `Starts out with this cool boardwalk and you think oh yea this is pretty standard.`, `1`, `9`)" id="slideDot1" data-slide="1" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/08August24/Pics/IMG_0882.jpeg`, `And then suddenly boom total free roam! That’s my foot at the bottom of the picture on the edge of that small crack thing but I could of just climbed down into it and gone for an explore haha`, `2`, `9`)" id="slideDot2" data-slide="2" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/08August24/Pics/IMG_0885.jpeg`, `And you in this massive enclosed wide open area by this kinda strange wall that goes all the way around on the side of the road so you can’t see any infrastructure lol. I could have easily spent all day exploring here. Easily`, `3`, `9`)" id="slideDot3" data-slide="3" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/08August24/Pics/IMG_0888.jpeg`, `I walked from that boardwalk to where I am in the photo just through those cool shoulder height cracks and stuff bwhah`, `4`, `9`)" id="slideDot4" data-slide="4" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/08August24/Pics/IMG_0889.png`, `Starting off strong`, `5`, `9`)" id="slideDot5" data-slide="5" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/08August24/Pics/IMG_0895.jpeg`, `My first ever sub $3 gas gallon!!! It can keep this up!!`, `6`, `9`)" id="slideDot6" data-slide="6" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/08August24/Pics/IMG_0897.jpeg`, `Crushing it!`, `7`, `9`)" id="slideDot7" data-slide="7" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/08August24/Pics/IMG_0900.jpeg`, `It is so funny I never thought I’d be here lol`, `8`, `9`)" id="slideDot8" data-slide="8" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/08August24/Pics/IMG_0910.jpeg`, `Mid west sunset, my first!`, `9`, `9`)" id="slideDot9" data-slide="9" class="slideDot"></a></div>
+          </div>
+        </div>
+    <div class="comments">
+            <div class="comment-box" autocomplete="off">
+              <form id="theForm" name="theForm" onsubmit="return false;">
+                <div class="top-submits">
+                  <input class="username" autocomplete="off" placeholder="Username *Optional*" type="text" id="uname" name="uname" disabled><br>
+                  <input class="submit-button" type="submit" value="Static Demo" disabled><div class="loading-div" id="loading-comment"></div>
+                </div>
+                <input class="comment-text" autocomplete="off" placeholder="Comments are read-only on the static GitHub Pages demo" type="text" id="comment" name="comment" disabled>
+              </form>
+            </div>
+            <div id="horizontal-bar"></div>
+            <div class="text-comments" id="comments-id">
+                <div class="the-comments"><em class="username-text">Mum</em><p class="comment-text">You hav covered a lot of ground today - well done xx</p></div>
+            </div>
+        </div>
+</body>
+</html>

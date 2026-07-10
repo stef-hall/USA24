@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../styles.css">
+    <script src="../script.js"></script>
+    <link rel="icon" href="../icon.png" type="image/icon type">
+    <script src="https://code.jquery.com/jquery-3.5.1.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400..900&display=swap" rel="stylesheet">
+    <title>Blog - 19th July '24</title>
+</head>
+<body id="body">
+    <iframe name="votar" id="votar" style="display:none;"></iframe>
+    <div class="nav">
+        <a id="home-button" href="../index.html"><img src="../home.png"/><p>Home</p></a>
+        <a id="blog-button" class="active-nav" href="../blog/17September24.html"><img src="../blog.png"/><p>Blog</p></a>
+        <a id="tracker-button" href="../tracker.html"><img src="../map.png"/><p>Tracker</p></a>
+        <a id="photos-button" href="../gallery.html"><img src="../gallery.png"/><p>Gallery</p></a>
+    </div>
+
+    <div class="banner">
+        <a class="arrow left" href="18July24.html">&lt;</a>
+        <p id="thtitle">19th July '24</p>
+        <a class="arrow right" href="20July24.html">&gt;</a>
+    </div>
+
+    
+    <div class="image-container">
+        <picture><source media="(min-width:700px)" srcset="../exploring_3.webp"><img src="../exploring_2.webp" onload="this.style.opacity=1"></picture><div class="overlay-text">Type of Day: <div class="bold-overlay">Exploring</div></div>
+    </div>
+
+    
+    
+    
+
+    <div class="googlemaps" id="googlemaps">
+        <div id="map"></div>
+        <div id="capture"></div>
+        <script>
+          var r = 2681;
+          var src = new URL("../days/19July24/KML/ut4.kml?dummy=" + r, window.location.href).href;
+          function initMap() {
+            map = new google.maps.Map(document.getElementById("map"), {center: new google.maps.LatLng(0, 0), zoom: 1.2, mapTypeId: "satellite", gestureHandling: "greedy"});
+            var kmlLayer = new google.maps.KmlLayer(src, {preserveViewport: false, map: map});
+            kmlLayer.addListener("click", function(event) {
+              document.getElementById("capture").innerHTML = event.featureData.infoWindowHtml;
+            });
+          }
+        </script>
+        <script async src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDhUSS2wtUxN2lk8LuIAjSFVY9LRkQxGP8&callback=initMap"></script>
+    </div>
+    <div class="" style="display:flex;flex-direction:column;">
+      <div class="dropdown" id="dropdown">
+        <button class="dropbtn">Stats...</button>
+        <div class="dropdown-content">
+          <em>Distance Covered:</em>
+          <h1 id="distance">N/A</h1>
+          <script>GetDisNow(`<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+
+	<name>Untitled</name>
+	<gx:CascadingStyle kml:id="__managed_style_28C496A5E130FEADB848">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/rpc/cc/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>6</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_1CE200268630FEADB848">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/rpc/cc/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_012AE4302530FEADB848">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_1CE200268630FEADB848</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_28C496A5E130FEADB848</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Placemark id="0D39F2426430FEADB848">
+		<name>My Travels</name>
+		<LookAt>
+			<longitude>-115.301349747487</longitude>
+			<latitude>35.89454985298291</latitude>
+			<altitude>1206.445023566399</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>256237.9390188307</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_012AE4302530FEADB848</styleUrl>
+		<LineString>
+			<coordinates>-112.294064320154,33.46067724034913,0 -112.1057161484272,33.46206715047858,0 -112.1215261939076,33.47967963591459,0 -112.0717708974595,33.45792973610873,0 -112.135993202643,33.44630261242048,0 -112.1335631486514,33.43320264512801,0 -112.190380909977,33.43623344285928,0 -112.1854270673086,33.46460808298665,0 -112.1676449033127,33.46334383651867,0 -112.1689342506147,33.48290253541148,0 -112.1700597349812,33.49461288331236,0 -112.2087233598527,33.49251148965131,0 
+</coordinates>
+		</LineString>
+	</Placemark>
+
+    
+</Document>
+</kml>
+`)</script>
+        </div>
+      </div>
+    </div>
+
+    <div class="desc-box" id="desc-box"><div class="description" id="youseeabadmutha"><p>Ok well off the bat I’m just going to address all yours guys awesome comments that I appreciate a lot, and kinda summarise the point I’m at atm just so we are all on the same page:<br><br><br>This is my situation. To get into any account of mine. You name it, WhatsApp instagram, my emails, Facebook you name anything in the world, I need to receive one text message an actual SMS with a six digit number on it per account. This is because I have 2 factor authentication activated on every conceivable important login.<br><br>My issue is sadly not, that I do not have data, or internet or wifi, to install or access these apps. I have literally every single one downloaded on this new phone already. It’s that when I go to login to any important ones, and they send a verification code. I do not have cell reception to receive the verification text.<br>I cannot receive texts on the emergency SOS cell reception. And I do not have any reception at all currently. it’s not that I have five bars but can’t send a text. I have zero bars sitting in the middle of Phoenix Arizona. <br><br>Therefore I cannot even call sparks help line, or insurances help line. Or anything.<br><br>That is my issue currently :/ an E-sim will help me get wifi while I’m out and about which I still have my Airallo one so I’m sorted in that department. And if I try and buy texts on an E-sim, it puts it onto that E-sims number. And I need to receive these texts on my own, personal phone number, that’s linked to all of these accounts I need.<br><br><br><br>I really appreciate you guys commenting and giving my ideas and helping me out I can’t believe you guys are all kinda thinking of me and helping me out so much I really appreciate it, love you guys tonnes :)<br><br><br>Update on Phoenix: wow good lord it’s hot lol, I couldn’t sleep till 2am last night because that’s when it finally dropped below 40! I’ve been covered head to toe in sweat every second I’ve been in Phoenix so far, and so ive just enjoyed my first planet fitness shower and massage chair. I’m definitely in the desert now 🌵<br><br><br><br><br>Oh and to further elaborate a confusing point. I bought my roaming pack in San Diego and it said pending all day and never worked. Then I drove to Phoenix and came very very close to the Mexican border just while driving on the highway. <br>Now at the time I thought everything Started working and we were on the up, so when I noticed I had cell reception I called and texted muma immediately.<br><br>In the moment, I thought I was on a USA cell service. But as I later pieced together, I actually called mum on an exclusively MEXICAN cell service.<br><br>This raises two possibilities routes that caused this. <br>One: the millisecond, out of the 7 hours I was waiting for that pack to kick in that it finally did. it one in a million, had stronger mexican cell reception than American and it activated its self in Mexico. Purely out of terrible timing and total misfortune. which fits the theme so fsr lol<br><br>Secondly: There is a much broader issue. And something to do with specifically America just does not line up with my phone. I spent 6 hours in San Diego with a pack that said it was waiting to activate. However it only activated once it got close to Mexico. This behaviour feels like all these USA networks are invisible to my something (roaming pack? Phone? Sim? Other?) and that the flash of Mexican cell coverage I had was actually the first country my roaming pack thought it recognised I was in, almost like America didn’t exist to it.<br><br><br><br>Oh and Bub and fi love the usernames haha. You guys are such legends lmao missing ya both.<br>Also I can’t remember who commented it was prolly mum or D but if this website and like a comment system I second thoughtly put together didn’t exist. You guys wouldn’t have heard from me since like the morning of the 15th lol mum would probably be in the country looking for me! I never expected us to use it this much or that it was going to be one day the only way for me to tell you guys I’m alive lol<br><br><br>So currently my situation is. The goal: receive like 3 texts. Things I have: a working phone, a working SIM card in that phone, and texts and calls bought internationally for that working SIM card in the working phone. Result/Status: Impossibile it’s impossible to receive 3 texts with a working plan on a working sim in a working phone it’s just impossible.<br><br>I am literally just blowing away my trip every second is running down a million different rabbit holes to achieve like the easiest thing in the whole galaxy<br><br><br><br><br>just waited like two days to get in contact with a spark rep because i cannot call the help desk. anddd what are the fruits of my labour? i litteraly get told to turn it on and off. then about 5 things i did 24 hours ago. then told he couldnt help me. i am coming back to new zealand and changing providers. why is it the one time i have a technological mistake (blowing up a phone) i have to deal with the most tech adverse services and represenatives on the entire planet?? <br><br>Oh I totally didn’t mention but the other day when I did actually have reception which is half of the pie I tried to do these verification codes but guess what bwhaha. I didn’t have wifi in remote Sonoran desert gas station!! And now!! My Wi-Fi cup overfloweth, and no reception!</p></div></div>
+
+    
+    <div class="gallery" id="gallery">
+          <a><i id="slideRight" class="fa fa-chevron-right"></i></a>
+          <div class="main-photo" id="main-photoid">
+                <img id="slidePic1" class="carowheel" src="../days/19July24/Pics/image.jpg">
+                <img id="slidePic2" class="carowheel" src="../days/19July24/Pics/IMG_0030.jpeg">
+                <img id="slidePic3" class="carowheel" src="../days/19July24/Pics/IMG_0033.jpeg">
+                <img id="slidePic4" class="carowheel" src="../days/19July24/Pics/IMG_0036.jpeg">
+                <em id="the-main-caption"></em>
+                <script>photo_up(`../days/19July24/Pics/image.jpg`, `Me still pissed off, in a planet fitness, refusing to give up`, `1`, `4`)</script>
+          </div>
+          <a><i id="slideLeft" class="fa fa-chevron-left"></i></a>
+          <div class="slideNumberDots">
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/19July24/Pics/image.jpg`, `Me still pissed off, in a planet fitness, refusing to give up`, `1`, `4`)" id="slideDot1" data-slide="1" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/19July24/Pics/IMG_0030.jpeg`, `Arizona cardinals suck. Also shopping in target I love target I hate Walmart so bad it’s the worst ever but target is good`, `2`, `4`)" id="slideDot2" data-slide="2" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/19July24/Pics/IMG_0033.jpeg`, `This is my Spark knight in shining armour. What on earth am i looking at!`, `3`, `4`)" id="slideDot3" data-slide="3" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/19July24/Pics/IMG_0036.jpeg`, `Piece of very difficult cake Shaq. Very, difficult cake…`, `4`, `4`)" id="slideDot4" data-slide="4" class="slideDot"></a></div>
+          </div>
+        </div>
+    <div class="comments">
+            <div class="comment-box" autocomplete="off">
+              <form id="theForm" name="theForm" onsubmit="return false;">
+                <div class="top-submits">
+                  <input class="username" autocomplete="off" placeholder="Username *Optional*" type="text" id="uname" name="uname" disabled><br>
+                  <input class="submit-button" type="submit" value="Static Demo" disabled><div class="loading-div" id="loading-comment"></div>
+                </div>
+                <input class="comment-text" autocomplete="off" placeholder="Comments are read-only on the static GitHub Pages demo" type="text" id="comment" name="comment" disabled>
+              </form>
+            </div>
+            <div id="horizontal-bar"></div>
+            <div class="text-comments" id="comments-id">
+                <div class="the-comments"><em class="username-text">Dad</em><p class="comment-text">Thanks for the update, not good to hear per se but good to hear from you. I have no technological advice at this time unfortunately, other than can you go to an Apple store &amp;amp; see if they can help or explain (eg the settings things B noted?, &amp;amp; it seems you have nothing to lose). Love you lots, wishing you good energy to continue to try &amp;amp; get it sorted. Keep us posted xx </p></div>
+                <div class="the-comments"><em class="username-text">B(ack again)</em><p class="comment-text">Yo, that is such a weird problem. There’s really only two or three things I can think of that might be doing it. First, did you definitely buy a USA pack? Except you don’t have reception so probably not that hey. Second, can you manually make it connect to a mobile network? Switching it off automatic in the settings and forcing it onto one? Is it even seeing any? Thirdly, is the phone like geo locked to Mexico for some stupid reason? Would a factory reset help without ruining your vibe and/or electric boogaloo trip 2 to an Apple Store? Idk. Thirdly, I know with Alex to get a roaming pack working we had to go into settings and Settings → Mobile Data → Mobile Data Options → Data Roaming turn on. I’m just throwing at the wall and hoping something sticks. Final thought would be getting someone on the phone to spark, but if you don’t have reception, ofc you can’t do that yourself - pain. Maybe brief mum? 😭😂</p></div>
+                <div class="the-comments"><em class="username-text">Washa</em><p class="comment-text">Hey Stef, very sorry to read about your predicament, and equally sorry to be late to the tech support party. I had kept getting the blog for the 15th and never thought to try clicking to the next day manually (doesn&amp;#039;t say much for any tech support I might offer does it?)</p></div>
+                <div class="the-comments"><em class="username-text">Washa</em><p class="comment-text">I have spoken with Steve this morning and he says you have a laptop at home. I am wondering if it is a trusted device for your Apple ID? if so then maybe it could be used to do the apple authentication needed on your new phone?</p></div>
+                <div class="the-comments"><em class="username-text">Washa</em><p class="comment-text">You mentioned that your cars bluetooth was aware of your old phone, if your old phone has some charge left, or can still be charged, then could you connect to your old phone via bluetooth, I am guessing even if you could you probably would need to interact with the old phone in some way so this idea might be worth a Quick Look, but dont get too excited about it</p></div>
+                <div class="the-comments"><em class="username-text">Washa</em><p class="comment-text">have you read this apple help file... https://support.apple.com/en-us/118574</p></div>
+                <div class="the-comments"><em class="username-text">Washa</em><p class="comment-text">Could you temporarily create a new Google account and then at least that way you could talk to your folks via Google Meet which might be a nice thing to do</p></div>
+                <div class="the-comments"><em class="username-text">mum</em><p class="comment-text">Thanks for the updates really appreciate it. Did you send me a text message earlier this morning using the following number +1 458 291 9140, if so can we contact you on this new number??</p></div>
+                <div class="the-comments"><em class="username-text">Washa</em><p class="comment-text">I should have started with this, but what a bugger of a situation to find yourself in. Sending big hugs and best wishes, wondering if this will one day be the basis for a best seller and a hit movie... Tech Refugee</p></div>
+                <div class="the-comments"><em class="username-text">Washa</em><p class="comment-text">suggestion for song of the day... https://www.youtube.com/watch?v=6mkHdnyr2RU</p></div>
+                <div class="the-comments"><em class="username-text">Fi (but in a potentially mexican accent) </em><p class="comment-text">So if I have understood this correctly (which I probably don&amp;#039;t) but you&amp;#039;ve got data from the e-sim and just need to get coms from mexico yeah? So if I&amp;#039;m correct in those, then surely just boogie on back to mexico, get the 2FA texts, sort all that out and then badda bing badda boom don&amp;#039;t need cell reception anymore and you&amp;#039;ve got everything sorted cos it&amp;#039;ll all run happily off data yeah? </p></div>
+            </div>
+        </div>
+</body>
+</html>

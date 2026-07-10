@@ -1,0 +1,1571 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+
+
+    <name>KmlFile</name>
+    <Style id="west_campus_style">
+      <IconStyle><Icon><href>https://www.iconshock.com/image/RealVista/General/delete/</href></Icon></IconStyle>
+      <BalloonStyle><text>$[video]</text></BalloonStyle>
+    </Style><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100000040" height="100000040" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7302764733979,-44.99210891404304,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100000140" height="100000140" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7303256131507,-44.99211886251656,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100000240" height="100000240" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7304535901412,-44.992136955154,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100000340" height="100000340" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7305322775678,-44.99214351641016,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100000440" height="100000440" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7306114051347,-44.99213351296982,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100000540" height="100000540" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7306114051347,-44.99213351296982,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100000640" height="100000640" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.730788140982,-44.99212961376249,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100000740" height="100000740" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7309616356099,-44.99213059779865,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100000840" height="100000840" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7309616356099,-44.99213059779865,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100000940" height="100000940" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7312121167735,-44.99217036005011,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100001040" height="100001040" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7312630488733,-44.9921732532638,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100001140" height="100001140" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7312630488733,-44.9921732532638,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100001240" height="100001240" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7312630488733,-44.9921732532638,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100001340" height="100001340" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7315913078306,-44.99233540850062,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100001440" height="100001440" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7316217646381,-44.99229250277322,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100001540" height="100001540" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7336861632216,-44.99186061741455,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100001640" height="100001640" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7337575229382,-44.99184126474157,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100001740" height="100001740" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7356810487793,-44.990306700472,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100001840" height="100001840" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.735709100668,-44.99026937009472,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100001940" height="100001940" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7362412806318,-44.98814826013373,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100002040" height="100002040" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.736341545932,-44.98799806586172,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100002140" height="100002140" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7364283843523,-44.98792456280943,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100002240" height="100002240" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7364550424903,-44.98788250972122,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100002340" height="100002340" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7365187247163,-44.98779377684032,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100002440" height="100002440" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7365481151506,-44.9877467741732,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100002540" height="100002540" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7365830274053,-44.98764349403051,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100002640" height="100002640" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7366025168553,-44.98761405507522,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100002740" height="100002740" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.736624034601,-44.98756671833269,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100002840" height="100002840" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7366519036221,-44.98750805844021,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100002940" height="100002940" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7368136075324,-44.98737174255696,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100003040" height="100003040" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7369505174964,-44.98728938488248,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100003140" height="100003140" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7370318512272,-44.98722557273805,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100003240" height="100003240" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7379884909209,-44.98653739175372,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100003340" height="100003340" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7380588724504,-44.9865361296552,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100003440" height="100003440" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7381253122333,-44.98650077779033,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100003540" height="100003540" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7381883650782,-44.98645837572391,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100003640" height="100003640" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7382576055896,-44.98642363691045,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100003740" height="100003740" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7383175140495,-44.98639217727177,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100003840" height="100003840" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7383946326526,-44.98635486918125,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100003940" height="100003940" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7384615911963,-44.9863430291261,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100004040" height="100004040" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7385421520306,-44.98630945417231,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100004140" height="100004140" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7386767776397,-44.98625997238972,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100004240" height="100004240" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7387560090233,-44.98622362864428,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100004340" height="100004340" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7388366302012,-44.98619750968151,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100004440" height="100004440" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7389005920143,-44.98617493715194,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100004540" height="100004540" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7389706248713,-44.98614867877085,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100004640" height="100004640" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7389706248713,-44.98614867877085,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100004740" height="100004740" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7391892330682,-44.98606336335092,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100004840" height="100004840" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7404327285457,-44.98558248395425,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100004940" height="100004940" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7404354804389,-44.98555884588698,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100005040" height="100005040" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7403919053281,-44.98545889336734,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100005140" height="100005140" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7403599754874,-44.9854071723847,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100005240" height="100005240" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7402967016085,-44.98535957092138,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100005340" height="100005340" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7402266318675,-44.98530279972089,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100005440" height="100005440" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7401456389553,-44.98523968671927,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100005540" height="100005540" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7401031988323,-44.98518397687054,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100005640" height="100005640" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7400367019348,-44.98513817732442,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100005740" height="100005740" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7399650325239,-44.98509311033011,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100005840" height="100005840" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7398857659293,-44.98506505580816,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100005940" height="100005940" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7397775945242,-44.98503335168823,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100006040" height="100006040" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7396847979031,-44.9850221502908,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100006140" height="100006140" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7395926143018,-44.98500809603377,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100006240" height="100006240" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7395016534974,-44.98500653414849,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100006340" height="100006340" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7391778244911,-44.98486979142331,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100006440" height="100006440" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7390937766345,-44.98484351096953,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100006540" height="100006540" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7389881108841,-44.98480558939896,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100006640" height="100006640" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.738896595071,-44.98477951140072,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100006740" height="100006740" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7386213096881,-44.98473174569441,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100006840" height="100006840" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7385380992916,-44.98470049761615,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100006940" height="100006940" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7384341041404,-44.98467139639385,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100007040" height="100007040" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7383518527498,-44.98464094855689,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100007140" height="100007140" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7382710467836,-44.98461117678118,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100007240" height="100007240" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7381940931687,-44.98457695778846,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100007340" height="100007340" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.738035292704,-44.98448341908293,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100007440" height="100007440" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7379608751766,-44.98444262696967,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100007540" height="100007540" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7378691127207,-44.98441850649487,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100007640" height="100007640" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.737797883338,-44.98437495440905,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100007740" height="100007740" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7377675278479,-44.98431515585388,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100007840" height="100007840" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7374872548535,-44.98417276625693,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100007940" height="100007940" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7374795832237,-44.98411707175842,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100008040" height="100008040" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7374879544372,-44.98405844891684,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100008140" height="100008140" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7374949670756,-44.98398155509524,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100008240" height="100008240" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7374929698484,-44.98391792298662,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100008340" height="100008340" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7375004944937,-44.98385351479239,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100008440" height="100008440" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7374960624814,-44.98378493418327,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100008540" height="100008540" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7375039429352,-44.98371701871213,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100008640" height="100008640" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7374945677007,-44.98363116195026,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100008740" height="100008740" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7374869791784,-44.98356422843354,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100008840" height="100008840" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7374809249902,-44.98349712259566,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100008940" height="100008940" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7374824137372,-44.98342876676471,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100009040" height="100009040" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7374836191973,-44.98334069020817,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100009140" height="100009140" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.737487720517,-44.98327337499427,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100009240" height="100009240" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7374928452566,-44.98320810405131,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100009340" height="100009340" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7374988670967,-44.98309852384048,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100009440" height="100009440" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7375149140604,-44.98302631172622,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100009540" height="100009540" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7375120568657,-44.98298983237809,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100009640" height="100009640" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7375367620171,-44.98296851765878,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100009740" height="100009740" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7375500155074,-44.98293537369884,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100009840" height="100009840" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7375965027066,-44.98289339746677,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100009940" height="100009940" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7376221166788,-44.98285630534539,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100010040" height="100010040" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7376386165558,-44.98282638137052,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100010140" height="100010140" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7376577163937,-44.98282182305414,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100010240" height="100010240" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7376648301063,-44.98281668616657,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100010340" height="100010340" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7376677230209,-44.98282579438656,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100010440" height="100010440" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7376671551895,-44.98282536579562,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100010540" height="100010540" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7376697858272,-44.98282835946839,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100010640" height="100010640" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7376573147955,-44.98282961565032,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100010740" height="100010740" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.737651419659,-44.98283436714397,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100010840" height="100010840" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7376478006781,-44.98282282837816,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100010940" height="100010940" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7376670094161,-44.98283317050421,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100011040" height="100011040" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7376647746391,-44.98283739513068,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100011140" height="100011140" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7376658495125,-44.98283383130958,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100011240" height="100011240" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.73766557843,-44.98282279553395,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100011340" height="100011340" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7376645124734,-44.98282237638603,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100011440" height="100011440" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7376625015513,-44.98283152567754,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100011540" height="100011540" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.737651996183,-44.98283522897849,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100011640" height="100011640" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7376479827391,-44.98283406921082,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100011740" height="100011740" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7376507168128,-44.98283523835207,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100011840" height="100011840" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.737649305317,-44.98283312209922,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100011940" height="100011940" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7376503372902,-44.98283132995638,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100012040" height="100012040" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7376477992348,-44.98283030614976,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100012140" height="100012140" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.737651529429,-44.98283229247227,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100012240" height="100012240" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7376497735639,-44.98283774032631,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100012340" height="100012340" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7376509237436,-44.98283805892127,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100012440" height="100012440" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7376519162821,-44.98284308689968,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100012540" height="100012540" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.737649415042,-44.98284087081125,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100012640" height="100012640" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7376461388558,-44.9828510131799,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100012740" height="100012740" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7376577430047,-44.98285718352075,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100012840" height="100012840" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7376519349484,-44.98285502279848,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100012940" height="100012940" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7376466671977,-44.9828564581902,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100013040" height="100013040" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7376405926762,-44.98285337648492,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100013140" height="100013140" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7376445434797,-44.98284948714206,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100013240" height="100013240" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7376410749091,-44.98285795398845,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100013340" height="100013340" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7376398667193,-44.98285876031989,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100013440" height="100013440" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.737640494803,-44.98285666636559,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100013540" height="100013540" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7376405476928,-44.98285959523427,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100013640" height="100013640" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.73764540653,-44.98286194248195,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100013740" height="100013740" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.737651888804,-44.98286417695581,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100013840" height="100013840" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7376572568707,-44.98287053572306,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100013940" height="100013940" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7376575564325,-44.98287568051072,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100014040" height="100014040" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7376565275343,-44.98287578588392,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100014140" height="100014140" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7376565275343,-44.98287578588392,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100014240" height="100014240" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7376565275343,-44.98287578588392,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100014340" height="100014340" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7376565275343,-44.98287578588392,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100014440" height="100014440" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7376565275343,-44.98287578588392,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100014540" height="100014540" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7376807759301,-44.98286613798376,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100014640" height="100014640" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7376648478732,-44.98285716639735,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100014740" height="100014740" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7376542514753,-44.98285447888561,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100014840" height="100014840" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7376539724735,-44.9828535518239,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100014940" height="100014940" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7376539724735,-44.9828535518239,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100015040" height="100015040" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7376473858957,-44.98286332830407,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100015140" height="100015140" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7376473858957,-44.98286332830407,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100015240" height="100015240" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7376473858957,-44.98286332830407,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100015340" height="100015340" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.737659774849,-44.98286851678259,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100015440" height="100015440" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7376575683602,-44.982867233184,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100015540" height="100015540" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7376575683602,-44.982867233184,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100015640" height="100015640" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7376575683602,-44.982867233184,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100015740" height="100015740" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7376425160618,-44.98288203481662,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100015840" height="100015840" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.737641562087,-44.98287576330485,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100015940" height="100015940" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7376423497007,-44.98287079733937,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100016040" height="100016040" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7376423497007,-44.98287079733937,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100016140" height="100016140" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7376423497007,-44.98287079733937,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100016240" height="100016240" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7376436403232,-44.98286738721134,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100016340" height="100016340" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7376436403232,-44.98286738721134,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100016440" height="100016440" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7376436403232,-44.98286738721134,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100016540" height="100016540" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7376409922786,-44.98285854318112,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100016640" height="100016640" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.737640058495,-44.9828578466706,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100016740" height="100016740" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7376366995054,-44.98285386949777,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100016840" height="100016840" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7376380681004,-44.98285306167276,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100016940" height="100016940" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7376380681004,-44.98285306167276,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100017040" height="100017040" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7376380681004,-44.98285306167276,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100017140" height="100017140" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.737634096161,-44.98285028542353,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100017240" height="100017240" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7376377226473,-44.98285954489959,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100017340" height="100017340" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7376397510965,-44.98286572742759,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100017440" height="100017440" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7376403094249,-44.98286734214535,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100017540" height="100017540" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7376403094249,-44.98286734214535,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100017640" height="100017640" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7376403094249,-44.98286734214535,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100017740" height="100017740" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7376403094249,-44.98286734214535,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100017840" height="100017840" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7376403094249,-44.98286734214535,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100017940" height="100017940" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7376403094249,-44.98286734214535,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100018040" height="100018040" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7376917952333,-44.98290818692654,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100018140" height="100018140" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.737694470264,-44.9829068582843,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100018240" height="100018240" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7376842467903,-44.98289641029374,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100018340" height="100018340" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7376597768992,-44.98291364380898,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100018440" height="100018440" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7376510446518,-44.9829166157819,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100018540" height="100018540" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7376510446518,-44.9829166157819,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100018640" height="100018640" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7374284340386,-44.98326452649285,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100018740" height="100018740" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7374511527664,-44.98332845926485,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100018840" height="100018840" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.737448725463,-44.98334139850871,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100018940" height="100018940" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7374441590171,-44.98346403342854,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100019040" height="100019040" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7374453589144,-44.98352494400668,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100019140" height="100019140" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7374490376192,-44.98357224380595,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100019240" height="100019240" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7374490376192,-44.98357224380595,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100019340" height="100019340" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7374673652905,-44.98399185720306,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100019440" height="100019440" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7374830996452,-44.98401743577598,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100019540" height="100019540" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.737477140469,-44.98403252850288,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100019640" height="100019640" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7374570569911,-44.98411906425284,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100019740" height="100019740" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7374460717889,-44.98418313628984,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100019840" height="100019840" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7374351663376,-44.98421970276937,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100019940" height="100019940" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7374327103433,-44.98423133536186,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100020040" height="100020040" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.737427710116,-44.98429919540668,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100020140" height="100020140" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7374326614188,-44.98437462430788,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100020240" height="100020240" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7374107069587,-44.9844204203301,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100020340" height="100020340" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7384503188886,-44.98495723966772,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100020440" height="100020440" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7385924411817,-44.98494464949712,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100020540" height="100020540" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7386278000076,-44.98494883306499,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100020640" height="100020640" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7406371004272,-44.9859290535171,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100020740" height="100020740" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7406371004272,-44.9859290535171,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100020840" height="100020840" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7409029738033,-44.98613474990455,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100020940" height="100020940" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7412715090428,-44.98666712271913,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100021040" height="100021040" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7427208615167,-44.98646555059661,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100021140" height="100021140" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7428240079745,-44.98646261850636,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100021240" height="100021240" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7428421334939,-44.98646160348358,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100021340" height="100021340" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7428587694356,-44.98655867905393,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100021440" height="100021440" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7429311237977,-44.98658074886242,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100021540" height="100021540" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7428801593303,-44.98711211330744,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100021640" height="100021640" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.742882238226,-44.98714622746803,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100021740" height="100021740" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7428521812442,-44.98722044377791,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100021840" height="100021840" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7428501958896,-44.98725988993458,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100021940" height="100021940" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7428992427519,-44.98715630295758,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100022040" height="100022040" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7427681831309,-44.98705070178646,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100022140" height="100022140" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7427681831309,-44.98705070178646,0</coordinates></Point>
+    		</Placemark><Placemark>
+      			<name>Google West Campus 1</name>
+      			<styleUrl>#west_campus_style</styleUrl>
+      			<ExtendedData>
+        		<Data name="video"><value><![CDATA[<iframe width="100022240" height="100022240" src="https://www.youtube.com/embed/nb4gvrNrDWw?lat=1&long=2" frameborder="0" allowfullscreen></iframe><br>]]></value></Data>
+      			</ExtendedData>
+      			<Point><coordinates>168.7427681831309,-44.98705070178646,0</coordinates></Point>
+    		</Placemark>  </Document></kml>

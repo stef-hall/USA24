@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../styles.css">
+    <script src="../script.js"></script>
+    <link rel="icon" href="../icon.png" type="image/icon type">
+    <script src="https://code.jquery.com/jquery-3.5.1.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400..900&display=swap" rel="stylesheet">
+    <title>Blog - 31st August '24</title>
+</head>
+<body id="body">
+    <iframe name="votar" id="votar" style="display:none;"></iframe>
+    <div class="nav">
+        <a id="home-button" href="../index.html"><img src="../home.png"/><p>Home</p></a>
+        <a id="blog-button" class="active-nav" href="../blog/17September24.html"><img src="../blog.png"/><p>Blog</p></a>
+        <a id="tracker-button" href="../tracker.html"><img src="../map.png"/><p>Tracker</p></a>
+        <a id="photos-button" href="../gallery.html"><img src="../gallery.png"/><p>Gallery</p></a>
+    </div>
+
+    <div class="banner">
+        <a class="arrow left" href="30August24.html">&lt;</a>
+        <p id="thtitle">31st August '24</p>
+        <a class="arrow right" href="01September24.html">&gt;</a>
+    </div>
+
+    
+    <div class="image-container">
+        <picture><source media="(min-width:700px)" srcset="../travelling_1.webp"><img src="../travelling_2.webp" onload="this.style.opacity=1"></picture><div class="overlay-text">Type of Day: <div class="bold-overlay">Travelling</div></div>
+    </div>
+
+    
+    
+    
+
+    <div class="googlemaps" id="googlemaps">
+        <div id="map"></div>
+        <div id="capture"></div>
+        <script>
+          var r = 4354;
+          var src = new URL("../days/31August24/KML/ut4.kml?dummy=" + r, window.location.href).href;
+          function initMap() {
+            map = new google.maps.Map(document.getElementById("map"), {center: new google.maps.LatLng(0, 0), zoom: 1.2, mapTypeId: "satellite", gestureHandling: "greedy"});
+            var kmlLayer = new google.maps.KmlLayer(src, {preserveViewport: false, map: map});
+            kmlLayer.addListener("click", function(event) {
+              document.getElementById("capture").innerHTML = event.featureData.infoWindowHtml;
+            });
+          }
+        </script>
+        <script async src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDhUSS2wtUxN2lk8LuIAjSFVY9LRkQxGP8&callback=initMap"></script>
+    </div>
+    <div class="" style="display:flex;flex-direction:column;">
+      <div class="dropdown" id="dropdown">
+        <button class="dropbtn">Stats...</button>
+        <div class="dropdown-content">
+          <em>Distance Covered:</em>
+          <h1 id="distance">N/A</h1>
+          <script>GetDisNow(`<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+
+	<name>Untitled</name>
+	<gx:CascadingStyle kml:id="__managed_style_28C496A5E130FEADB848">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/rpc/cc/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>6</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_1CE200268630FEADB848">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/rpc/cc/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_012AE4302530FEADB848">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_1CE200268630FEADB848</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_28C496A5E130FEADB848</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Placemark id="0D39F2426430FEADB848">
+		<name>My Travels</name>
+		<LookAt>
+			<longitude>-115.301349747487</longitude>
+			<latitude>35.89454985298291</latitude>
+			<altitude>1206.445023566399</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>256237.9390188307</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_012AE4302530FEADB848</styleUrl>
+		<LineString>
+			<coordinates>-79.89320134110383,37.30158857988389,0 -79.89276476647269,37.30181093774785,0 -79.89322252579024,37.30178608096885,0 -79.89247720696022,37.30176215063529,0 -79.89250981256356,37.30166890196251,0 -79.89250059247007,37.30177187364297,0 -79.89244217060497,37.30178121946501,0 -79.89255976870646,37.3017339036216,0 -79.89239657305171,37.30173050895082,0 -79.89245172597458,37.30174618310975,0 -79.89254090942433,37.30181759692477,0 -79.89248093962794,37.30171903509885,0 -79.89196619564572,37.30404701257956,0 -79.93956025360883,37.28274797461453,0 -79.97581402970131,37.23464023612937,0 -79.95808391619744,37.20900109519359,0 -79.9818803463876,37.19659143596626,0 -80.04484687939291,37.18359311580396,0 -80.08460934661576,37.17571733335972,0 -80.52823105650018,36.71684055938341,0 -80.75955525048147,36.74890736587043,0 -80.81126187004224,36.72782524492287,0 -80.88153691969893,36.69065301309976,0 -80.91283385649407,36.67288828178931,0 -80.96870502464563,36.63711264267251,0 -81.05704969734052,36.61772718656493,0 -81.13959560178326,36.62153772547526,0 -81.17352493505543,36.60974364553458,0 -81.16058690480996,36.52634809728388,0 -81.13175197849741,36.51191705620154,0 -81.14380138933765,36.51740540288064,0 -81.40171757906806,36.43963986545469,0 -81.38574762277433,36.35702066126871,0 -81.38569104492792,36.33226508743719,0 -81.36671042005203,36.30081021153941,0 -81.48668526679415,36.23281766198225,0 -81.48671343586867,36.23283871055858,0 -81.48671946495909,36.23291753235853,0 -81.51351850487433,36.2252931017766,0 -81.57316052362469,36.22634821574783,0 -81.60452795222551,36.1867485428566,0 -81.65022933793038,36.13801495945753,0 -81.95336155601028,35.92682945545383,0 -82.22012091747897,35.89281955312095,0 -82.13795470081469,35.8191775717176,0 -82.1379610710611,35.81922463610379,0 -82.13797749959132,35.81918243322132,0 -82.13811789646944,35.81926507878659,0 -82.13789929643472,35.81917958337424,0 -82.16589258991384,35.76771151277774,0 -82.17167585164511,35.76038602277242,0 -82.22054301768748,35.72172688323606,0 -82.29688731961166,35.72686469651361,0 -82.33528322547892,35.74943447954557,0 -82.37961578190549,35.70021020251857,0 </coordinates>
+		</LineString>
+	</Placemark>
+
+    
+</Document>
+</kml>
+`)</script>
+        </div>
+      </div>
+    </div>
+
+    <div class="desc-box" id="desc-box"><div class="description" id="youseeabadmutha"><p>This isn’t the main write up, I’m writing this just as I’ve woken up this morning, but last night I had a very nice interaction with a police officer at 3am haha. Not that I knew it was 3am at all, all I knew is I was getting awoken by a flashlight tapping on my window in the pitch black! So that was exciting and I just had a yarn with him.. I suppose somebody called him which is a funny thought, unless he patrols the few parks in the area late at night just to check up or something? Who knows… but I explained to him I was very tired from driving and that I was just passing through, and he allowed me to stay there the night and I thanked him a lot just like at 3am out in the middle of a park me and this cop lol, was so crazy <br><br><br>Well what a day the day was!! I spent the entire thing as a real special day with just me and my girl. My ride or die! My soulmate 🙏🙏<br>We started out in Roanoke, and I could of driven 4 hours to Knoxville on the I-whatever, but I’d heard about the blue ridge parkway for a very long time and it was one of my three drives on the entire trip that I really wanted to do just for the driving, and so me and my girl did almost 300 miles on “Americas most beautiful drive” which was admittedly, fantastic. Fantastic surface, perfect curves and slopes and ups and down, stunning views constantly with overlooks every mile. It was stunning I loved it I’ll never forget that drive.<br><br>I eventually made my way to just out of Asheville. A very pretty place I’d heard of before. They say pictures are worth a thousand words, and I had some very incredible photos so enjoy :)<br><br>Oh and today’s random side mission has already been complete - me changing out the headlights. The guy I bought it off gave me another pair of headlights he hadn’t gotten around to replacing, and they’ve been sitting in my boot taking up a colossual amount of space for every second of this trip so far. Anyway I decided there’s no time like the present because I was checking my oil and stuff anyway, and it took me like five minutes!! I no tutorial at all, found the only three bolts holding each one, looked at the new pair and the ones clipped in an figures out how the power clips come off so finally did that and yea, just did it in reverse and boom I have two brand new headlights. Photos included :)</p></div></div>
+
+    <div class="spotify-song" id="spotify-song">
+        <div class="sony-monkey"><img data-src="../monkey_bg.webp" class="lazy"></div>
+        <h1 id="SOTD">Song Of The Day</h1>
+        <iframe id="THESONG" style="border-radius:12px" src="https://open.spotify.com/embed/track/0SSKHTfyUmL8JUQtfpKcfB?utm_source=generator" width="100%" height="100%" frameborder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    </div>
+    <div class="gallery" id="gallery">
+          <a><i id="slideRight" class="fa fa-chevron-right"></i></a>
+          <div class="main-photo" id="main-photoid">
+                <img id="slidePic1" class="carowheel" src="../days/31August24/Pics/IMG_1826.jpeg">
+                <img id="slidePic2" class="carowheel" src="../days/31August24/Pics/IMG_1827.jpeg">
+                <img id="slidePic3" class="carowheel" src="../days/31August24/Pics/IMG_1830.jpeg">
+                <img id="slidePic4" class="carowheel" src="../days/31August24/Pics/IMG_1831.jpeg">
+                <img id="slidePic5" class="carowheel" src="../days/31August24/Pics/IMG_1833.jpeg">
+                <img id="slidePic6" class="carowheel" src="../days/31August24/Pics/IMG_1847.jpeg">
+                <img id="slidePic7" class="carowheel" src="../days/31August24/Pics/IMG_1880.jpeg">
+                <img id="slidePic8" class="carowheel" src="../days/31August24/Pics/IMG_1884.jpeg">
+                <em id="the-main-caption"></em>
+                <script>photo_up(`../days/31August24/Pics/IMG_1826.jpeg`, `Old ones, they looks clearer and the colour might be slightly but the plastic is best the hellll up and they’re getting a bit dim. Time to save some space and chuck in the new ones`, `1`, `8`)</script>
+          </div>
+          <a><i id="slideLeft" class="fa fa-chevron-left"></i></a>
+          <div class="slideNumberDots">
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/31August24/Pics/IMG_1826.jpeg`, `Old ones, they looks clearer and the colour might be slightly but the plastic is best the hellll up and they’re getting a bit dim. Time to save some space and chuck in the new ones`, `1`, `8`)" id="slideDot1" data-slide="1" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/31August24/Pics/IMG_1827.jpeg`, `New lights on the girl :)`, `2`, `8`)" id="slideDot2" data-slide="2" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/31August24/Pics/IMG_1830.jpeg`, `Oh so I tried Grits for the first time in my life because I was dying to. And the people at waffle house adored me because “lord of the rings” they all seemed obsessed, anyway they gave me a mug!!!! A waffle house mug!!!`, `3`, `8`)" id="slideDot3" data-slide="3" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/31August24/Pics/IMG_1831.jpeg`, `At this spot I had a conversation with these two super super cool dudes, and one had been to Wanaka !!!! He went skydiving and fly fishing in Wānaka on a trip to New Zealand how cool`, `4`, `8`)" id="slideDot4" data-slide="4" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/31August24/Pics/IMG_1833.jpeg`, `Americas favourite drive they say!`, `5`, `8`)" id="slideDot5" data-slide="5" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/31August24/Pics/IMG_1847.jpeg`, `Vibrant Virginia!`, `6`, `8`)" id="slideDot6" data-slide="6" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/31August24/Pics/IMG_1880.jpeg`, `There’s a little White House rightttt in the photo if you can see it. I’m sure they play banjo well`, `7`, `8`)" id="slideDot7" data-slide="7" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/31August24/Pics/IMG_1884.jpeg`, `Bear trying to get into this toilet lol`, `8`, `8`)" id="slideDot8" data-slide="8" class="slideDot"></a></div>
+          </div>
+        </div>
+    <div class="comments">
+            <div class="comment-box" autocomplete="off">
+              <form id="theForm" name="theForm" onsubmit="return false;">
+                <div class="top-submits">
+                  <input class="username" autocomplete="off" placeholder="Username *Optional*" type="text" id="uname" name="uname" disabled><br>
+                  <input class="submit-button" type="submit" value="Static Demo" disabled><div class="loading-div" id="loading-comment"></div>
+                </div>
+                <input class="comment-text" autocomplete="off" placeholder="Comments are read-only on the static GitHub Pages demo" type="text" id="comment" name="comment" disabled>
+              </form>
+            </div>
+            <div id="horizontal-bar"></div>
+            <div class="text-comments" id="comments-id">
+                <div class="the-comments"><em class="username-text">Gran</em><p class="comment-text">Oh Stefan did you get a fright when the cop was tapping on your window - with you being sound asleep it could have been quite scary. Glad the conversation was good. Yay for new headlights and your ability to fit the new ones. You are so clever. Have a good day. Love you very much. Take good care of yourself.xxx</p></div>
+                <div class="the-comments"><em class="username-text">Mum</em><p class="comment-text">3am - that&amp;#039;s an early start. Nicer than the Policeman I encountered in California who moved me on. You really are a gadgets man - great work on changing the Headlights, especially after that fog yesterday - you need good lights for driving after dark. </p></div>
+                <div class="the-comments"><em class="username-text">Dad</em><p class="comment-text">I guess this state may have a different vibe re parking &amp;amp; sleeping in cars etc, you may have to be sensitive to it. Hope your travels go well, &amp;amp; that you listened to Graceland xx</p></div>
+            </div>
+        </div>
+</body>
+</html>

@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../styles.css">
+    <script src="../script.js"></script>
+    <link rel="icon" href="../icon.png" type="image/icon type">
+    <script src="https://code.jquery.com/jquery-3.5.1.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400..900&display=swap" rel="stylesheet">
+    <title>Blog - 15th August '24</title>
+</head>
+<body id="body">
+    <iframe name="votar" id="votar" style="display:none;"></iframe>
+    <div class="nav">
+        <a id="home-button" href="../index.html"><img src="../home.png"/><p>Home</p></a>
+        <a id="blog-button" class="active-nav" href="../blog/17September24.html"><img src="../blog.png"/><p>Blog</p></a>
+        <a id="tracker-button" href="../tracker.html"><img src="../map.png"/><p>Tracker</p></a>
+        <a id="photos-button" href="../gallery.html"><img src="../gallery.png"/><p>Gallery</p></a>
+    </div>
+
+    <div class="banner">
+        <a class="arrow left" href="14August24.html">&lt;</a>
+        <p id="thtitle">15th August '24</p>
+        <a class="arrow right" href="16August24.html">&gt;</a>
+    </div>
+
+    
+    <div class="image-container">
+        <picture><source media="(min-width:700px)" srcset="../travelling_1.webp"><img src="../travelling_2.webp" onload="this.style.opacity=1"></picture><div class="overlay-text">Type of Day: <div class="bold-overlay">Travelling</div></div>
+    </div>
+
+    
+    
+    
+
+    <div class="googlemaps" id="googlemaps">
+        <div id="map"></div>
+        <div id="capture"></div>
+        <script>
+          var r = 7106;
+          var src = new URL("../days/15August24/KML/ut4.kml?dummy=" + r, window.location.href).href;
+          function initMap() {
+            map = new google.maps.Map(document.getElementById("map"), {center: new google.maps.LatLng(0, 0), zoom: 1.2, mapTypeId: "satellite", gestureHandling: "greedy"});
+            var kmlLayer = new google.maps.KmlLayer(src, {preserveViewport: false, map: map});
+            kmlLayer.addListener("click", function(event) {
+              document.getElementById("capture").innerHTML = event.featureData.infoWindowHtml;
+            });
+          }
+        </script>
+        <script async src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDhUSS2wtUxN2lk8LuIAjSFVY9LRkQxGP8&callback=initMap"></script>
+    </div>
+    <div class="" style="display:flex;flex-direction:column;">
+      <div class="dropdown" id="dropdown">
+        <button class="dropbtn">Stats...</button>
+        <div class="dropdown-content">
+          <em>Distance Covered:</em>
+          <h1 id="distance">N/A</h1>
+          <script>GetDisNow(`<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+
+	<name>Untitled</name>
+	<gx:CascadingStyle kml:id="__managed_style_28C496A5E130FEADB848">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/rpc/cc/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>6</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_1CE200268630FEADB848">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/rpc/cc/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_012AE4302530FEADB848">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_1CE200268630FEADB848</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_28C496A5E130FEADB848</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Placemark id="0D39F2426430FEADB848">
+		<name>My Travels</name>
+		<LookAt>
+			<longitude>-115.301349747487</longitude>
+			<latitude>35.89454985298291</latitude>
+			<altitude>1206.445023566399</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>256237.9390188307</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_012AE4302530FEADB848</styleUrl>
+		<LineString>
+			<coordinates>-84.89442176193454,43.59266546558923,0 -84.89446786240198,43.59258520886637,0 -84.89443894483604,43.59263269234783,0 -84.89449837252953,43.59278038148172,0 -84.8943407927499,43.59273939397521,0 -84.89438924015023,43.59264962379224,0 -84.89440776415624,43.59264966570176,0 -84.89444883548178,43.59268549833781,0 -84.89436996177294,43.59260092493481,0 -84.89584794275919,43.59750555366612,0 -84.9428842496918,43.59741461001671,0 -84.94294032462402,43.59778676651753,0 -84.94281032130583,43.59756150286979,0 -84.94266439237161,43.59753618952222,0 -84.94221034467681,43.59742202800102,0 -84.8474086503154,43.59661659885074,0 -84.77351333155563,43.59714143653684,0 -84.76273448567267,43.59768965172366,0 -84.7676231721607,43.59503420293034,0 -84.76762312818776,43.59503110510834,0 -84.7680268530592,43.59511541206724,0 -84.76797658063451,43.5950543778156,0 -84.76552666184867,43.58006865163485,0 -84.76517331794348,43.57954351235514,0 -84.7674579937876,43.59355786356907,0 -84.76725152701583,43.60664932992645,0 -84.76702618025207,43.60664538332583,0 -84.76700644016709,43.60664698299356,0 -84.76700467996743,43.60665435906835,0 -84.7673412971988,43.6065802211348,0 -84.76749745205488,43.6065289657969,0 -84.76750315174904,43.6064766208116,0 -84.76752016701248,43.60644321892746,0 -84.76745939821448,43.60647117257454,0 -84.76756802767959,43.60648240432479,0 -84.76699923173037,43.60665385615416,0 -84.76699261002686,43.60681889582761,0 -84.76705312736776,43.60672589861192,0 -84.76697299637344,43.60673625026234,0 -84.7670162469938,43.60673557971008,0 -84.76700157866325,43.60664903655984,0 -84.76705254063454,43.60661856834181,0 -84.76704558365491,43.60662707597353,0 -84.76699346237216,43.60667238882733,0 -84.77199963092464,43.60450127776004,0 -84.78422482296924,43.60522439700999,0 -84.7851421964213,43.60484114386477,0 -84.78523213424234,43.60468628820367,0 -84.7852753848627,43.6050008610297,0 -84.78326121353058,43.60523375220932,0 -84.78320673115996,43.60541379548945,0 -84.7833757103279,43.6052815290574,0 -84.78329725571422,43.60524590596892,0 -84.78325301173203,43.60521734297108,0 -84.77769927392765,43.60399618076659,0 -84.76755497030166,43.58646109547932,0 -84.76755493149449,43.58645942741744,0 -84.76744815667062,43.57814168993977,0 -84.76619540623696,43.57591532209931,0 -84.76726610421174,43.56464572746783,0 -84.69292888819581,43.54571977838183,0 -84.67781610558482,43.46509604957908,0 -84.62776520777773,43.39376890174007,0 -84.60142994022742,43.31269547366951,0 -84.56400297849972,43.17773189816563,0 -84.56360203166476,43.10080373335205,0 -84.55498128252309,43.02470659161273,0 -84.51892738401655,42.95759282144311,0 -84.51406984581804,42.77957974750802,0 -84.50352688461462,42.69658083777652,0 -84.47368044386101,42.61035371508212,0 -84.452843151883,42.57484928068879,0 -84.45330374005214,42.58042440882487,0 -84.45498640656886,42.58257488724085,0 -84.45501180373547,42.5824933732325,0 -84.45508279845534,42.58251403462382,0 -84.45503971547303,42.58246877234669,0 -84.45485757671712,42.58243067659678,0 -84.4550702888457,42.58256377774918,0 -84.45504381348069,42.58255831463762,0 -84.44493629110724,42.56799302355437,0 -84.42812785549945,42.53292482319522,0 -84.42357027911062,42.48006358281009,0 -84.41367443783484,42.44522872631643,0 -84.41387493171209,42.38304544244183,0 -84.41364124425166,42.33397317122886,0 -84.41275854602868,42.29188197762009,0 -84.41278385937625,42.29187191933629,0 -84.41276064150446,42.29187518827851,0 -84.41275904894286,42.29187916968231,0 -84.41297490372008,42.29208992372963,0 -84.41277572893017,42.29186718356078,0 -84.41282769672983,42.29186140004759,0 -84.41274853443058,42.29187556312383,0 -84.41254911142592,42.29123667741732,0 -84.40389226544161,42.26224654252073,0 -84.36941118687432,42.25469678480847,0 -84.36690146520024,42.20843295099225,0 -84.32580602804522,42.19405866032607,0 -84.28138066383558,42.17623281967627,0 -84.24819623493299,42.13043969427096,0 -84.24015083931485,42.08038670922677,0 -84.19551829452858,42.03954493544212,0 -84.11265918842766,42.0226531662041,0 -84.02755440368476,42.01225207454219,0 -83.96438732132094,42.00625277304697,0 -83.96437272267676,42.00638634931628,0 -83.96439814016591,42.00637344274857,0 -83.96447544306278,42.00626884094407,0 -83.96443166309146,42.00620919781886,0 -83.96438385025212,42.00621912542755,0 -83.96437165335189,42.00621716216394,0 -83.96439791538739,42.0062317313368,0 -83.96467226985135,42.00659605945407,0 -83.96571436899974,41.97883580270175,0 -83.97322513300132,41.96313599396602,0 -83.97510699594727,41.95840513375767,0 -83.97585486069691,41.95824413564238,0 -83.97592024692399,41.95826621123103,0 -83.97585798131578,41.95824559244922,0 -83.96553135645814,41.96328264198646,0 -83.95706422634791,41.96437034294192,0 -83.95682802431654,41.96426255166713,0 -83.95702868707846,41.96428392552022,0 -83.95679977730285,41.96410174485479,0 -83.95690379672121,41.96417864881639,0 </coordinates>
+		</LineString>
+	</Placemark>
+
+    
+</Document>
+</kml>
+`)</script>
+        </div>
+      </div>
+    </div>
+
+    <div class="desc-box" id="desc-box"><div class="description" id="youseeabadmutha"><p>Today folk, a truly life changing event happened. In a fine, historic, monument, situated on the only Main Street of Mt Pleasant called “Pixies”. Lay a truly epic challenge. A challenge of great importance to any of the tribes of Mount pleasant. The task: eat half a dozen of pixies famous “coneys”. Which of course is a large hotdog coated well beyond full of chili. The reward being a plaque, complete with your name, location you came from, and how many coneys you ate that day. And since this diners been open since 1948, there are thousandsss of these plaques, they stretch around every wall, ceiling, and every other available space in Pixies.<br><br>Well previously I had intended in doing this challenge, and all of us went, but anfter seeing the first tray come out, we ended up only watching one of us complete this challenge this guy called Toby. Well this left me feeling like I hadn’t conquered anything… this made me feel a little bit… hungry for it…<br><br>And so, even feeling incredibly dusty from such a huge night out. I mustered the courage and strength to plan and strategize, in how to complete this iconic pixie challenge.<br><br>This was my strat, firstly, open the coneys upside down to maximise chili spillage into the wrapper. Secondly, do everything in my power to keep my momentum going. To do this I had a very strict system and pattern to eating these coneys that I followed which rewarded me upon completing a coney and allowed me to start esting the next one immediately. Thirdly, the last few bites of the dog are a bit of a slog fest with the bread and everything, and so when I felt myself really slowing down at the end, I left the two bites and the end and went onto the next one, because the energy boost you get from starting a new dog well I just had to keep the energy flowing. So I nailed all the dogs and then had left only the tunes pieces to eat at the end which I could wrap my head around pretty easily mentally. Because this thing was seriously challenging and I knew I was completing it at any cost, so I’m at my A game right here seriously.<br><br><br>Well you have an hour and there was this one terrified waiter dude who thought I guess I wasn’t the right body type to do it and kept checking up on me haha, he was super cool tho. Anyway, after 30 minutes I only had those tiny bites left, and actually by some titanic effort, managed to eat my last little bite, and complete the iconic pixie challenge. Now that many coneys does interesting things to a man, I was definitely feeling the heat from six coneys, so I sat at the table with my iced tea, as it was the only non carbonated beverage they have on tap and I thought it would be best for downing coneys… and I think to myself…<br><br>Sir Edmund Hillary didn’t just climb any mountain. He climbed the tallest mountain. Do I, as the only kiwi that will ever grace the walls of pixies diner, join the thousand of people who climbed the smallest peak to be classified a mountain?<br><br>I sat in my pile of coney wrappers, stuffed just like one of those hot dogs, and reflected. I had the representation, of my entire country on my shoulders that day at pixies, and so I knew what I had to do.<br><br>I literally stumbled my way up to the checkout with my tray that had six coneys wrappers on it. I put it down, I look straight at the flabbergasted dude running the checkout speaking who’s probably never heard an accent in his life. And I demand another coney. I was feeling a little peckish.<br><br>Now this 7th coney was a real splitter lol,  not for the faint of heart, or the small of artery. However me, the elvis cutout playing guitar, and the James dean cutout next to me, Made it. Leading to me crushing seven coneys at the end of the day and by this time it’s probably 50 of the 60 minutes I have.<br><br>So in triumph I sit back in my 50s diner bench seat with my vision circling in around me bwhaha, and sit back to enjoy the real taste of victory. <br><br>That’s when a lady came out the back of Pixies, informed me I had officially broken the record for most coneys eating this year, and congratulated me in front of the entire restaurant. As I waddled out to lay my tired body down for a nap in the caddy, I was applauded by cook staff leaving the front doors of my very own Mt Everest. <br><br>As a nice little life lesson to wrap things up here on this epic story, the amount of plaques I could estimate the wall to have would be easily in the thousands. If the diners been open since 1948, than that’s 76 years.<br><br>If I take 5,000 plaques, and divide it by 76 for the plaques per year: its 65 plaques handed out a year.  <br><br>Seeing as it’s August, you could assume the majority of the people who will be awarded a plaque this year, have already completed the challenge. Meaning somewhere upwards of 40 people have already completed the challenge this year.<br><br>And yet, each and every person. Ate the minimum of 6 coneys. To really break the mould, all I ever had to do, was just eat that one coney…<br><br>And sometimes folk, one coney is really all it takes<br><br>Love you guys<br><br></p></div></div>
+
+    <div class="spotify-song" id="spotify-song">
+        <div class="sony-monkey"><img data-src="../monkey_bg.webp" class="lazy"></div>
+        <h1 id="SOTD">Song Of The Day</h1>
+        <iframe id="THESONG" style="border-radius:12px" src="https://open.spotify.com/embed/track/4k1YrSM0KCb5LepafCrW5K?utm_source=generator" width="100%" height="100%" frameborder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    </div>
+    <div class="gallery" id="gallery">
+          <a><i id="slideRight" class="fa fa-chevron-right"></i></a>
+          <div class="main-photo" id="main-photoid">
+                <img id="slidePic1" class="carowheel" src="../days/15August24/Pics/63A5FB5F-1641-407F-92CA-81B110B7F034.jpeg">
+                <img id="slidePic2" class="carowheel" src="../days/15August24/Pics/7b72fb269c3742b5a7060c4d7c064f79.mov">
+                <img id="slidePic3" class="carowheel" src="../days/15August24/Pics/IMG_1203.jpeg">
+                <img id="slidePic4" class="carowheel" src="../days/15August24/Pics/IMG_1207.jpeg">
+                <img id="slidePic5" class="carowheel" src="../days/15August24/Pics/IMG_1210.jpeg">
+                <img id="slidePic6" class="carowheel" src="../days/15August24/Pics/IMG_1218.jpeg">
+                <img id="slidePic7" class="carowheel" src="../days/15August24/Pics/IMG_1224.jpeg">
+                <em id="the-main-caption"></em>
+                <script>photo_up(`../days/15August24/Pics/63A5FB5F-1641-407F-92CA-81B110B7F034.jpeg`, `6 dogs demolished. Challenge complete I’m probably red in the face behind this photo haha`, `1`, `7`)</script>
+          </div>
+          <a><i id="slideLeft" class="fa fa-chevron-left"></i></a>
+          <div class="slideNumberDots">
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/15August24/Pics/63A5FB5F-1641-407F-92CA-81B110B7F034.jpeg`, `6 dogs demolished. Challenge complete I’m probably red in the face behind this photo haha`, `1`, `7`)" id="slideDot1" data-slide="1" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/15August24/Pics/7b72fb269c3742b5a7060c4d7c064f79.mov`, `Me talking to the bro Toby saying 6 was lightweight lol`, `2`, `7`)" id="slideDot2" data-slide="2" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/15August24/Pics/IMG_1203.jpeg`, `The legendary pixies lays before me, in the very same spot it was incepted way back in 1948`, `3`, `7`)" id="slideDot3" data-slide="3" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/15August24/Pics/IMG_1207.jpeg`, `The original 6 coneys, those are a hell of a lot of dogs lol`, `4`, `7`)" id="slideDot4" data-slide="4" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/15August24/Pics/IMG_1210.jpeg`, `Me 5 down with one bite to go`, `5`, `7`)" id="slideDot5" data-slide="5" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/15August24/Pics/IMG_1218.jpeg`, `Triumphantly rule over my 7 coney wrappers`, `6`, `7`)" id="slideDot6" data-slide="6" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/15August24/Pics/IMG_1224.jpeg`, `Infinite corn fields on my drive south`, `7`, `7`)" id="slideDot7" data-slide="7" class="slideDot"></a></div>
+          </div>
+        </div>
+    <div class="comments">
+            <div class="comment-box" autocomplete="off">
+              <form id="theForm" name="theForm" onsubmit="return false;">
+                <div class="top-submits">
+                  <input class="username" autocomplete="off" placeholder="Username *Optional*" type="text" id="uname" name="uname" disabled><br>
+                  <input class="submit-button" type="submit" value="Static Demo" disabled><div class="loading-div" id="loading-comment"></div>
+                </div>
+                <input class="comment-text" autocomplete="off" placeholder="Comments are read-only on the static GitHub Pages demo" type="text" id="comment" name="comment" disabled>
+              </form>
+            </div>
+            <div id="horizontal-bar"></div>
+            <div class="text-comments" id="comments-id">
+                <div class="the-comments"><em class="username-text">Gran</em><p class="comment-text">Congratulations, Big congratulations. You strategised that very cleverly. You are so great Stef. Will you get to see your plaque on the wall? Did you feel sick? Love you very very much. You are the champion xxx</p></div>
+            </div>
+        </div>
+</body>
+</html>

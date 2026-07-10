@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../styles.css">
+    <script src="../script.js"></script>
+    <link rel="icon" href="../icon.png" type="image/icon type">
+    <script src="https://code.jquery.com/jquery-3.5.1.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400..900&display=swap" rel="stylesheet">
+    <title>Blog - 18th July '24</title>
+</head>
+<body id="body">
+    <iframe name="votar" id="votar" style="display:none;"></iframe>
+    <div class="nav">
+        <a id="home-button" href="../index.html"><img src="../home.png"/><p>Home</p></a>
+        <a id="blog-button" class="active-nav" href="../blog/17September24.html"><img src="../blog.png"/><p>Blog</p></a>
+        <a id="tracker-button" href="../tracker.html"><img src="../map.png"/><p>Tracker</p></a>
+        <a id="photos-button" href="../gallery.html"><img src="../gallery.png"/><p>Gallery</p></a>
+    </div>
+
+    <div class="banner">
+        <a class="arrow left" href="17July24.html">&lt;</a>
+        <p id="thtitle">18th July '24</p>
+        <a class="arrow right" href="19July24.html">&gt;</a>
+    </div>
+
+    
+    <div class="image-container">
+        <picture><source media="(min-width:700px)" srcset="../travelling_1.webp"><img src="../travelling_2.webp" onload="this.style.opacity=1"></picture><div class="overlay-text">Type of Day: <div class="bold-overlay">Travelling</div></div>
+    </div>
+
+    
+    
+    
+
+    <div class="googlemaps" id="googlemaps">
+        <div id="map"></div>
+        <div id="capture"></div>
+        <script>
+          var r = 3538;
+          var src = new URL("../days/18July24/KML/ut4.kml?dummy=" + r, window.location.href).href;
+          function initMap() {
+            map = new google.maps.Map(document.getElementById("map"), {center: new google.maps.LatLng(0, 0), zoom: 1.2, mapTypeId: "satellite", gestureHandling: "greedy"});
+            var kmlLayer = new google.maps.KmlLayer(src, {preserveViewport: false, map: map});
+            kmlLayer.addListener("click", function(event) {
+              document.getElementById("capture").innerHTML = event.featureData.infoWindowHtml;
+            });
+          }
+        </script>
+        <script async src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDhUSS2wtUxN2lk8LuIAjSFVY9LRkQxGP8&callback=initMap"></script>
+    </div>
+    <div class="" style="display:flex;flex-direction:column;">
+      <div class="dropdown" id="dropdown">
+        <button class="dropbtn">Stats...</button>
+        <div class="dropdown-content">
+          <em>Distance Covered:</em>
+          <h1 id="distance">N/A</h1>
+          <script>GetDisNow(`<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+
+	<name>Untitled</name>
+	<gx:CascadingStyle kml:id="__managed_style_28C496A5E130FEADB848">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/rpc/cc/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>6</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_1CE200268630FEADB848">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/rpc/cc/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_012AE4302530FEADB848">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_1CE200268630FEADB848</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_28C496A5E130FEADB848</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Placemark id="0D39F2426430FEADB848">
+		<name>My Travels</name>
+		<LookAt>
+			<longitude>-115.301349747487</longitude>
+			<latitude>35.89454985298291</latitude>
+			<altitude>1206.445023566399</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>256237.9390188307</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_012AE4302530FEADB848</styleUrl>
+		<LineString>
+			<coordinates>-117.142952540779,32.77301885589429,0 -117.1652437477216,32.76214635866499,0 -117.2063925631394,32.75937760735739,0 -117.2523116727075,32.75352635270199,0 -117.2539911039299,32.74790700897867,0 -117.2474985846108,32.74999348601289,0 -117.2458134391816,32.75609802609662,0 -117.1308536658004,32.77145787388422,0 -117.0298100532562,32.77401149057896,0 -116.9813400856202,32.78179182884937,0 -116.9740228966566,32.80413059619812,0 -116.9247130095791,32.80198657074767,0 -116.8618233768033,32.85555080011687,0 -116.8141893709492,32.85669676255744,0 -116.6485922499877,32.83638292677967,0 -116.5043886222692,32.80732914973225,0 -116.4727156334742,32.71964294171649,0 -116.3609661119468,32.70348425113475,0 -116.3195148006241,32.69779739410456,0 -116.291141745088,32.67542609392683,0 -116.1686906970029,32.63816234460216,0 -116.0782245674522,32.67290860315347,0 -116.0386342312904,32.72704454900465,0 -115.7869946306096,32.77073216411046,0 -115.0822810257198,32.70890679341139,0 -114.6235343518297,32.73476296164773,0 -114.1110889226003,32.66756755150109,0 -113.6509907334201,32.75847774396772,0 -112.9017929913666,32.91761709230026,0 -112.6904713742075,32.9527298668313,0 -112.6460217790834,33.1889579774317,0 -112.6296833059716,33.43115641950035,0 -112.4361673340719,33.46015210515557,0 -112.2257871243197,33.46583481625343,0 
+</coordinates>
+		</LineString>
+	</Placemark>
+
+    
+</Document>
+</kml>
+`)</script>
+        </div>
+      </div>
+    </div>
+
+    <div class="desc-box" id="desc-box"><div class="description" id="youseeabadmutha"><p>Hey so I bought a phone yesterday hoorah problem solved what a miracle I love technology. No not at all.<br><br>After spending 1200 New Zealand cursed godsmn dollars on a new phone. My first step it asks me for is to log into my Apple ID. However, then it asks for a verification code sent to my SIM card… lord give me strength. The SIM card is in the phone. However obviously doesn’t have reception so cannot receive a text so I have a phone. With my SIM card in it. And can’t use the phone because the SIM card can’t go.<br><br>Well I thought I should buy a roaming pack. However that is IF!! The SIM card still works. And IF!! In the first limited setup stage of the phone it will allow me to send and receive texts.<br><br>I want to explode that I can hold a brand new 1200 dollar phone. And cannot receive a single text to verify it and let me into the phone. This is being typed on a target display phone currently.<br><br>I’m heading to an Apple Store to try and just end up running through a million hoops again. Hopefully this time there just won’t be a brick wall waiting for me through the last hoop.<br><br>It opens in two hours. It’s the 18 currently which sucks. A lot. I have to be deserting today. This is top two biggest mistakes of my life leaving a phone in my pocket. It’s easily the most expensive mistake of my life so far.<br><br>Uh for dadman - no idea about when I’ll be back up and running. I’m visiting an Apple Store in two hours (currently 8am my local times on the tracker page as well) so well if I’m lucky (which I’m not) maybe fixed by then? Money - yea I’m on my credit card thank god for that lol if I didn’t have that card or lost it. I legitimately would have been dead in the water lol. Oh and the email thing yea I just said I’d keep you posted I don’t need you guys to do anything I’ll let you guys know if I even think it’ll go in that direction but don’t worry.<br><br>Also I can’t remember who said it but was Scott and Nancy expecting me on the 26th Colorado time. To the 27th Colorado time? That’s sadly too early for me that’s 10 days away and I have like the Grand Canyon and Zion to check out and stuff.<br><br>For bubman. Yea that’s what I’d normally do. But I cannot even get into the homepage of my phone. You know the initial stage where the phones all locked up and you connect it to WiFi and put in your id and like the first thing you ever do that takes five minutes then you get into your phone? I cannot get past that page haha so I can’t even install any apps or take a photo or even check what day it is lol<br><br><br>**************************************** GOOD NEWS ****************************************<br><br>I AM IN THE PHONE. I am writing this from the phone!!!!! First time in like 4 days I’ve updated this blog from a phone whoo!! And!!!! The phone is reading the number and that it’s a spark SIM card so I believe it’s working hell yea<br><br>And that’s it for the good news here’s a bunch more bad stuff: to activate my Apple ID like I literally need to receive. One. Text. Just one text, we’ll to do that I’ll need a roaming pack to receive a text. Well to get a roaming pack I need to install the spark app. To install the app I need to log into my Apple ID. Can I throw this phone off a roller coaster yet??<br><br>I’ve tried to log into spark online and have had no luck. Mum if you’d remember the spark process of doing literally anything is like splitting the atom for some reason. <br>And despite being almost certain what my password to my spark account is I cannot log in online I only get a “oops something went wrong” just by god give me strength. <br><br>So. If anyone has any ideas on how to activate a roaming pack on my phone number (+64 274360120) that would be gladly appreciated mum dad maybe it’s like still under you guys or I have no idea however that feels like my last hurdle..<br><br>HAHA SCRSPP THST!!!! SPARK STARTED WORKING I LOGGEDC INTO SPARK THIS IS LIVE COVERSGE REPORTING LIVE PLEASE WORK PLEASD WORK!!!!<br><br>Good god I bought a roaming pack I actually managed to get a roaming pack just put it on the $1,230 six flags trip bill who cares at this point I’m waiting for it to kick in<br><br>Last update was about an hour ago. The roaming pack of which I need to make and receive ONE TEXT FROM!!!!!!!!!!!!!!!!! Has appeared on my spark account wow fine and dandy right!! No the answer was never going to be fine and dandy it is never a piece of cake it is always a piece of very difficult cake. Currently. It’s sitting there on my spark account saying waiting to be activated. And that’s it that’s all I’m getting. I need it to start right now and it just. Isn’t. Who the actual hell knows why I’m beyond loosing my mind here. <br><br><br>Ok this sucks. I’m going to the beach. Then I’m driving five hours to phoenix because I need the one thing that will never fail me in this world. My girl Norah.<br><br>And the sim stuff will likely just take time so there’s five hours to sort ALL of its stuff out. Wish me luck<br><br><br><br>****************************************Hey so <br>***************************************<br><br>Well I’m in planet fitness in my private spa. Trying to solve tech issues however I’ve ran into one major issue. Sitting here in my massage chair. I do not have cell phone coverage. I have wifi from planet fitnesses free wifi and managed to log into my Apple ID without receiving a text.  However everything else is going to require an actual text. Now, I know it works. I called mum, texted mum, texted dad and the whole shebang. But somewhere from Campo through to Phoenix. The one thing I needed has stopped working again. And the real problem is, inexplicably. I seriously do not know why it would work in a gas station in California and not in a city with like a million people. I’m really really sick to death of this lol each time I think I have it something happens… No I cannot download WhatsApp and call or message you guys. I cannot get into WhatsApp without receiving a verification. Same goes for email, and everything else. Square one…<br><br><br><br><br><br><br><br><br><br>Good lord.. I have discovered something very problematic. Very, very problematic. Everything I’m about to explain is true and happened in this order:<br><br>I remember mentally taking note of that my service provided when I called mum was some strange one like “Mostar” or something starting with M. And I knew it worked so I typed up MoStar USA coverage. <br>Well, I couldn’t find any service provider at all in the US that had a name anything like it? And that’s a shame because I knew it worked..<br>That’s weird right…<br><br>And then, a terrible thought occurred to me. And I made a search on google and sitting plainly in front of me…<br><br>“Movistar” is the name of the service. A service provider….<br>Exclusively….<br>In…..<br>Mexico..<br><br>My roaming pack. I’m not making any of this shit up. Has activated in Mexico while I was driving across the I-8. <br><br><br><br><br><br><br>…<br><br><br><br>I think it has to be a sign at this point lmao to be honest. I’m just flabbergasted bwhaha. I’m in the same spot that I’ve been in for like 3 days I have to make one phone call to spark to explain to them how useless their service is. But said useless service means I can’t make any phone calls lmao godamnn. My first thinking is mum or dad could you head to a spark shop and just like violently shake the nearest person but then I’m sure they’ll try there hardest to ruin me and maybe there will be some security yadda yadda this and that like there always is. But I seriously just don’t know what else I could do lmao. Buy another roaming pack??? <br><br>Uh but yea. So unreal lmao, I wanted to call so badly with you mum and dad. And I’m sitting here with wifi in abundance, one step of getting into WhatsApp. So, and it’s midnight. This process just I can’t put it into words<br></p></div></div>
+
+    
+    <div class="gallery" id="gallery">
+          <a><i id="slideRight" class="fa fa-chevron-right"></i></a>
+          <div class="main-photo" id="main-photoid">
+                <img id="slidePic1" class="carowheel" src="../days/18July24/Pics/image.jpg">
+                <img id="slidePic2" class="carowheel" src="../days/18July24/Pics/IMG_0002.jpeg">
+                <img id="slidePic3" class="carowheel" src="../days/18July24/Pics/IMG_0019.jpeg">
+                <img id="slidePic4" class="carowheel" src="../days/18July24/Pics/IMG_0024.jpeg">
+                <img id="slidePic5" class="carowheel" src="../days/18July24/Pics/IMG_0025.jpeg">
+                <em id="the-main-caption"></em>
+                <script>photo_up(`../days/18July24/Pics/image.jpg`, `This is an iPhone 13. That I bought and own. That I’m holding. That I have a valid Apple ID for. YET. I am utterly un able to use it`, `1`, `5`)</script>
+          </div>
+          <a><i id="slideLeft" class="fa fa-chevron-left"></i></a>
+          <div class="slideNumberDots">
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/18July24/Pics/image.jpg`, `This is an iPhone 13. That I bought and own. That I’m holding. That I have a valid Apple ID for. YET. I am utterly un able to use it`, `1`, `5`)" id="slideDot1" data-slide="1" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/18July24/Pics/IMG_0002.jpeg`, `Hey buddy I’ve been roaming for a month if you could get your A into G I paid 30 dollars for this give me strength`, `2`, `5`)" id="slideDot2" data-slide="2" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/18July24/Pics/IMG_0019.jpeg`, `Watched my last Californian sunset on the roof of the caddy somewhere in the Sonoran desert. They have been unlike any others. Thank you West Coast`, `3`, `5`)" id="slideDot3" data-slide="3" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/18July24/Pics/IMG_0024.jpeg`, `The pin is the exact location of the gas station I called you from mum`, `4`, `5`)" id="slideDot4" data-slide="4" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/18July24/Pics/IMG_0025.jpeg`, `Smoking barrel. You cannot, make this up`, `5`, `5`)" id="slideDot5" data-slide="5" class="slideDot"></a></div>
+          </div>
+        </div>
+    <div class="comments">
+            <div class="comment-box" autocomplete="off">
+              <form id="theForm" name="theForm" onsubmit="return false;">
+                <div class="top-submits">
+                  <input class="username" autocomplete="off" placeholder="Username *Optional*" type="text" id="uname" name="uname" disabled><br>
+                  <input class="submit-button" type="submit" value="Static Demo" disabled><div class="loading-div" id="loading-comment"></div>
+                </div>
+                <input class="comment-text" autocomplete="off" placeholder="Comments are read-only on the static GitHub Pages demo" type="text" id="comment" name="comment" disabled>
+              </form>
+            </div>
+            <div id="horizontal-bar"></div>
+            <div class="text-comments" id="comments-id">
+                <div class="the-comments"><em class="username-text">Dad</em><p class="comment-text">Yo - your blog from 17th seems to have disappeared? Do please respond to my questions from 17th. PS the All Blacks play Fiji in San Diego on Saturday. Love ya xx</p></div>
+                <div class="the-comments"><em class="username-text">B</em><p class="comment-text">Yo, yeah Apple Store is a good call I reckon, Godspeed fella, best of luck. Also, if the sim roaming seems hard, Ubigi (an e-sim) is insanely easy to set up, strongly suggest over even a roaming pack</p></div>
+                <div class="the-comments"><em class="username-text">Dad</em><p class="comment-text">Yo - thanks for the update, cheers. Fingers very crossed for you that you get up &amp;amp; running soon - looking forward to seeing you back on WhatsApp soon again hopefully. Fingers crossed, lots of love xx</p></div>
+                <div class="the-comments"><em class="username-text">Dad</em><p class="comment-text">Aye, my experience of Spark ranges from fair to diabolical (&amp;amp; &amp;#039;oops something went wrong&amp;#039; messages are common with them, but they often/sometimes don&amp;#039;t last forever &amp;amp; then they work - the problem is you never seem to know if it is actually a real problem or just Spark being slow as ...). Not my forte but is Buster&amp;#039;s e-Sim idea a possibility if this doesn&amp;#039;t work? If you do get up &amp;amp; running please send a WhatsApp message so we know. Hang in there with your tech perseverance. Hope it all works for you soon. Luv ya xx</p></div>
+                <div class="the-comments"><em class="username-text">fi</em><p class="comment-text">Hell yeaha breather, sounds like you&amp;#039;re pretty much set on the home straight of un ruining what could&amp;#039;ve been a catastrophic situation well fricken done. As for the spark affair, don&amp;#039;t worry I had the exact same shenanigans being pulled on me back here when I was trying to get a sim/plan for in country - potentially the most termanally online customer service setup on earth lmao. Good shit you&amp;#039;re still pumping and keeping on though dude, real good to hear you&amp;#039;ve almost got it all sorted </p></div>
+                <div class="the-comments"><em class="username-text">B (again)</em><p class="comment-text">Random thought, but have you like re-sent the Apple ID activation text to yourself? (I assume you have) because even without a roaming pack, you should be able to receive a text (or at least, I know I can). Just a thought I had..</p></div>
+                <div class="the-comments"><em class="username-text">fi 2 - electric boogaloo</em><p class="comment-text">Also on the note of the US pacific fleet, that&amp;#039;s hecticly cool. If I end up going to Hawai&amp;#039;i at the end of this year I should be able to get a few photos, but that&amp;#039;s fricken awesome you got to see some real impressive stuff  </p></div>
+                <div class="the-comments"><em class="username-text">Mum</em><p class="comment-text">Have had issues with Spark in the past too. If you need me to sit on the phone to them - just ask. Is ther any chance thta I can phone you and at least have a chat today while you are driving to Phoenix. Also when do you expect to make it to Nancy and Scot&amp;#039;s - you need to contact them and give them your eta or I can email them but needs to be done asap xxx</p></div>
+                <div class="the-comments"><em class="username-text">Gran</em><p class="comment-text">Dear Stef so sorry for all your troubles with the phone. Drive carefully.Longing for you to be back on WhatsApp. love you xxx</p></div>
+                <div class="the-comments"><em class="username-text">Dad &amp;amp; Mum</em><p class="comment-text">Jeepers ... Ok, have just got home (from Tanoshi) &amp;amp; txtd you to say &amp;#039;we&amp;#039;re home now, txt us &amp;amp; we&amp;#039;ll call you&amp;#039; but have now read this (&amp;amp; NB Movistar sponsor a Spanish professional cycling team, currently in the TdF). You are leagues ahead of me technologically so unsure what to add, other than whether Buster&amp;#039;s e-Sim suggestion may be of any use here? Let us know anything we can do to help. Given the time for you I suggest you get some sleep &amp;amp; continue this challenge again in the morning. PS Thank the Lord for this website! Luv ya xx</p></div>
+                <div class="the-comments"><em class="username-text">Mum &amp;amp; Dat</em><p class="comment-text">Yep, we were both very keen to talk to you too - &amp;amp; will do when this is sorted. Head to bed &amp;amp; get some sleep, &amp;amp; potentially you will need to buy another roaming pack or something like that in the morning. Love you lots xx </p></div>
+                <div class="the-comments"><em class="username-text">B(rainwave?)</em><p class="comment-text">Yo, had a thought - I wonder if the phones network setup isn’t how spark likes it. I know there are specific things they like set up in the network settings (eg automatic network, or manually selecting one, etc)? Spark do also have a free call international number +6433710866 if that helps. If you need data to make things work, I cannot strongly recommend Ubigi enough, and it’s setup is very quick and easy, and it works well. I’m sorry, I’m just not 100% sure what the problem actually is as thought you said you were getting texts but might have read that wrong. Bless up fella, you got it </p></div>
+                <div class="the-comments"><em class="username-text">(may)B (another idea)</em><p class="comment-text">Alex suggested if you ran an eSIM for data and just made a fresh Facebook account, you could use messenger for calls and messages? Would work at least in the interim until a permanent fix is found, or until</p></div>
+                <div class="the-comments"><em class="username-text">(it sent) B(efore I’d finished typing)</em><p class="comment-text">.. it starts working again. Hit me up from some wifi on anything you can if you wanna talk </p></div>
+                <div class="the-comments"><em class="username-text">Lord Fi the 3rd</em><p class="comment-text">Honestly chef I reckon the vibe is just bite the bullet and buy yourself another roaming pack (for the US this time would probably be good but also getting one for canada could be pretty funny too). Hope it ain&amp;#039;t too punishing to get another one sorted tho gnomie, look forward to talking to you again hopefully soon</p></div>
+                <div class="the-comments"><em class="username-text">Fi + Rebecca 3.5 </em><p class="comment-text">Roaming packs should actually work still for you, it should just switch itself into the US (eventually) but if no luck with that within a reasonable timeframe, potentially then refer to my last message </p></div>
+            </div>
+        </div>
+</body>
+</html>

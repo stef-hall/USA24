@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../styles.css">
+    <script src="../script.js"></script>
+    <link rel="icon" href="../icon.png" type="image/icon type">
+    <script src="https://code.jquery.com/jquery-3.5.1.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400..900&display=swap" rel="stylesheet">
+    <title>Blog - 29th August '24</title>
+</head>
+<body id="body">
+    <iframe name="votar" id="votar" style="display:none;"></iframe>
+    <div class="nav">
+        <a id="home-button" href="../index.html"><img src="../home.png"/><p>Home</p></a>
+        <a id="blog-button" class="active-nav" href="../blog/17September24.html"><img src="../blog.png"/><p>Blog</p></a>
+        <a id="tracker-button" href="../tracker.html"><img src="../map.png"/><p>Tracker</p></a>
+        <a id="photos-button" href="../gallery.html"><img src="../gallery.png"/><p>Gallery</p></a>
+    </div>
+
+    <div class="banner">
+        <a class="arrow left" href="28August24.html">&lt;</a>
+        <p id="thtitle">29th August '24</p>
+        <a class="arrow right" href="30August24.html">&gt;</a>
+    </div>
+
+    
+    <div class="image-container">
+        <picture><source media="(min-width:700px)" srcset="../exploring_3.webp"><img src="../exploring_2.webp" onload="this.style.opacity=1"></picture><div class="overlay-text">Type of Day: <div class="bold-overlay">Exploring</div></div>
+    </div>
+
+    
+    
+    
+
+    <div class="googlemaps" id="googlemaps">
+        <div id="map"></div>
+        <div id="capture"></div>
+        <script>
+          var r = 6080;
+          var src = new URL("../days/29August24/KML/ut4.kml?dummy=" + r, window.location.href).href;
+          function initMap() {
+            map = new google.maps.Map(document.getElementById("map"), {center: new google.maps.LatLng(0, 0), zoom: 1.2, mapTypeId: "satellite", gestureHandling: "greedy"});
+            var kmlLayer = new google.maps.KmlLayer(src, {preserveViewport: false, map: map});
+            kmlLayer.addListener("click", function(event) {
+              document.getElementById("capture").innerHTML = event.featureData.infoWindowHtml;
+            });
+          }
+        </script>
+        <script async src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDhUSS2wtUxN2lk8LuIAjSFVY9LRkQxGP8&callback=initMap"></script>
+    </div>
+    <div class="" style="display:flex;flex-direction:column;">
+      <div class="dropdown" id="dropdown">
+        <button class="dropbtn">Stats...</button>
+        <div class="dropdown-content">
+          <em>Distance Covered:</em>
+          <h1 id="distance">N/A</h1>
+          <script>GetDisNow(`<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+
+	<name>Untitled</name>
+	<gx:CascadingStyle kml:id="__managed_style_28C496A5E130FEADB848">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/rpc/cc/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>6</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_1CE200268630FEADB848">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/rpc/cc/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_012AE4302530FEADB848">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_1CE200268630FEADB848</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_28C496A5E130FEADB848</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Placemark id="0D39F2426430FEADB848">
+		<name>My Travels</name>
+		<LookAt>
+			<longitude>-115.301349747487</longitude>
+			<latitude>35.89454985298291</latitude>
+			<altitude>1206.445023566399</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>256237.9390188307</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_012AE4302530FEADB848</styleUrl>
+		<LineString>
+			<coordinates>-77.10773909083147,38.91141534002136,0 -77.10763526276124,38.91142980879671,0 -77.1076618011277,38.91147250547336,0 -77.1095042742066,38.90551403442636,0 -77.10772359397464,38.88166971696873,0 -77.10723108131593,38.87861947802833,0 -77.10660693242876,38.87858953796223,0 -77.10711479194192,38.87877398174152,0 -77.10701236508517,38.87875063814118,0 -77.11054228570438,38.87671881782715,0 -77.11231053329753,38.87928092700244,0 -77.11170462114079,38.88191506460443,0 -77.11176213267598,38.88192082223478,0 -77.11176213267598,38.88192082223478,0 -77.0407871160475,38.90136775020141,0 -77.03858150176428,38.90023471325534,0 -77.03661192215702,38.89860015831785,0 -77.03686488799474,38.8987400941913,0 -77.03942922881566,38.89574306376267,0 -77.05096830589262,38.88959696223356,0 -77.04883298843824,38.88929565906421,0 -77.04760520726167,38.88877937573836,0 -77.0461065229746,38.88879777401582,0 -77.0460751369377,38.88883050455151,0 -77.04924504279815,38.88822399083421,0 -77.04907950021051,38.8878423208733,0 -77.04588926404439,38.8880389603217,0 -77.04969906724666,38.88928178881035,0 -77.04904689460717,38.88980087827787,0 -77.0358945988836,38.88849422339246,0 -77.0327809185184,38.88906963526885,0 -77.03001423448846,38.89093767147489,0 -77.03040854398171,38.89072535048013,0 -77.03106167165873,38.89102610519437,0 -77.03141951899909,38.89104278183236,0 -77.02997794444235,38.89065414516033,0 -77.03024251393697,38.89025903310523,0 -77.02879227705023,38.8901714841266,0 -77.02864215716443,38.88991399206117,0 -77.02870309360048,38.88993033677236,0 -77.02844048857412,38.88875930108026,0 -77.02580412856958,38.88909671459243,0 -77.0210471493404,38.88889451405034,0 -77.02098445042689,38.88885833326623,0 -77.02110473073741,38.88874635103986,0 -77.02099216177781,38.88884228192166,0 -77.01970361180325,38.88766412161187,0 -77.01981022961159,38.88781072109834,0 -77.01986612225859,38.88774901103845,0 -77.01988494078343,38.8877704974161,0 -77.02082401905216,38.8879947619419,0 -77.01979165480235,38.8875948455977,0 -77.02627424596906,38.89111824420588,0 -77.02613504955642,38.89148130225783,0 -77.02547436203686,38.8909766051715,0 -77.02539593911276,38.89097358390774,0 -77.02603692477362,38.89162828425395,0 -77.02662060828999,38.89158751956356,0 -77.02677169105992,38.89127981500576,0 -77.0266822748535,38.89127312730015,0 -77.02637355869567,38.89109049872705,0 -77.0269252919378,38.88992576863513,0 -77.02594766452104,38.88876613247016,0 -77.02855184146499,38.88869916574555,0 -77.03204705387077,38.88772099282489,0 -77.02965435579142,38.88908766213701,0 -77.02850374639667,38.88901717706335,0 -77.03333392902684,38.90105138064726,0 -77.05038866675905,38.90086171563582,0 -77.05038866675905,38.90086171563582,0 -77.10338233844855,38.88286109389926,0 -77.11156122393636,38.88165764979914,0 -77.10906366824834,38.87986019257352,0 -77.11039442733878,38.87686843231533,0 -77.11045873787018,38.87681079396003,0 -77.1104747728845,38.87685247908097,0 -77.1106373705688,38.87626888234063,0 -77.11072943448457,38.87629401915485,0 -77.10768505370358,38.88202931873821,0 -77.10905032008934,38.89947592538434,0 -77.10771979771285,38.91147396530855,0 -77.10767093121736,38.911479120179,0 -77.10767302669315,38.9114484843229,0 -77.1076047141823,38.91125092286515,0 -77.1076166164848,38.91146160200137,0 -77.10771443329482,38.91142136886614,0 -77.10767218850283,38.9114151662578,0 -77.1077289339873,38.91158950984376,0 -77.1076480486217,38.9114867896204,0 -77.10745895288615,38.91144198834795,0 -77.107765143809,38.91148067083108,0 -77.10761762231319,38.91140992756831,0 -77.1076689195606,38.91161645766246,0 -77.10773044272987,38.91137619040805,0 -77.1077154391232,38.91139425340938,0 -77.10768870085208,38.91142560172725,0 -77.1076670755419,38.91144400000471,0 -77.10766766227512,38.91145871024477,0 -77.10776547908513,38.91145250763643,0 -77.1078742761883,38.91140288676965,0 </coordinates>
+		</LineString>
+	</Placemark>
+
+    
+</Document>
+</kml>
+`)</script>
+        </div>
+      </div>
+    </div>
+
+    <div class="desc-box" id="desc-box"><div class="description" id="youseeabadmutha"><p>I’m in the train here at 9:30, and I feel I really have to drive home how uncanny the entirety of DC feels. There abandoned stadiums and abandoned malls, and these colossally huge underground subway stations for like 10 people… it feels like I’m walking in a city made for giants or something, like all this spare room everywhere only feels big because I’m smaller then whoever this city was built for. And it’s the entire nations capital!!! The president lives here! Congress lives here!!! It is a historically AND presently very important city!! Yet it almost feels like I’m walking around one of those kind of deserted mega project in Dubai or Saudi Arabia, it is really really perplexing.. I’m sure I’ll have more weird stuff by this afternoon but it kind of feels like a dream.<br><br><br>Oh and I’m not making this up, the museum closest to the water gate complex is the “museum of American diplomacy” lol <br><br>There’s a guy who sits outside of the White House blasting national anthems of whatever country someone who donated money tells him<br><br><br><br>I paid him two bucks and sang the entire New Zealand National Anthem outside the White House<br><br><br><br>Ok this is the real write up I’m starting here, and not just random stuff I added in the day. Today I started off by spending an hour searching for the best car park to park in (common issue, con of having a car)… then I caught the train into the White House which is where I saw that guy and sang the song, then I saw a line scooted and had a genius idea so I booted up a like scooter and scooted the like mile from the middle, Washington monument, to the end, Lincoln memorial. And that’s really how big this place is… more in that later… anyway so I checked out the Lincoln memorial which is the one with Abraham Lincoln sitting in a chair in the big marble pillars, pretty cool.  I hung around there for awhile but sadly, they had construction up so I couldn’t get any actually cool photos of the columns up or anything, but. Tried my hardest. I also asked a national parks guards the real question of where do you put the next Abraham Lincoln, because currently it’s a line, and you have something on the start, something in the middle, something at the end, where else do you put an equally important guy when in a hundred years in a debate with aliens rights the next Abraham Lincoln does something crazy… well, the guy said they had an answer, which was get rid of like 2 miles of dense suburban Washington DC homes, and add something looking at the capital, oh and they’d demolish an abandoned 80,000 capacity stadium called RFK stadium.<br><br>So anyway I felt like that was confidential knowledge or something but it was chill me and this dude talked about a bunch of random stuff, notably, where Martin Luther king stood when he gave his speech, I had a dream. !!! Whatttt that’s insane and he pointed it out and I walked up to it and it’s carved in the steps and it was right there!!! So unbelievable… but then another thing dawned on me, this area is designed to be able to hold enormous events, like presidential inauguration, or massive demonstrations, it’s meant to be able to hold 2 million people, not the 50 in walking around with…<br><br><br>So that’s what I think is making the vibe so weird, is it’s a show of force to freedom of speech. But anyway, then I checked out all the really fantastic museums like the air and space one which had the greatest weight brothers exhibition in it, and the natural history museum with dinosaurs and human history. They were amazing! Sadly I didn’t get any photos really haha but they were great<br><br>Oh my internet’s supers trashy right now, but I made it back to my girl, had a lovely dinner in my massive park which I had all to myself,  and I’m sitting here with a constant stream of heavy rain and thunder for the last several hours! So that came out of nowhere, but I guess with all the heat something had to happen, so I’m very cozy!</p></div></div>
+
+    <div class="spotify-song" id="spotify-song">
+        <div class="sony-monkey"><img data-src="../monkey_bg.webp" class="lazy"></div>
+        <h1 id="SOTD">Song Of The Day</h1>
+        <iframe id="THESONG" style="border-radius:12px" src="https://open.spotify.com/embed/track/2kYNx3wptnHtR1Ub8cdkNn?utm_source=generator" width="100%" height="100%" frameborder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    </div>
+    <div class="gallery" id="gallery">
+          <a><i id="slideRight" class="fa fa-chevron-right"></i></a>
+          <div class="main-photo" id="main-photoid">
+                <img id="slidePic1" class="carowheel" src="../days/29August24/Pics/IMG_1756.jpeg">
+                <img id="slidePic2" class="carowheel" src="../days/29August24/Pics/IMG_1757.jpeg">
+                <img id="slidePic3" class="carowheel" src="../days/29August24/Pics/IMG_1765.jpeg">
+                <img id="slidePic4" class="carowheel" src="../days/29August24/Pics/IMG_1768.jpeg">
+                <img id="slidePic5" class="carowheel" src="../days/29August24/Pics/IMG_1773.jpeg">
+                <img id="slidePic6" class="carowheel" src="../days/29August24/Pics/IMG_1776.jpeg">
+                <img id="slidePic7" class="carowheel" src="../days/29August24/Pics/IMG_1785.jpeg">
+                <img id="slidePic8" class="carowheel" src="../days/29August24/Pics/IMG_1786.jpeg">
+                <img id="slidePic9" class="carowheel" src="../days/29August24/Pics/IMG_1788.jpeg">
+                <img id="slidePic10" class="carowheel" src="../days/29August24/Pics/IMG_1792.jpeg">
+                <em id="the-main-caption"></em>
+                <script>photo_up(`../days/29August24/Pics/IMG_1756.jpeg`, `This is one of three big escalators I took from the street all the way super deep underground to the station. Also there’s always at least three escalators?? Why three why an odd number!! Why not two and a staircase! So strange`, `1`, `10`)</script>
+          </div>
+          <a><i id="slideLeft" class="fa fa-chevron-left"></i></a>
+          <div class="slideNumberDots">
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/29August24/Pics/IMG_1756.jpeg`, `This is one of three big escalators I took from the street all the way super deep underground to the station. Also there’s always at least three escalators?? Why three why an odd number!! Why not two and a staircase! So strange`, `1`, `10`)" id="slideDot1" data-slide="1" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/29August24/Pics/IMG_1757.jpeg`, `There’s maybe like 15 people in here at 10am, and I could fit a Bunnings in here`, `2`, `10`)" id="slideDot2" data-slide="2" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/29August24/Pics/IMG_1765.jpeg`, `I paid two dollars to the guy and he played the New Zealand national anthem and I sung the entire thing godbless New Zealand`, `3`, `10`)" id="slideDot3" data-slide="3" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/29August24/Pics/IMG_1768.jpeg`, `Oh cmon now look at the big guy!`, `4`, `10`)" id="slideDot4" data-slide="4" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/29August24/Pics/IMG_1773.jpeg`, `The Lincoln memorial (has lame construction on it)`, `5`, `10`)" id="slideDot5" data-slide="5" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/29August24/Pics/IMG_1776.jpeg`, `The reflecting pool ooh very nice`, `6`, `10`)" id="slideDot6" data-slide="6" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/29August24/Pics/IMG_1785.jpeg`, `Triceratops fighting a trex`, `7`, `10`)" id="slideDot7" data-slide="7" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/29August24/Pics/IMG_1786.jpeg`, `Rip New Zealand lol`, `8`, `10`)" id="slideDot8" data-slide="8" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/29August24/Pics/IMG_1788.jpeg`, `Bubman watching a movie`, `9`, `10`)" id="slideDot9" data-slide="9" class="slideDot"></a></div>
+              <div style="display:flex;flex-direction:column;"><a onclick="photo_up(`../days/29August24/Pics/IMG_1792.jpeg`, `The Thomas Jefferson memorial, super cool in fallout 3`, `10`, `10`)" id="slideDot10" data-slide="10" class="slideDot"></a></div>
+          </div>
+        </div>
+    <div class="comments">
+            <div class="comment-box" autocomplete="off">
+              <form id="theForm" name="theForm" onsubmit="return false;">
+                <div class="top-submits">
+                  <input class="username" autocomplete="off" placeholder="Username *Optional*" type="text" id="uname" name="uname" disabled><br>
+                  <input class="submit-button" type="submit" value="Static Demo" disabled><div class="loading-div" id="loading-comment"></div>
+                </div>
+                <input class="comment-text" autocomplete="off" placeholder="Comments are read-only on the static GitHub Pages demo" type="text" id="comment" name="comment" disabled>
+              </form>
+            </div>
+            <div id="horizontal-bar"></div>
+            <div class="text-comments" id="comments-id">
+                <div class="the-comments"><em class="username-text">Mum</em><p class="comment-text">You&amp;#039;re just a good old Kiwi boy at heart.  Would seem super strange the scale is not to human size - maybe there are reasons for this? If this important place got attached, everyone could go to ground and be safe? Maybe its to give you a sense of imposing strength - don&amp;#039;t mess with us? How was Day 2 for moving around the Capital? Guess there are still places to see which would be bwst tomorrow being a weekday. More pictures please xx</p></div>
+                <div class="the-comments"><em class="username-text">Gran</em><p class="comment-text">Amazing Stef getting the National Anthem played.You think of all the cool things to do.It seems like you had a busy day seeing museums bet you saw a lot of incredible things. Glad that you found a nice safe place for your girl,Nice to hear that you are all safe inside her out of the thunder and rain. Have a good sleep and another great day tomorrow xxx</p></div>
+                <div class="the-comments"><em class="username-text">Dad</em><p class="comment-text">That&amp;#039;s right - when the next President is inaugurated &amp;amp; it&amp;#039;s a billion people &amp;amp; all over global media you will have been there :). Sounds like another good day in some famous and historic places. Sleep well. Luv ya xx</p></div>
+            </div>
+        </div>
+</body>
+</html>
