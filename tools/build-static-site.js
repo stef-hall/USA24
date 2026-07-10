@@ -286,7 +286,7 @@ function renderMap(day) {
           var r = ${kml.length};
           var src = new URL("../${kmlPath}?dummy=" + r, window.location.href).href;
           function initMap() {
-            map = new google.maps.Map(document.getElementById("map"), {center: new google.maps.LatLng(0, 0), zoom: 1.2, mapTypeId: "satellite", gestureHandling: "greedy"});
+            map = new google.maps.Map(document.getElementById("map"), {center: new google.maps.LatLng(0, 0), zoom: 1.2, mapTypeId: "hybrid", gestureHandling: "greedy"});
             var kmlLayer = new google.maps.KmlLayer(src, {preserveViewport: false, map: map});
             kmlLayer.addListener("click", function(event) {
               document.getElementById("capture").innerHTML = event.featureData.infoWindowHtml;
@@ -486,7 +486,7 @@ function renderTracker(latestDay) {
           var r = ${kml.length};
           var src = new URL("tracker/tracker.kml?dummy=" + r, window.location.href).href;
           function initMap() {
-            map = new google.maps.Map(document.getElementById("map"), {center: new google.maps.LatLng(0, 0), zoom: 1.2, mapTypeId: "satellite", gestureHandling: "greedy"});
+            map = new google.maps.Map(document.getElementById("map"), {center: new google.maps.LatLng(0, 0), zoom: 1.2, mapTypeId: "hybrid", gestureHandling: "greedy"});
             var kmlLayer = new google.maps.KmlLayer(src, {suppressInfoWindows: true, preserveViewport: false, map: map});
             kmlLayer.addListener("click", function(event) {
               document.getElementById("capture").innerHTML = event.featureData.infoWindowHtml;
