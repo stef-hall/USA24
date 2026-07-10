@@ -1,4 +1,4 @@
-Github Pages URL: https://stef-hall.github.io/USA24-Website/
+Github Pages URL: https://stef-hall.github.io/USA24/
 
 # USA '24 Grand Tour of America Blog
 
