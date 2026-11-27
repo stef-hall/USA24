@@ -17,3 +17,5 @@ node tools/build-static-site.js
 ```
 
 The generator reads the current `days/`, `global/`, `tracker/`, PHP-era assets, and text files, then rebuilds `docs/` and refreshes the `backend/` snapshot.
+
+GitHub Pages uses Leaflet with OpenStreetMap tiles to display the archived KML routes and photo stops. This replaces Google Maps' deprecated KML layer.

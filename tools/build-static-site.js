@@ -274,27 +274,22 @@ function renderHero(day) {
   return `<img src="../notfound_1.jpeg" class="image1" onload="this.style.opacity=1"><img src="../notfound_2.jpg" class="image2" onload="this.style.opacity=1"><div class="overlay-text">Keep a ridin cowboy...<div class="bold-overlay">No Data</div></div>`;
 }
 
+function renderRouteMap(kmlUrl, prefix = "", popups = false) {
+  return `<div class="googlemaps" id="googlemaps">
+        <div id="map" data-kml="${escapeAttr(kmlUrl)}"${popups ? ' data-popups="true"' : ""}></div>
+        <div id="capture"></div>
+        <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="anonymous">
+        <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="anonymous"></script>
+        <script defer src="${prefix}static-map.js"></script>
+    </div>`;
+}
+
 function renderMap(day) {
   if (!isEnabled(day, "googlemaps")) return "";
   const kmlPath = `days/${day}/KML/ut4.kml`;
   const kml = readText(kmlPath);
   if (!kml) return `<div class="googlemaps" id="googlemaps"><div id="no-map"><h1>This Path Has Not Been Walked Yet...</h1></div></div>`;
-  return `<div class="googlemaps" id="googlemaps">
-        <div id="map"></div>
-        <div id="capture"></div>
-        <script>
-          var r = ${kml.length};
-          var src = new URL("../${kmlPath}?dummy=" + r, window.location.href).href;
-          function initMap() {
-            map = new google.maps.Map(document.getElementById("map"), {center: new google.maps.LatLng(0, 0), zoom: 1.2, mapTypeId: "hybrid", gestureHandling: "greedy"});
-            var kmlLayer = new google.maps.KmlLayer(src, {preserveViewport: false, map: map});
-            kmlLayer.addListener("click", function(event) {
-              document.getElementById("capture").innerHTML = event.featureData.infoWindowHtml;
-            });
-          }
-        </script>
-        <script async src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDhUSS2wtUxN2lk8LuIAjSFVY9LRkQxGP8&callback=initMap"></script>
-    </div>
+  return `${renderRouteMap(`../${kmlPath}`, "../", true)}
     <div class="" style="display:flex;flex-direction:column;">
       <div class="dropdown" id="dropdown">
         <button class="dropbtn">Stats...</button>
@@ -479,22 +474,7 @@ function renderTracker(latestDay) {
         </div>
     </div>
 
-    <div class="googlemaps" id="googlemaps">
-        <div id="map"></div>
-        <div id="capture"></div>
-        <script>
-          var r = ${kml.length};
-          var src = new URL("tracker/tracker.kml?dummy=" + r, window.location.href).href;
-          function initMap() {
-            map = new google.maps.Map(document.getElementById("map"), {center: new google.maps.LatLng(0, 0), zoom: 1.2, mapTypeId: "hybrid", gestureHandling: "greedy"});
-            var kmlLayer = new google.maps.KmlLayer(src, {suppressInfoWindows: true, preserveViewport: false, map: map});
-            kmlLayer.addListener("click", function(event) {
-              document.getElementById("capture").innerHTML = event.featureData.infoWindowHtml;
-            });
-          }
-        </script>
-        <script async src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDhUSS2wtUxN2lk8LuIAjSFVY9LRkQxGP8&callback=initMap"></script>
-    </div>
+    ${renderRouteMap("tracker/tracker.kml")}
 
     <div class="dropdown" id="dropdown">
       <button class="dropbtn">Stats...</button>
@@ -623,6 +603,7 @@ function buildDocs(days, latestDay) {
     copyDir(path.join(root, dir), path.join(docs, dir));
   }
   writeText(path.join(docs, ".nojekyll"), "");
+  fs.copyFileSync(path.join(__dirname, "static-map.js"), path.join(docs, "static-map.js"));
   writeText(path.join(docs, "script.js"), staticScript(latestDay));
   writeText(path.join(docs, "index.html"), renderHome(days, latestDay));
   writeText(path.join(docs, "gallery.html"), renderGlobalGallery(days, latestDay));

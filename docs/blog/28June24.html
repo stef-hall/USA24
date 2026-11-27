@@ -38,20 +38,11 @@
     
 
     <div class="googlemaps" id="googlemaps">
-        <div id="map"></div>
+        <div id="map" data-kml="../days/28June24/KML/ut4.kml" data-popups="true"></div>
         <div id="capture"></div>
-        <script>
-          var r = 4608;
-          var src = new URL("../days/28June24/KML/ut4.kml?dummy=" + r, window.location.href).href;
-          function initMap() {
-            map = new google.maps.Map(document.getElementById("map"), {center: new google.maps.LatLng(0, 0), zoom: 1.2, mapTypeId: "satellite", gestureHandling: "greedy"});
-            var kmlLayer = new google.maps.KmlLayer(src, {preserveViewport: false, map: map});
-            kmlLayer.addListener("click", function(event) {
-              document.getElementById("capture").innerHTML = event.featureData.infoWindowHtml;
-            });
-          }
-        </script>
-        <script async src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDhUSS2wtUxN2lk8LuIAjSFVY9LRkQxGP8&callback=initMap"></script>
+        <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="anonymous">
+        <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="anonymous"></script>
+        <script defer src="../static-map.js"></script>
     </div>
     <div class="" style="display:flex;flex-direction:column;">
       <div class="dropdown" id="dropdown">
