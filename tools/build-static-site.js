@@ -274,12 +274,10 @@ function renderHero(day) {
   return `<img src="../notfound_1.jpeg" class="image1" onload="this.style.opacity=1"><img src="../notfound_2.jpg" class="image2" onload="this.style.opacity=1"><div class="overlay-text">Keep a ridin cowboy...<div class="bold-overlay">No Data</div></div>`;
 }
 
-function renderRouteMap(kmlUrl, prefix = "", popups = false) {
+function renderRouteMap(kmlUrl, { prefix = "", mapType = "satellite", popups = false } = {}) {
   return `<div class="googlemaps" id="googlemaps">
-        <div id="map" data-kml="${escapeAttr(kmlUrl)}"${popups ? ' data-popups="true"' : ""}></div>
+        <div id="map" data-kml="${escapeAttr(kmlUrl)}" data-map-type="${mapType}"${popups ? ' data-popups="true"' : ""}></div>
         <div id="capture"></div>
-        <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="anonymous">
-        <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="anonymous"></script>
         <script defer src="${prefix}static-map.js"></script>
     </div>`;
 }
@@ -289,7 +287,7 @@ function renderMap(day) {
   const kmlPath = `days/${day}/KML/ut4.kml`;
   const kml = readText(kmlPath);
   if (!kml) return `<div class="googlemaps" id="googlemaps"><div id="no-map"><h1>This Path Has Not Been Walked Yet...</h1></div></div>`;
-  return `${renderRouteMap(`../${kmlPath}`, "../", true)}
+  return `${renderRouteMap(`../${kmlPath}`, { prefix: "../", mapType: "hybrid", popups: true })}
     <div class="" style="display:flex;flex-direction:column;">
       <div class="dropdown" id="dropdown">
         <button class="dropbtn">Stats...</button>

@@ -18,4 +18,4 @@ node tools/build-static-site.js
 
 The generator reads the current `days/`, `global/`, `tracker/`, PHP-era assets, and text files, then rebuilds `docs/` and refreshes the `backend/` snapshot.
 
-GitHub Pages uses Leaflet with OpenStreetMap tiles to display the archived KML routes and photo stops. This replaces Google Maps' deprecated KML layer.
+GitHub Pages uses Google Maps satellite imagery on the tracker and hybrid imagery on daily posts. The browser converts the archived KML routes and photo stops to GeoJSON and displays them with the Maps JavaScript API Data layer. The browser key in `tools/static-map.js` requires an enabled Maps JavaScript API and billing in Google Cloud.
